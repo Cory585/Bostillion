@@ -1,6 +1,7 @@
 {
   "name": "bostillion",
   "private": true,
+  "engines": { "node": ">=22.12" },
   "scripts": {
     "build": "node scripts/build-content.js --write && node scripts/build-web.js",
     "test": "node --test",

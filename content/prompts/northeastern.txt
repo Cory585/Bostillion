@@ -1,14 +1,14 @@
 # Flags: r = backed by docs/RESEARCH.md, m = from memory, v = changes often, o = open-ended
 @neu-residence-hall | r,v | Name a Northeastern residence hall
 10: International Village=IV; Stetson East=Stetson; East Village=EV; West Village H=West Village=WVH
-25: Speare; Stetson West; Smith; White Hall=White; West Village G=WVG; Davenport Commons=Davenport
+25: Speare; Stetson West; Smith; West Village G=WVG; Davenport Commons=Davenport
 45: Hastings; Kennedy=Kennedy Hall; Melvin; Kerr; Light; Willis; 60 Belvidere; LightView; West Village E=WVE; West Village F=WVF
 70: Rubenstein; Loftman; Burstein; 153 Hemenway; 144 Hemenway; 337 Huntington; 319 Huntington; 407 Huntington; 780 Columbus; West Village A=WVA; West Village B=WVB; West Village C=WVC
 100: 10 Coventry=Coventry; 768 Columbus; 106 St Stephen; 110 St Stephen; 116 St Stephen; 122 St Stephen
 @neu-namesake | m | Name a person whose name is on a Northeastern building, hall or venue
-10: Snell; Curry; Marino; Matthews
+10: Snell; Curry; Marino
 25: Ell; Shillman; Dodge; Richards; Churchill; Stetson; Speare
-45: Behrakis; Cabot; Hayden; Ryder; Egan; Mugar; Blackman; West; White; Smith; Kennedy
+45: Behrakis; Cabot; Hayden; Ryder; Egan; Mugar; Blackman; West; Smith; Kennedy
 70: Robinson; Kariotis; Dockser; Cullinane; Hurtig; Meserve; Holmes; Lake; Nightingale; Barletta; Knowles; Kerr; Melvin; Willis
 100: Cargill; Burstein; Loftman; Rubenstein; Hastings; Parsons; Kostas; Henderson
 @neu-campus-building | m,v | Name a Northeastern building or facility that isn't a residence hall
@@ -49,7 +49,7 @@
 @neu-alum | r | Name a famous person who attended Northeastern
 10: Wendy Williams; Maura Healey; Shawn Fanning
 25: Toby Fox; Biz Stone; Jane Curtin; Reggie Lewis
-45: Maggie Hassan; Marc Raibert; Nikesh Arora; Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; Carlos Pena
+45: Maggie Hassan; Marc Raibert; Nikesh Arora; Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; Carlos Pena; JJ Barea=Jose Juan Barea
 70: Beverly Johnson; Adam Ottavino; Aerin Frankel; Robert DeLeo; Ron Mariano; Richard Egan; Adam Gaudette; Jamie Oleksiak; Mo Cowan; Ashley Wagner; Barbara Kopple; Gregory Jarvis
 100: Albert Sacco; Hans Camenzind; Dan Ross; Walter Robinson=Walter V Robinson=Robby Robinson; David Ferriero; Bob Davis; Shaun Tomson; Courtney Hunt; Ernie Anastos; Wallace Stickney; David Poile; Alan McKim
 @neu-alum-athlete | r | Name a pro or Olympic athlete who went to Northeastern
@@ -130,10 +130,10 @@
 100: Coventry Street=Coventry; Camden Street=Camden; Greenleaf Street=Greenleaf; Symphony Road; Burbank Street=Burbank; Louis Prang Street=Louis Prang
 @neu-near-t | m | Name a T stop within a mile of Northeastern's quad
 10: Ruggles; Northeastern University=Northeastern
-25: Massachusetts Avenue=Mass Ave; Museum of Fine Arts=MFA; Symphony
+25: Massachusetts Avenue=Mass Ave; Museum of Fine Arts=MFA; Symphony; Copley; Kenmore
 45: Longwood Medical Area=LMA; Prudential; Hynes Convention Center=Hynes; Roxbury Crossing; Back Bay
-70: Brigham Circle; Fenway; Longwood
-100: Nubian; Fenwood Road=Fenwood
+70: Brigham Circle; Fenway
+100: Nubian; Fenwood Road=Fenwood; Blandford Street=Blandford
 @neu-food | m,v | Name a food spot students go to near Northeastern
 10: Dunkin=Dunkin Donuts=Dunks; Chicken Lou's=Chicken Lous=Lous; Tatte; Chipotle
 25: Amelia's Taqueria=Amelias; Boston Shawarma; Wollaston's=Wollastons=Wollys; Panera; Popeyes
@@ -203,9 +203,9 @@
 @neu-tunnels | m | Name a building connected to Northeastern's tunnel system
 10: Curry Student Center=Curry; Snell Library=Snell; Ell Hall=Ell
 25: Dodge Hall=Dodge; Richards Hall=Richards; Churchill Hall=Churchill
-45: Hayden Hall=Hayden; Mugar Hall=Mugar; Forsyth Building=Forsyth
-70: Robinson Hall=Robinson; Snell Engineering; Cabot Center=Cabot
-100: Lake Hall=Lake; Meserve Hall=Meserve; Holmes Hall=Holmes; Nightingale Hall=Nightingale
+45: Hayden Hall=Hayden; Mugar Hall=Mugar
+70: Snell Engineering
+100: Forsyth Building=Forsyth; Cabot Center=Cabot
 @neu-coop-city | m,o | Name a city outside Massachusetts where a Northeastern student might co-op
 10: New York City=New York=NYC; San Francisco=SF; London; Washington DC=DC=Washington; Los Angeles=LA; Seattle; Chicago
 25: Austin; Miami; Paris; Tokyo; San Diego; San Jose; Philadelphia=Philly; Toronto; Denver; Berlin; Dublin
@@ -274,7 +274,7 @@
 100: Cheese; Origami; Birdwatching=Birding; Mushroom foraging=Mycology; Cubing=Rubik's cube; Aquarium; Pinball; Puppetry; Squirrel watching=Squirrel; Blacksmithing; Ceramics; Typewriters; Swing dance; Marching band; Taiko; Kendo; Curling; Mahjong; Magic; Stand-up comedy
 @neu-nuin-country | m,v | Name a country where Northeastern has run an NU.in first-semester program
 10: England=UK=United Kingdom; Greece; Ireland; Italy
-45: Germany; Portugal; Spain; Canada; Czech Republic=Czechia
+45: Germany; Portugal; Spain; Canada; Czech Republic=Czechia; Northern Ireland=Belfast
 70: Australia; Scotland; Belgium; United States
 100: Costa Rica; Iceland; France
 @neu-dialogue-country | m,o | Name a country where you could spend a summer Dialogue of Civilizations

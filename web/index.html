@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2433">
+<title>Bostillion</title>
+<meta name="description" content="Rare-answer trivia for Northeastern and Boston. The more obscure the answer, the farther the cop flies.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚨</text></svg>">
+<link rel="preload" href="fonts/bowlby-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-screen="home">
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="hud">
+    <div class="meter"><strong id="distance">0</strong> smoots</div>
+    <ol id="pips" aria-hidden="true"></ol>
+    <button id="mute" class="square" aria-pressed="false" aria-label="Mute sound"></button>
+  </header>
+
+  <section class="home">
+    <h1>Bostillion</h1>
+    <p class="lede">Seven prompts. 25 seconds each. The rarer your answer, the farther the cop flies.</p>
+    <div class="home-foot">
+      <button id="start" class="go">Hit the slide</button>
+      <label class="check"><input type="checkbox" id="noclock"> Play without the clock</label>
+      <p class="fine">Distance is in smoots (5 ft 7 in each). Landmarks not to scale. Not affiliated with Northeastern University.</p>
+    </div>
+  </section>
+
+  <section class="sign" id="sign" hidden>
+    <p class="exit" id="count"></p>
+    <h2 id="prompt"></h2>
+  </section>
+
+  <section class="reveal" id="reveal" hidden>
+    <h2 id="tier"></h2>
+    <p id="said"></p>
+    <p id="line"></p>
+  </section>
+
+  <form class="dock" id="dock" autocomplete="off" hidden>
+    <div id="hint" role="status"></div>
+    <div class="row">
+      <div class="signal" id="signal" role="timer" aria-label="Seconds left">25</div>
+      <input id="guess" type="text" aria-label="Your answer" placeholder="One answer" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <button class="go small" id="send">Slide</button>
+    </div>
+    <div class="fuse"><i id="fuse"></i></div>
+  </form>
+  <button class="go next" id="next" hidden></button>
+
+  <section class="recap" id="recap" hidden tabindex="-1">
+    <p class="exit" id="gameno"></p>
+    <h2 id="rank"></h2>
+    <p class="total"><strong id="total">0</strong> smoots of a possible 700</p>
+    <div class="actions">
+      <button class="go" id="share">Copy result</button>
+      <button class="go alt" id="again">Next game</button>
+    </div>
+    <p id="copied" role="status"></p>
+    <ol id="log"></ol>
+    <div id="appeals" hidden>
+      <h3>Rejected guesses</h3>
+      <p>Tick any that should have counted, then copy the list and send it to whoever runs the test.</p>
+      <ul id="rejected"></ul>
+      <button class="go alt" id="copyrejects">Copy list</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

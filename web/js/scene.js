@@ -25,6 +25,16 @@ const mix = (a, b, t) => {
   return `rgb(${[0, 1, 2].map((i) => Math.round(lerp(n(a, i), n(b, i), t))).join()})`;
 };
 
+// Safari before 16 has no roundRect.
+if (!CanvasRenderingContext2D.prototype.roundRect) {
+  CanvasRenderingContext2D.prototype.roundRect = function roundRect(x, y, w, h, r) {
+    this.moveTo(x + r, y);
+    this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r);
+    this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r);
+    this.closePath();
+  };
+}
+
 export function createScene(canvas) {
   const c = canvas.getContext('2d');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -38,6 +48,8 @@ export function createScene(canvas) {
   let signs = 0;            // sign visibility
   let shake = 0; let glow = 0;
   let truck = null;
+  let perched = true;       // standing on top of the slide, so a resize must move the cop too
+  let round = 0;            // goes up on reset, which abandons any launch still in the air
   let action = null;
   const cop = { x: -RAMP, y: 0, spin: 0, squash: 0, hat: 0 };
   const bits = [];
@@ -53,10 +65,11 @@ export function createScene(canvas) {
     canvas.width = W * dpr; canvas.height = H * dpr;
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
     S = Math.max(6.5, Math.min(11, W / 60));
-    if (home) top();
+    if (perched && !action) top();
     ground = H - (home ? Math.min(250, H * 0.42) : H < 520 ? 142 : 178);
   }
-  new ResizeObserver(resize).observe(canvas);
+  // Resizing clears the canvas, so redraw at once instead of showing a blank frame.
+  new ResizeObserver(() => { resize(); draw(performance.now() / 1000); }).observe(canvas);
   resize();
 
   const sx = (smoot) => W * 0.36 + (smoot - cam) * S;
@@ -85,6 +98,7 @@ export function createScene(canvas) {
   }
 
   function frame(now) {
+    requestAnimationFrame(frame);   // first, so one bad frame can't stop the game
     const dt = Math.min(0.05, (now - last) / 1000);
     last = now;
     action?.tick(now);
@@ -100,10 +114,10 @@ export function createScene(canvas) {
       if (b.life <= 0 || b.y < 0) bits.splice(i, 1);
     }
     draw(now / 1000);
-    requestAnimationFrame(frame);
   }
 
-  function draw(time) {
+  function draw(now) {
+    const time = reduced.matches ? 0 : now;
     c.save();
     if (shake && !reduced.matches) c.translate(Math.sin(time * 70) * shake * 9, Math.cos(time * 83) * shake * 6);
     sky(time);
@@ -127,7 +141,7 @@ export function createScene(canvas) {
     }
     c.globalAlpha = 1;
     c.restore();
-    if (glow > 0) {   // slow blue and red wash, kept well under flashing limits
+    if (glow > 0 && !reduced.matches) {   // slow blue and red wash, kept well under flashing limits
       const side = (Math.sin(time * 5) + 1) / 2;
       const g = c.createLinearGradient(0, 0, W, 0);
       g.addColorStop(0, `rgba(228,64,95,${0.42 * glow * side})`);
@@ -188,14 +202,17 @@ export function createScene(canvas) {
   }
   function tierSign(x, tier, on) {
     if (x < -80 || x > W + 80) return;
-    const h = 92;
+    const h = 108;
     c.globalAlpha = signs;
     c.fillStyle = INK; c.fillRect(x - 2, ground - h, 4, h);
     c.fillStyle = on ? tier.color : '#e9e2d0'; c.strokeStyle = INK; c.lineWidth = 3;
-    c.beginPath(); c.roundRect(x - 30, ground - h - 30, 60, 46, 6); c.fill(); c.stroke();
+    c.beginPath(); c.roundRect(x - 37, ground - h - 34, 74, 62, 6); c.fill(); c.stroke();
     c.textAlign = 'center'; c.fillStyle = INK;
-    c.font = '400 19px Bowlby, sans-serif'; c.fillText(tier.points, x, ground - h - 7);
-    c.font = '800 9px Barlow, sans-serif'; c.fillText(tier.name.toUpperCase(), x, ground - h + 7, 56);
+    c.font = '400 20px Bowlby, sans-serif'; c.fillText(tier.points, x, ground - h - 11);
+    const words = tier.name.split(' ');
+    const last = words.pop();
+    c.font = '800 13px Barlow, sans-serif';
+    c.fillText(words.join(' '), x, ground - h + 6, 68); c.fillText(last, x, ground - h + 20, 68);
     c.globalAlpha = 1;
   }
   function slide() {
@@ -212,7 +229,7 @@ export function createScene(canvas) {
     }
   }
   function storrow() {
-    const bx = sx(base + 9); const y = ground - 78;
+    const bx = Math.min(sx(base) + 140, W - 98); const y = ground - 78;
     const drop = Math.min(1, truck.t * 4);
     c.save(); c.translate(0, (1 - drop) * -H);
     c.fillStyle = '#8f8574'; c.strokeStyle = INK; c.lineWidth = 3;
@@ -220,6 +237,7 @@ export function createScene(canvas) {
     c.fillStyle = '#ffd23f'; c.beginPath(); c.rect(bx + 6, y - 28, 84, 21); c.fill(); c.stroke();
     c.fillStyle = INK; c.font = '800 13px Barlow, sans-serif'; c.textAlign = 'center'; c.fillText('CARS ONLY', bx + 48, y - 13);
     c.restore();
+    c.strokeStyle = INK; c.lineWidth = 3;
     const p = Math.min(1, Math.max(0, (truck.t - 0.2) / 0.4));
     const x = lerp(-190, bx - 118, p * p);
     c.fillStyle = CREAM; c.beginPath(); c.rect(x, ground - 88, 92, 70); c.fill(); c.stroke();
@@ -272,10 +290,10 @@ export function createScene(canvas) {
   requestAnimationFrame(frame);
 
   return {
-    reset() { action?.finish(); home = false; resize(); base = 0; signBase = 0; cam = -4; ramp = 1; signs = 0; lit = 0; truck = null; glow = 0; bits.length = 0; cop.spin = 0; top(); },
+    reset() { round += 1; action?.finish(); perched = true; home = false; resize(); base = 0; signBase = 0; cam = -4; ramp = 1; signs = 0; lit = 0; truck = null; glow = 0; bits.length = 0; cop.spin = 0; top(); },
     // Raise the slide where the officer stands and hop up to the top.
     ready() {
-      truck = null; lit = 0; signs = 0; signBase = base;
+      truck = null; lit = 0; signs = 0; signBase = base; perched = true;
       if (cop.x === base - RAMP) { top(); return Promise.resolve(); }
       const from = cop.x;
       return run(reduced.matches ? 0.01 : 0.55, (t) => {
@@ -288,26 +306,37 @@ export function createScene(canvas) {
     // Slide down, then bounce from sign to sign until the answer's tier.
     async launch(points, { onSlide, onBounce, onLand }) {
       const quick = reduced.matches;
+      const mine = round;
       onSlide?.();
-      lit = 0;
-      await run(quick ? 0.01 : 0.5, (t) => {
+      lit = 0; perched = false;
+      if (quick) {   // no flight: straight to the last sign, with one note
+        lit = STEPS.indexOf(points) + 1; signs = 1;
+        cop.x = base + points; cop.y = 0; cop.spin = 0;
+        onBounce?.(lit - 1); onLand?.();
+        base += points; ramp = 0;
+        return;
+      }
+      await run(0.5, (t) => {
         const e = t * t;
         signs = t; cop.x = base - RAMP + RAMP * e;
         cop.y = rampHeight() * (1 - e) ** 2 + 6; cop.spin = 0.45 * Math.sin(t * Math.PI);
       });
+      if (mine !== round) return;
       let from = 0;
       for (let i = 0; i < STEPS.length && STEPS[i] <= points; i++) {
         const to = STEPS[i]; const start = from; const gap = to - from;
-        await run(quick ? 0.01 : 0.34 + gap * 0.011, (t) => {
+        await run(0.34 + gap * 0.011, (t) => {
           cop.x = base + lerp(start, to, t);
           cop.y = Math.sin(t * Math.PI) * (26 + gap * 3.6);
           cop.spin = i > 1 ? t * Math.PI * 2 : 0;
         });
+        if (mine !== round) return;
         cop.spin = 0; cop.squash = 1; lit = i + 1;
         burst(cop.x, 4, 7, ['#d9c9a8', '#fff']);
         onBounce?.(i);
         from = to;
-        if (!quick) await run(0.13, () => {});
+        await run(0.13, () => {});
+        if (mine !== round) return;
       }
       onLand?.();
       base += points; ramp = 0;
@@ -321,7 +350,7 @@ export function createScene(canvas) {
       let hit = false;
       await run(reduced.matches ? 0.01 : 1.15, (t) => {
         truck.t = t;
-        if (t >= 0.6 && !hit) { hit = true; shake = 0.9; burst(base + 6, 88, 26, [CREAM, '#ef7d4f', '#8f8574']); onCrash?.(); }
+        if (t >= 0.6 && !hit) { hit = true; shake = 0.9; burst(base + 84 / S, 88, 26, [CREAM, '#ef7d4f', '#8f8574']); onCrash?.(); }
       });
     },
   };

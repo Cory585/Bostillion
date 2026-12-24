@@ -1,17 +1,25 @@
 // Every sound is synthesized here, so there are no audio files to license or load.
+import { load, save } from './storage.js';
+
 let ctx = null;
-let muted = localStorage.getItem('bos-muted') === '1';
+let muted = load('bos-muted') === '1';
 
 export const isMuted = () => muted;
 export function toggleMute() {
   muted = !muted;
-  localStorage.setItem('bos-muted', muted ? '1' : '0');
+  save('bos-muted', muted ? '1' : '0');
   return muted;
 }
 // Browsers only allow audio after a tap, so call this from a click handler.
+// Without Web Audio the game plays silently.
 export function wake() {
-  ctx ??= new (window.AudioContext || window.webkitAudioContext)();
-  if (ctx.state === 'suspended') ctx.resume();
+  const Audio = window.AudioContext || window.webkitAudioContext;
+  if (!Audio) return;
+  try {
+    ctx ??= new Audio();
+    // A phone call or screen lock can leave audio paused, so check on every wake.
+    if (ctx.state !== 'running') ctx.resume().catch(() => {});
+  } catch { ctx = null; }
 }
 
 function tone(freq, length, { type = 'triangle', gain = 0.12, to = freq, delay = 0 } = {}) {

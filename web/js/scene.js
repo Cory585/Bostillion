@@ -43,6 +43,9 @@ export function createScene(canvas) {
   const bits = [];
   let last = performance.now();
 
+  const rampHeight = () => Math.min(105, H * 0.17);
+  const top = () => { cop.x = base - RAMP; cop.y = rampHeight() * ramp; };
+
   function resize() {
     const r = canvas.getBoundingClientRect();
     const dpr = Math.min(devicePixelRatio || 1, 2);
@@ -56,8 +59,6 @@ export function createScene(canvas) {
   new ResizeObserver(resize).observe(canvas);
   resize();
 
-  const rampHeight = () => Math.min(105, H * 0.17);
-  const top = () => { cop.x = base - RAMP; cop.y = rampHeight() * ramp; };
   const sx = (smoot) => W * 0.36 + (smoot - cam) * S;
 
   function burst(x, y, n, colors, power = 1) {

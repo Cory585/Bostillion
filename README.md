@@ -6,7 +6,7 @@ A daily trivia game for Northeastern students and Boston, where the rarest right
 
 ## How to play
 
-You get seven prompts, such as "Name an Orange Line stop", and 25 seconds for each. Wrong guesses are free. The rarer your answer, the farther the cop flies out of the slide:
+You get seven prompts, such as "Name an Orange Line stop", and 30 seconds for each. Wrong guesses are free. The rarer your answer, the farther the cop flies out of the slide:
 
 | Points | Tier | |
 |---|---|---|

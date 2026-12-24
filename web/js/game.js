@@ -139,7 +139,7 @@ function drawHome() {
   shownDay = dayNumber(Date.now());
   const streak = streakOn(readStats(load('bos-stats')), shownDay);
   const done = waiting && waiting.results.length === waiting.game.length;
-  $('lede').textContent = `${practice === null ? `Daily Slide ${shownDay}` : `Practice: Slide ${practice + 1}`}. Seven prompts, 25 seconds each. Wrong guesses are free.`;
+  $('lede').textContent = `${practice === null ? `Daily Slide ${shownDay}` : `Practice: Slide ${practice + 1}`}. Seven prompts, ${SECONDS} seconds each. Wrong guesses are free.`;
   show('clockchoice', !waiting);
   show('saved', Boolean(waiting) || (practice === null && streak > 0));
   $('start').textContent = done ? 'See your result' : waiting ? `Resume at prompt ${waiting.results.length + 1}` : 'Hit the slide';

@@ -2,7 +2,7 @@
 // Usage: node scripts/build-web.js [--check]   (--check fails if anything is out of date)
 //
 // content/games.json records which prompts are in which game. Existing games keep their
-// numbers and prompts; only deleted prompts are replaced, and new prompts become new games.
+// numbers and prompts; only prompts that were deleted or changed level are replaced, and new prompts become new games.
 // Each game runs from easy to hard: 4 prompts anyone can answer, 2 that take some knowledge and
 // 1 that takes local or specialist knowledge. At least 2 are Boston and 2 Northeastern, at most
 // 3 are open-ended.
@@ -12,6 +12,24 @@ const path = require('path');
 const LEVELS = ['easy', 'easy', 'easy', 'easy', 'medium', 'medium', 'hard'];
 const MAX_OPEN = 3;
 const MIN_LOCAL = 2;
+// Prompts that feel alike are kept off the same day where possible.
+const TOPICS = Object.entries({
+  food: /-(dining|vending|food|ballpark|seafood|chowder|dunkin|apple|north-end|coffee|grocery|ben-jerrys|ice-cream|bread|pasta|breakfast|cheese|fruit|herb|vegetable|pizza|candy|cereal|soft-drink|cookie|sandwich)/,
+  politics: /president|governor|mayor|signer/,
+  hockey: /hockey|bruin|nhl|pwhl|beanpot|cup-year/,
+  screen: /cartoon|sitcom|movie|disney|-tv|chris-evans|departed|wahlberg|john-williams|gbh|cheers|streaming/,
+  clothes: /-wear|outfit|-hat|shoe/,
+  snow: /winter|snow|-ski/,
+  places: /country|state|capital|currency|-city/,
+  animals: /zoo|insect|sea-creature|bird|whale|dog|farm/,
+  excuses: /excuse|late/,
+  music: /band|song|music|instrument|taylor|berklee/,
+  apps: /-app$/,
+  heroes: /superhero|superpower/,
+  jobs: /-job$/,
+  school: /school-supply|hs-subject|first-class|major|ap-exam|backpack/,
+});
+const topicsOf = (id) => TOPICS.filter(([, test]) => test.test(id)).map(([topic]) => topic);
 
 // A fixed shuffle, so neighbouring prompts in the files don't land in the same week.
 function mix(id) {
@@ -26,6 +44,9 @@ function deal(prompts, previous) {
   const used = new Set(previous.flat());
   const pool = prompts.filter((p) => !used.has(p.id)).sort((a, b) => mix(a.id) - mix(b.id));
   const count = (list, test) => list.filter(test).length;
+  const kind = (p) => `${p.level} ${p.category} ${p.openEnded}`;
+  const kinds = (list) => list.reduce((n, p) => n.set(kind(p), (n.get(kind(p)) ?? 0) + 1), new Map());
+  const atStart = kinds(pool);
 
   // Fill the empty slots of a game, hardest first because that leaves the most choice for the rest.
   // Returns null, leaving the pool alone, if there is nothing suitable.
@@ -42,12 +63,13 @@ function deal(prompts, previous) {
         && !(p.openEnded && count(have, (x) => x.openEnded) >= MAX_OPEN)
         && (needed < left || need(p.category) > 0));
       if (!fits.length) return null;
-      // Draw from whichever kind has the most left, so no kind runs out early.
-      const kind = (p) => `${p.category} ${p.openEnded}`;
-      const size = new Map();
-      for (const p of fits) size.set(kind(p), (size.get(kind(p)) ?? 0) + 1);
-      const most = Math.max(...size.values());
-      game[i] = fits.find((p) => size.get(kind(p)) === most);
+      const topics = new Set(have.flatMap((p) => topicsOf(p.id)));
+      const fresh = fits.filter((p) => !topicsOf(p.id).some((t) => topics.has(t)));
+      const choice = fresh.length ? fresh : fits;
+      // Draw from the kind with the largest share left, so each is spread evenly over the days.
+      const now = kinds(pool.filter((p) => !taken.includes(p)));
+      const share = (p) => now.get(kind(p)) / atStart.get(kind(p));
+      game[i] = choice.reduce((a, b) => (share(b) > share(a) ? b : a));
       taken.push(game[i]);
     }
     for (const p of taken) pool.splice(pool.indexOf(p), 1);
@@ -56,7 +78,11 @@ function deal(prompts, previous) {
 
   const games = [];
   for (const [n, ids] of previous.entries()) {
-    const slots = ids.map((id) => byId.get(id) ?? null);
+    // A prompt that was deleted or given another level leaves a hole. Day 1 predates levels.
+    const slots = ids.map((id, i) => {
+      const p = byId.get(id);
+      return p && (n === 0 || p.level === LEVELS[i]) ? p : null;
+    });
     const game = slots.every(Boolean) ? slots : fill(slots);
     // Nothing left to patch it with: drop the last game and reuse its prompts.
     if (!game) return deal(prompts, previous.slice(0, -1));

@@ -45,7 +45,13 @@ function fit() {
 let framed = '';
 function frame() {
   const box = app.getBoundingClientRect();
-  const edge = (id, side) => { const b = $(id).getBoundingClientRect(); return b.height ? b[side] - box.top : null; };
+  // Offsets ignore the slide-in animations, so this is where things will come to rest.
+  const edge = (id, side) => {
+    let y = side === 'bottom' ? $(id).offsetHeight : 0;
+    if (!$(id).offsetHeight) return null;
+    for (let e = $(id); e && e !== app; e = e.offsetParent) y += e.offsetTop;
+    return y;
+  };
   let top; let foot;
   if (phase === 'home') { top = edge('hometop', 'bottom'); foot = edge('homefoot', 'top'); }
   else if (phase === 'read' || phase === 'answer') { top = edge('sign', 'bottom'); foot = edge('dock', 'top'); }

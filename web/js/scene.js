@@ -542,9 +542,9 @@ export function createScene(canvas) {
     },
     // Back to the title screen view.
     idle() { this.reset(); home = true; settle(); },
-    reset() {
+    reset(at = 0) {          // a resumed game starts from the distance already travelled
       round += 1; action?.finish();
-      perched = true; home = false; base = 0; slideAt = 0; signBase = 0; cam = -4; ramp = 1; signs = 0; lit = 0;
+      perched = true; home = false; base = at; slideAt = at; signBase = at; cam = at - 4; ramp = 1; signs = 0; lit = 0;
       truck = null; glow = 0; shake = 0; waves = 0; bits.length = 0; cop.spin = 0; cop.squash = 0; feel('stand');
       settle(); top();
     },

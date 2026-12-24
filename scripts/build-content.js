@@ -28,6 +28,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
       if (ids.has(id)) fail(`duplicate prompt id ${id}`);
       ids.add(id);
       const names = flags.split(',').map((f) => FLAGS[f] || fail(`unknown flag ${f}`));
+      if (names.includes('research') === names.includes('memory')) fail(`${id}: needs exactly one of r or m`);
       prompt = {
         id, text, category: path.basename(file, '.txt'), status: 'draft',
         basis: names.includes('research') ? 'research' : 'memory',

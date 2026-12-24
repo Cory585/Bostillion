@@ -8,11 +8,8 @@ const dir = path.join(root, 'content', 'prompts');
 const TIERS = [10, 25, 45, 70, 100];
 const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended' };
 
-// Must stay identical to the normalization the game uses when matching guesses.
-const normalize = (s) =>
-  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-    .replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ')
-    .replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// The game's own normalization, so the checker sees duplicates exactly as a player would.
+const { normalize } = require('../web/js/match.js');
 
 const errors = [];
 const prompts = [];

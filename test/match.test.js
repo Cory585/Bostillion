@@ -25,6 +25,8 @@ test('accepts plurals and small typos', () => {
   assert.equal(say('dorchestre', p), 'Dorchester');
   assert.equal(say('dorchster', p), 'Dorchester');
   assert.equal(say('bu', p), 'miss');
+  const animals = prompt(['Cow', 10], ['Fly', 10], ['Fox', 25]);
+  for (const [typed, answer] of [['cows', 'Cow'], ['flies', 'Fly'], ['foxes', 'Fox']]) assert.equal(say(typed, animals), answer);
   assert.equal(say('css', p), 'miss');
 });
 test('a different real name is not a typo', () => {
@@ -49,6 +51,13 @@ test('last names count for people, and only for people', () => {
   assert.equal(inBank('Garnet', 'bos-celtic'), 'Kevin Garnett');
   assert.equal(match('Adams', byId.get('bos-revolution'), known).type, 'ambiguous');
   assert.equal(inBank('Island', 'bos-harbor-island'), 'miss');
+});
+test('a word from the question can be added', () => {
+  const p = { ...prompt(['Oak', 10], ['Apple', 25]), text: 'Name a type of tree' };
+  assert.equal(say('oak tree', p), 'Oak');
+  assert.equal(say('apple trees', p), 'Apple');
+  assert.equal(say('tree', p), 'miss');
+  assert.equal(say('oak table', p), 'miss');
 });
 test('place words can be added to a stop', () => assert.equal(inBank('Davis Square', 'bos-red-line'), 'Davis'));
 test('asks instead of guessing when a typo fits two answers', () => {

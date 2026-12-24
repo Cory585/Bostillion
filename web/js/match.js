@@ -94,7 +94,13 @@ const result = (answers) => {
   return list.length === 1 ? { type: 'hit', answer: list[0] } : { type: 'ambiguous', options: list.slice(0, 4) };
 };
 
-const plural = (a, b) => a.length > 3 && b === `${a}s`;
+const plural = (a, b) => a.length > 2 && b.length > a.length && b.endsWith('s') && b[0] === a[0] && (b === `${a}s` || b === `${a}es` || (a.endsWith('y') && b === `${a.slice(0, -1)}ies`));
+// "Oak tree" for "Name a type of tree": a last word that only repeats the question.
+function withoutKind(guess, prompt) {
+  const words = guess.split(' ');
+  const kind = words.pop();
+  return words.length && kind.length > 2 && normalize(prompt.text ?? '').split(' ').some((w) => w === kind || plural(w, kind)) ? words.join(' ') : null;
+}
 
 // -> { type: 'hit', answer } | { type: 'ambiguous', options } | { type: 'miss' }
 // known: the result of knownNames(), so real names are not mistaken for typos.
@@ -105,10 +111,12 @@ export function match(input, prompt, known) {
   const names = namesOf(prompt);
   const where = (test) => result(names.filter(test).map((n) => n.answer));
 
+  const bare = withoutKind(guess, prompt);
   const found = where((n) => n.full === typed)
     || where((n) => n.key === guess || squash(n.key) === squash(guess))
     || where((n) => plural(n.key, guess) || plural(guess, n.key))
     || (prompt.people && where((n) => surname(n.key) === guess))
+    || (bare && where((n) => n.key === bare))
     || (PLACE_WORD.test(guess) && where((n) => n.key === guess.replace(PLACE_WORD, '')));
   if (found) return found;
   if (isKnown(guess, prompt, known)) return { type: 'miss' };

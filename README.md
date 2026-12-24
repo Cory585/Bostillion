@@ -45,7 +45,7 @@ Prompts are in `content/prompts/`, one file per category:
 
 Then run `npm run build` and `npm test`, and commit the generated files too.
 
-Every 3 Northeastern, 3 Boston and 1 wildcard prompts make one more day. New days go at the end, so the existing schedule doesn't change. After the last game, the schedule starts over.
+Add `e` to the flags if anyone could answer, or `h` if it takes local or specialist knowledge. Each day has 4 easy prompts, 2 in between and 1 hard one, in that order, with at least 2 about Boston and 2 about Northeastern. Every new set of 7 makes one more day. New days go at the end, so the existing schedule doesn't change. After the last game, the schedule starts over.
 
 ## Project layout
 

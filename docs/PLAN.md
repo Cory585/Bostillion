@@ -38,7 +38,7 @@ Maximum 700. On the results screen every answer sends the cop out of the slide a
 ## 2. Game rules
 
 - One Daily Slide for everyone, resetting at midnight America/New_York.
-- Daily mix: 3 Northeastern, 3 Boston, 1 wildcard. Order runs easy to hard, and at least 4 prompts must be playable by a first-year or a BU student.
+- Daily mix: 4 easy prompts anyone can answer, 2 that take some knowledge, then 1 that takes local or specialist knowledge. At least 2 are about Boston and 2 about Northeastern.
 - An unrecognized answer can be retried until time runs out. The first recognized answer locks in. If time runs out with a right answer typed but not sent, it counts; if it could mean several answers, it scores as the lowest.
 - Matching: normalize case, punctuation and accents; then exact alias; then a tight typo tolerance. If a typo is close to two answers, ask "did you mean?" and never silently pick the rarer one.
 - **Scoring is fixed before the day starts**, so 8 a.m. and 11 p.m. players get the same points. An editor sets the tier, helped by a familiarity signal (e.g. Wikipedia pageviews).
@@ -58,7 +58,7 @@ Maximum 700. On the results screen every answer sends the cop out of the slide a
 
 Code is the smaller half. Seven prompts a day is 49 a week.
 
-- **Drafted: 280 prompts (40 days)** in `content/prompts/`: 120 Northeastern, 120 Boston, 40 wildcard. All are drafts. 61 are backed by RESEARCH.md or a source checked while writing; the rest are from memory and need sources.
+- **Drafted: 331 prompts (39 days)** in `content/prompts/`: 129 Northeastern, 127 Boston, 75 wildcard. 156 are easy, 84 medium and 91 hard. All are drafts. 61 are backed by RESEARCH.md or a source checked while writing; the rest are from memory and need sources.
 - **Launch gate: 210 checked prompts (30 days)**, then a standing buffer of at least 14 days.
 - Rosters run out quickly (there are only so many dorms), so stretch them with constraints: "a residence hall named after a street", "a T stop named after a person".
 
@@ -76,9 +76,9 @@ One prompt per block. `=` separates aliases, `;` separates answers, and the numb
 100: Ouack
 ```
 
-Flags: `r` research-backed, `m` from memory, `v` changes often, `o` open-ended, `p` people (a last name alone counts). `node scripts/build-content.js` checks for duplicates and mistakes; add `--write` to produce `content/prompts.json`. The checker finds formatting errors, not wrong facts.
+Flags: `r` research-backed, `m` from memory, `v` changes often, `o` open-ended, `p` people (a last name alone counts), `e` easy for anyone, `h` hard without local or specialist knowledge. `node scripts/build-content.js` checks for duplicates and mistakes; add `--write` to produce `content/prompts.json`. The checker finds formatting errors, not wrong facts.
 
-Use at most two open-ended prompts a day: they are the funniest but the hardest to judge fairly.
+Use at most three open-ended prompts a day: they are the funniest and the easiest to join in, but the hardest to judge fairly.
 
 Source, `verified_on` and `expires_on` get added as each prompt is checked. Check volatile ones first (dining, clubs, chapters, food).
 

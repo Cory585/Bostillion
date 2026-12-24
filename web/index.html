@@ -32,7 +32,7 @@
   <section class="home">
     <div class="home-top" id="hometop">
       <h1>Bostillion</h1>
-      <p class="lede" id="lede">Seven prompts, 25 seconds each. Wrong guesses are free, so keep trying.</p>
+      <p class="lede" id="lede">Seven prompts, 30 seconds each. Wrong guesses are free, so keep trying.</p>
     </div>
     <div class="home-foot" id="homefoot">
       <div class="teach">
@@ -67,11 +67,11 @@
   </section>
 
   <form class="dock" id="dock" autocomplete="off" hidden>
-    <div id="fills" role="group" aria-label="Autofill"></div>
+    <div id="fills" role="listbox" aria-label="Autofill"></div>
     <div id="hint" role="status"></div>
     <div class="row">
-      <div class="signal" id="signal" role="timer" aria-label="Seconds left">25</div>
-      <input id="guess" type="text" aria-labelledby="prompt" placeholder="One answer" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <div class="signal" id="signal" role="timer" aria-label="Seconds left">30</div>
+      <input id="guess" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fills" aria-labelledby="prompt" placeholder="One answer" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
       <button class="go small" id="send">Slide</button>
     </div>
     <div class="fuse"><i id="fuse"></i></div>

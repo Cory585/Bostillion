@@ -89,7 +89,7 @@ h1 { font: 400 clamp(42px, 13.4vw, 92px)/.95 Bowlby, sans-serif; color: var(--cr
 #fills { position: absolute; inset: auto 12px 100%; display: flex; justify-content: center; gap: 6px; padding-bottom: 8px; }
 #fills:empty { display: none; }
 #fills button { min-width: 0; min-height: 44px; padding: 7px 14px; border: 3px solid var(--ink); border-radius: 6px; background: var(--cream); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-@media (hover: hover) and (pointer: fine) { #fills button:first-child::after { content: "Tab"; margin-left: 9px; padding: 1px 6px; border-radius: 4px; background: var(--ink); color: var(--cream); font-size: 13px; } }
+@media (hover: hover) and (pointer: fine) { #fills button.chosen { background: var(--yellow); } #fills button.chosen::after { content: "Tab"; margin-left: 9px; padding: 1px 6px; border-radius: 4px; background: var(--ink); color: var(--cream); font-size: 13px; } }
 #hint > span, #hint button { background: var(--ink); color: var(--cream); border: 0; border-radius: 6px; padding: 7px 12px; }
 #hint button { background: var(--yellow); color: var(--ink); min-height: 44px; }
 

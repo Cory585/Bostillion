@@ -1,6 +1,6 @@
 # Bostillion: build plan
 
-A daily rare-answer trivia game for Northeastern students and Boston. Seven prompts, 25 seconds each; the more obscure your correct answer, the more you score. Facts and sources are in [RESEARCH.md](RESEARCH.md).
+A daily rare-answer trivia game for Northeastern students and Boston. Seven prompts, 30 seconds each; the more obscure your correct answer, the more you score. Facts and sources are in [RESEARCH.md](RESEARCH.md).
 
 ## 1. What we're making
 

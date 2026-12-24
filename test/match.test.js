@@ -81,32 +81,53 @@ test('an answer left in the box counts when time runs out', () => {
   assert.equal(left('  '), null);
 });
 test('autofill finishes an answer that is mostly typed', () => {
-  const p = prompt(['Fenway Park', 10], ['Museum of Fine Arts', 25, 'MFA'], ['Dorchester', 25], ['North End', 45], ['1957', 70], ['The Departed', 10]);
+  const p = prompt(['Fenway Park', 10], ['Museum of Fine Arts', 25, 'MFA'], ['Dorchester', 25], ['North End', 45], ['1957', 70], ['The Departed', 10], ['Deer Island', 70], ['Long Island', 25]);
   const fill = (input, q = p) => complete(input, q, known);
-  assert.deepEqual(fill('fenway p'), ['Fenway Park']);
+  assert.deepEqual(fill('fenway pa'), ['Fenway Park']);
   assert.deepEqual(fill('Museum of Fine'), ['Museum of Fine Arts']);
   assert.deepEqual(fill('dorchst'), ['Dorchester']);   // a small typo
   assert.deepEqual(fill('depart'), ['The Departed']);
   assert.deepEqual(fill('north'), []);                 // would give away the second word
   assert.deepEqual(fill('museum'), []);
   assert.deepEqual(fill('dorc'), []);
+  assert.deepEqual(fill('dorch'), ['Dorchester']);
+  assert.deepEqual(fill('dorchestre'), ['Dorchester']);   // finished but misspelled
+  assert.deepEqual(fill('forchester'), ['Dorchester']);
+  assert.deepEqual(fill('fine arts'), ['Museum of Fine Arts']);   // from a later word
+  assert.deepEqual(fill('island'), []);                // would list the islands
   assert.deepEqual(fill('195'), []);
   assert.deepEqual(fill('zzqxzz'), []);
   assert.deepEqual(fill('dorchester'), []);            // already finished
   const people = { ...prompt(['Theodore Roosevelt', 25], ['Franklin Roosevelt', 10]), people: true };
   assert.deepEqual(fill('roosev', people), ['Roosevelt']);
+  const roberts = { ...prompt(['Robert Frost', 25], ['Robert Lowell', 70], ['Robert Pinsky', 100]), people: true };
+  assert.deepEqual(fill('robert m', roberts), []);      // would list the other Roberts
+  assert.deepEqual(fill('robret fro', roberts), ['Robert Frost']);
 });
-test('autofill never helps with under 4 letters or half an answer, and what it fills in counts', () => {
+test('autofill does not give away other answers', () => {
+  const fill = (input, id) => complete(input, byId.get(id), known);
+  assert.deepEqual(fill('robert c', 'neu-psych-person'), []);          // one letter of the last name
+  assert.deepEqual(fill('mount e', 'bos-ne-mountain'), []);
+  assert.deepEqual(fill('mount', 'bos-massachusetts-city'), []);       // could still be a Mount something
+  assert.deepEqual(fill('westb', 'bos-massachusetts-city'), []);
+  assert.deepEqual(fill('street', 'bos-orange-line'), []);
+  assert.deepEqual(fill('island', 'bos-blue-line'), []);
+  assert.deepEqual(fill('villag', 'bos-neighborhood'), []);
+  assert.deepEqual(fill('john s', 'bos-red-sox'), []);                 // not Johnson
+  assert.deepEqual(complete('parks', prompt(['Park', 10], ['Parka', 100]), known), []);
+  assert.deepEqual(complete('jill a', { ...prompt(['Bill Ackman', 70]), people: true }, known), []);
+});
+test('autofill never helps with under 3 letters or less than half an answer, and what it fills in counts', () => {
   const size = (s) => normalize(s).replace(/^(the|a|an|my|some) /, '').replace(/ /g, '').length;
   for (const p of prompts) {
     for (const { answer } of p.answers) {
-      assert.deepEqual(complete(answer.slice(0, 3), p, known), []);
+      assert.deepEqual(complete(answer.slice(0, 2), p, known), []);
       // Half typed, the last letter missing, and a third length that varies from answer to answer.
-      const lengths = new Set([Math.ceil(answer.length / 2), answer.length - 1, 4 + (answer.length * 7) % Math.max(1, answer.length - 4)]);
-      for (const n of [...lengths].filter((x) => x >= 4 && x < answer.length)) {
+      const lengths = new Set([Math.ceil(answer.length / 2), answer.length - 1, 3 + (answer.length * 7) % Math.max(1, answer.length - 3)]);
+      for (const n of [...lengths].filter((x) => x >= 3 && x < answer.length)) {
         const typed = answer.slice(0, n);
         for (const name of complete(typed, p, known)) {
-          assert.ok(size(typed) / size(name) > 0.5, `${p.id}: ${typed} -> ${name}`);
+          assert.ok(size(typed) / size(name) >= 0.5, `${p.id}: ${typed} -> ${name}`);
           assert.notEqual(match(name, p, known).type, 'miss', `${p.id}: ${name}`);
         }
       }

@@ -1,4 +1,4 @@
-export const SECONDS = 25;
+export const SECONDS = 30;
 export const READ_SECONDS = 3;
 
 export const TIERS = [

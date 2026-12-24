@@ -16,7 +16,7 @@ test('a saved game comes back with its answers and the time that is left', () =>
 });
 test('time away never adds time', () => {
   assert.equal(unpack(pack(state()), games, at + 60_000).left, 0);
-  assert.equal(unpack(pack(state()), games, at - 9e6).left, 28_000);   // the device clock moved back
+  assert.equal(unpack(pack(state()), games, at - 9e6).left, 33_000);   // the device clock moved back
 });
 test('no clock and no prompt on screen both mean no time limit is carried over', () => {
   assert.equal(unpack(pack(state({ untimed: true, endsAt: null })), games, at).left, null);

@@ -1459,7 +1459,7 @@
   "volatile": false,
   "openEnded": false,
   "people": false,
-  "level": "medium",
+  "level": "hard",
   "answers": [
    {
     "answer": "Boston",
@@ -80512,13 +80512,17 @@
    {
     "answer": "Coat",
     "aliases": [
-     "Winter coat"
+     "Winter coat",
+     "warm coat",
+     "heavy coat"
     ],
     "points": 10
    },
    {
     "answer": "Jacket",
-    "aliases": [],
+    "aliases": [
+     "winter jacket"
+    ],
     "points": 10
    },
    {
@@ -80528,7 +80532,10 @@
    },
    {
     "answer": "Hat",
-    "aliases": [],
+    "aliases": [
+     "winter hat",
+     "wool hat"
+    ],
     "points": 10
    },
    {
@@ -80539,7 +80546,8 @@
    {
     "answer": "Boots",
     "aliases": [
-     "Snow boots"
+     "Snow boots",
+     "winter boots"
     ],
     "points": 10
    },
@@ -80692,6 +80700,23 @@
     "points": 45
    },
    {
+    "answer": "Shirt",
+    "aliases": [
+     "T-shirt"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Underwear",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Shoes",
+    "aliases": [],
+    "points": 45
+   },
+   {
     "answer": "Goggles",
     "aliases": [],
     "points": 70
@@ -80825,6 +80850,11 @@
    },
    {
     "answer": "Quarter zip",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Rain boots",
     "aliases": [],
     "points": 70
    },
@@ -81000,7 +81030,8 @@
    {
     "answer": "Rats",
     "aliases": [
-     "Rat"
+     "Rat",
+     "rodent"
     ],
     "points": 25
    },
@@ -81019,7 +81050,8 @@
    {
     "answer": "Conductor",
     "aliases": [
-     "Driver"
+     "Driver",
+     "train conductor"
     ],
     "points": 25
    },
@@ -81054,7 +81086,8 @@
    {
     "answer": "Musician",
     "aliases": [
-     "Street performer"
+     "Street performer",
+     "busker"
     ],
     "points": 25
    },
@@ -81191,6 +81224,11 @@
    },
    {
     "answer": "Bags",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Signs",
     "aliases": [],
     "points": 45
    },
@@ -81376,6 +81414,11 @@
    },
    {
     "answer": "Bruins fan",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Screen",
     "aliases": [],
     "points": 70
    },
@@ -81583,7 +81626,10 @@
    {
     "answer": "Soda",
     "aliases": [
-     "Coke"
+     "Coke",
+     "Pepsi",
+     "Sprite",
+     "Diet Coke"
     ],
     "points": 10
    },
@@ -81631,13 +81677,16 @@
    },
    {
     "answer": "Water",
-    "aliases": [],
+    "aliases": [
+     "bottled water"
+    ],
     "points": 25
    },
    {
     "answer": "Chicken tenders",
     "aliases": [
-     "Chicken fingers"
+     "Chicken fingers",
+     "chicken nuggets"
     ],
     "points": 25
    },
@@ -81731,7 +81780,9 @@
    },
    {
     "answer": "Hard seltzer",
-    "aliases": [],
+    "aliases": [
+     "White Claw"
+    ],
     "points": 45
    },
    {
@@ -81774,6 +81825,18 @@
    {
     "answer": "Iced coffee",
     "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Seltzer",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Sandwich",
+    "aliases": [
+     "Sub"
+    ],
     "points": 45
    },
    {
@@ -81982,6 +82045,16 @@
    },
    {
     "answer": "Fruit cup",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Coffee",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Juice",
     "aliases": [],
     "points": 70
    },
@@ -82196,12 +82269,17 @@
    },
    {
     "answer": "Let's go Red Sox",
-    "aliases": [],
+    "aliases": [
+     "let's go Sox",
+     "go Sox"
+    ],
     "points": 25
    },
    {
     "answer": "Let's go Celtics",
-    "aliases": [],
+    "aliases": [
+     "go Celtics"
+    ],
     "points": 25
    },
    {
@@ -82316,7 +82394,9 @@
    },
    {
     "answer": "Let's go Bruins",
-    "aliases": [],
+    "aliases": [
+     "go Bruins"
+    ],
     "points": 45
    },
    {
@@ -82540,7 +82620,10 @@
    },
    {
     "answer": "Let's go Pats",
-    "aliases": [],
+    "aliases": [
+     "let's go Patriots",
+     "go Pats"
+    ],
     "points": 70
    },
    {
@@ -82775,52 +82858,77 @@
     "answer": "Buy food",
     "aliases": [
      "Buy groceries",
-     "Go to the store"
+     "Go to the store",
+     "groceries",
+     "get food",
+     "stock up on food",
+     "grocery shopping",
+     "go grocery shopping",
+     "go shopping",
+     "food"
     ],
     "points": 10
    },
    {
     "answer": "Buy milk",
-    "aliases": [],
+    "aliases": [
+     "milk",
+     "get milk"
+    ],
     "points": 10
    },
    {
     "answer": "Buy bread",
-    "aliases": [],
+    "aliases": [
+     "bread",
+     "get bread"
+    ],
     "points": 10
    },
    {
     "answer": "Buy salt",
     "aliases": [
-     "Get rock salt"
+     "Get rock salt",
+     "salt",
+     "get salt"
     ],
     "points": 10
    },
    {
     "answer": "Get a shovel",
     "aliases": [
-     "Buy a shovel"
+     "Buy a shovel",
+     "shovel",
+     "shovels",
+     "buy shovel"
     ],
     "points": 10
    },
    {
     "answer": "Get gas",
     "aliases": [
-     "Fill up the car"
+     "Fill up the car",
+     "gas",
+     "fill up gas",
+     "get gas for the car"
     ],
     "points": 10
    },
    {
     "answer": "Charge phone",
     "aliases": [
-     "Charge devices"
+     "Charge devices",
+     "charge their phone",
+     "charge phones"
     ],
     "points": 10
    },
    {
     "answer": "Stock up on water",
     "aliases": [
-     "Buy water"
+     "Buy water",
+     "water",
+     "get water"
     ],
     "points": 10
    },
@@ -82838,27 +82946,42 @@
    },
    {
     "answer": "Get flashlights",
-    "aliases": [],
+    "aliases": [
+     "flashlight",
+     "buy flashlights"
+    ],
     "points": 25
    },
    {
     "answer": "Buy batteries",
-    "aliases": [],
+    "aliases": [
+     "batteries",
+     "get batteries"
+    ],
     "points": 25
    },
    {
     "answer": "Move the car",
-    "aliases": [],
+    "aliases": [
+     "move car",
+     "move their car"
+    ],
     "points": 25
    },
    {
     "answer": "Get candles",
-    "aliases": [],
+    "aliases": [
+     "candles",
+     "buy candles"
+    ],
     "points": 25
    },
    {
     "answer": "Buy toilet paper",
-    "aliases": [],
+    "aliases": [
+     "toilet paper",
+     "get toilet paper"
+    ],
     "points": 25
    },
    {
@@ -82875,7 +82998,10 @@
    },
    {
     "answer": "Get firewood",
-    "aliases": [],
+    "aliases": [
+     "buy firewood",
+     "firewood"
+    ],
     "points": 25
    },
    {
@@ -82885,7 +83011,10 @@
    },
    {
     "answer": "Get blankets",
-    "aliases": [],
+    "aliases": [
+     "blankets",
+     "buy blankets"
+    ],
     "points": 25
    },
    {
@@ -82907,7 +83036,10 @@
    },
    {
     "answer": "Get a generator",
-    "aliases": [],
+    "aliases": [
+     "buy a generator",
+     "generator"
+    ],
     "points": 45
    },
    {
@@ -83360,7 +83492,9 @@
    },
    {
     "answer": "Shrimp",
-    "aliases": [],
+    "aliases": [
+     "prawns"
+    ],
     "points": 10
    },
    {
@@ -83379,7 +83513,9 @@
    },
    {
     "answer": "Fish and chips",
-    "aliases": [],
+    "aliases": [
+     "fish n chips"
+    ],
     "points": 10
    },
    {
@@ -83400,7 +83536,8 @@
    {
     "answer": "Calamari",
     "aliases": [
-     "Fried calamari"
+     "Fried calamari",
+     "Squid"
     ],
     "points": 10
    },
@@ -83615,7 +83752,9 @@
    },
    {
     "answer": "White wine",
-    "aliases": [],
+    "aliases": [
+     "wine"
+    ],
     "points": 45
    },
    {
@@ -83635,6 +83774,21 @@
    },
    {
     "answer": "Sea bass",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Soda",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Soup",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Chicken",
     "aliases": [],
     "points": 45
    },
@@ -83843,11 +83997,6 @@
    },
    {
     "answer": "Blackened fish",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Squid",
     "aliases": [],
     "points": 70
    },
@@ -84078,11 +84227,6 @@
     "points": 100
    },
    {
-    "answer": "Whale",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Portuguese kale soup",
     "aliases": [],
     "points": 100
@@ -84127,7 +84271,8 @@
     "answer": "Suitcase",
     "aliases": [
      "Luggage",
-     "Bags"
+     "Bags",
+     "baggage"
     ],
     "points": 10
    },
@@ -84139,7 +84284,9 @@
    {
     "answer": "TSA",
     "aliases": [
-     "Security"
+     "Security",
+     "TSA agent",
+     "airport security"
     ],
     "points": 10
    },
@@ -84190,7 +84337,8 @@
    {
     "answer": "Tickets",
     "aliases": [
-     "Boarding pass"
+     "Boarding pass",
+     "plane ticket"
     ],
     "points": 25
    },
@@ -84258,8 +84406,14 @@
    {
     "answer": "Long line",
     "aliases": [
-     "Lines"
+     "Lines",
+     "security line"
     ],
+    "points": 25
+   },
+   {
+    "answer": "Coffee",
+    "aliases": [],
     "points": 25
    },
    {
@@ -84483,6 +84637,18 @@
     "points": 45
    },
    {
+    "answer": "Signs",
+    "aliases": [
+     "Screens"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Cars",
+    "aliases": [],
+    "points": 45
+   },
+   {
     "answer": "Helicopter",
     "aliases": [],
     "points": 70
@@ -84548,10 +84714,8 @@
     "points": 70
    },
    {
-    "answer": "Priest",
-    "aliases": [
-     "Chapel"
-    ],
+    "answer": "Chapel",
+    "aliases": [],
     "points": 70
    },
    {
@@ -84755,6 +84919,11 @@
    },
    {
     "answer": "Tip jar",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Trains",
     "aliases": [],
     "points": 70
    },
@@ -208989,7 +209158,9 @@
    },
    {
     "answer": "Notebook",
-    "aliases": [],
+    "aliases": [
+     "notepad"
+    ],
     "points": 10
    },
    {
@@ -209001,7 +209172,10 @@
    },
    {
     "answer": "Backpack",
-    "aliases": [],
+    "aliases": [
+     "bookbag",
+     "book bag"
+    ],
     "points": 10
    },
    {
@@ -209065,7 +209239,10 @@
    },
    {
     "answer": "Pencil case",
-    "aliases": [],
+    "aliases": [
+     "pencil pouch",
+     "pencil box"
+    ],
     "points": 25
    },
    {
@@ -209100,7 +209277,8 @@
    {
     "answer": "Index cards",
     "aliases": [
-     "Flash cards"
+     "Flash cards",
+     "notecards"
     ],
     "points": 25
    },
@@ -209153,7 +209331,8 @@
    {
     "answer": "White-out",
     "aliases": [
-     "Correction tape"
+     "Correction tape",
+     "Wite-Out pen"
     ],
     "points": 45
    },
@@ -209473,11 +209652,6 @@
     "points": 70
    },
    {
-    "answer": "Wite-Out pen",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Trapper Keeper",
     "aliases": [],
     "points": 70
@@ -209625,11 +209799,6 @@
     "points": 100
    },
    {
-    "answer": "Protractor compass set",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Fidget spinner",
     "aliases": [],
     "points": 100
@@ -209747,7 +209916,10 @@
    {
     "answer": "Red cups",
     "aliases": [
-     "Solo cups"
+     "Solo cups",
+     "cups",
+     "plastic cups",
+     "red solo cup"
     ],
     "points": 10
    },
@@ -209759,7 +209931,9 @@
    {
     "answer": "Alcohol",
     "aliases": [
-     "Drinks"
+     "Drinks",
+     "liquor",
+     "booze"
     ],
     "points": 10
    },
@@ -209811,7 +209985,8 @@
    {
     "answer": "Chips",
     "aliases": [
-     "Snacks"
+     "Snacks",
+     "food"
     ],
     "points": 25
    },
@@ -209874,7 +210049,9 @@
    },
    {
     "answer": "Ping pong table",
-    "aliases": [],
+    "aliases": [
+     "beer pong table"
+    ],
     "points": 25
    },
    {
@@ -210592,12 +210769,17 @@
   "answers": [
    {
     "answer": "Keys",
-    "aliases": [],
+    "aliases": [
+     "car keys",
+     "house keys"
+    ],
     "points": 10
    },
    {
     "answer": "Phone",
-    "aliases": [],
+    "aliases": [
+     "cell phone"
+    ],
     "points": 10
    },
    {
@@ -210608,7 +210790,8 @@
    {
     "answer": "Remote",
     "aliases": [
-     "TV remote"
+     "TV remote",
+     "remote control"
     ],
     "points": 10
    },
@@ -210687,7 +210870,9 @@
    },
    {
     "answer": "Charger",
-    "aliases": [],
+    "aliases": [
+     "phone charger"
+    ],
     "points": 25
    },
    {
@@ -210927,11 +211112,6 @@
    },
    {
     "answer": "Focus",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Socks in the dryer",
     "aliases": [],
     "points": 45
    },
@@ -211399,11 +211579,6 @@
     "points": 100
    },
    {
-    "answer": "Their marbles collection",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Rubber ducks",
     "aliases": [],
     "points": 100
@@ -211445,11 +211620,6 @@
    },
    {
     "answer": "Streak",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Fingers",
     "aliases": [],
     "points": 100
    },
@@ -211500,19 +211670,25 @@
    },
    {
     "answer": "Biology",
-    "aliases": [],
+    "aliases": [
+     "bio"
+    ],
     "points": 10
    },
    {
     "answer": "Chemistry",
-    "aliases": [],
+    "aliases": [
+     "chem"
+    ],
     "points": 10
    },
    {
     "answer": "Gym",
     "aliases": [
      "PE",
-     "Physical education"
+     "Physical education",
+     "gym class",
+     "phys ed"
     ],
     "points": 10
    },
@@ -211523,7 +211699,9 @@
    },
    {
     "answer": "Algebra",
-    "aliases": [],
+    "aliases": [
+     "algebra 1"
+    ],
     "points": 10
    },
    {
@@ -211543,7 +211721,9 @@
    },
    {
     "answer": "Calculus",
-    "aliases": [],
+    "aliases": [
+     "calc"
+    ],
     "points": 25
    },
    {
@@ -211577,12 +211757,16 @@
    },
    {
     "answer": "Statistics",
-    "aliases": [],
+    "aliases": [
+     "stats"
+    ],
     "points": 25
    },
    {
     "answer": "Psychology",
-    "aliases": [],
+    "aliases": [
+     "psych"
+    ],
     "points": 25
    },
    {
@@ -211594,12 +211778,17 @@
    },
    {
     "answer": "Economics",
-    "aliases": [],
+    "aliases": [
+     "econ"
+    ],
     "points": 25
    },
    {
     "answer": "Computer science",
-    "aliases": [],
+    "aliases": [
+     "comp sci",
+     "cs"
+    ],
     "points": 25
    },
    {
@@ -211619,7 +211808,9 @@
    },
    {
     "answer": "Pre-calculus",
-    "aliases": [],
+    "aliases": [
+     "pre-calc"
+    ],
     "points": 25
    },
    {
@@ -211634,7 +211825,9 @@
    },
    {
     "answer": "Trigonometry",
-    "aliases": [],
+    "aliases": [
+     "trig"
+    ],
     "points": 25
    },
    {
@@ -211734,7 +211927,8 @@
    {
     "answer": "Cooking",
     "aliases": [
-     "Culinary arts"
+     "Culinary arts",
+     "Culinary science"
     ],
     "points": 45
    },
@@ -212077,11 +212271,6 @@
     "points": 70
    },
    {
-    "answer": "Woodworking 2",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Mythology",
     "aliases": [],
     "points": 70
@@ -212304,11 +212493,6 @@
     "points": 100
    },
    {
-    "answer": "Astronomy lab",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Logic",
     "aliases": [],
     "points": 100
@@ -212325,11 +212509,6 @@
    },
    {
     "answer": "Sanskrit",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Culinary science",
     "aliases": [],
     "points": 100
    },
@@ -212474,14 +212653,20 @@
    {
     "answer": "Dog ate it",
     "aliases": [
-     "My dog ate it"
+     "My dog ate it",
+     "dog ate my homework",
+     "my dog ate my homework",
+     "the dog ate my homework"
     ],
     "points": 10
    },
    {
     "answer": "Forgot",
     "aliases": [
-     "I forgot"
+     "I forgot",
+     "forgot it",
+     "forgot about it",
+     "I forgot to do it"
     ],
     "points": 10
    },
@@ -212494,12 +212679,17 @@
    },
    {
     "answer": "Lost it",
-    "aliases": [],
+    "aliases": [
+     "I lost it",
+     "lost my homework"
+    ],
     "points": 10
    },
    {
     "answer": "Left it at home",
-    "aliases": [],
+    "aliases": [
+     "forgot it at home"
+    ],
     "points": 10
    },
    {
@@ -212510,14 +212700,20 @@
    {
     "answer": "No time",
     "aliases": [
-     "Too busy"
+     "Too busy",
+     "busy",
+     "I was busy",
+     "didn't have time"
     ],
     "points": 10
    },
    {
     "answer": "Computer died",
     "aliases": [
-     "Computer crashed"
+     "Computer crashed",
+     "computer broke",
+     "laptop died",
+     "laptop broke"
     ],
     "points": 10
    },
@@ -212531,7 +212727,10 @@
    {
     "answer": "Internet was down",
     "aliases": [
-     "Wi-Fi was down"
+     "Wi-Fi was down",
+     "no internet",
+     "wifi down",
+     "no wifi"
     ],
     "points": 25
    },
@@ -212568,7 +212767,10 @@
    },
    {
     "answer": "Too tired",
-    "aliases": [],
+    "aliases": [
+     "tired",
+     "I was tired"
+    ],
     "points": 25
    },
    {
@@ -213141,16 +213343,6 @@
     "answer": "Earthquake",
     "aliases": [],
     "points": 100
-   },
-   {
-    "answer": "Quantum",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Origami",
-    "aliases": [],
-    "points": 100
    }
   ]
  },
@@ -213168,130 +213360,196 @@
    {
     "answer": "Dishes",
     "aliases": [
-     "Washing dishes"
+     "Washing dishes",
+     "wash dishes",
+     "do the dishes",
+     "do dishes",
+     "wash the dishes"
     ],
     "points": 10
    },
    {
     "answer": "Laundry",
-    "aliases": [],
+    "aliases": [
+     "do laundry",
+     "do the laundry",
+     "wash clothes"
+    ],
     "points": 10
    },
    {
     "answer": "Vacuuming",
-    "aliases": [],
+    "aliases": [
+     "vacuum"
+    ],
     "points": 10
    },
    {
     "answer": "Taking out the trash",
     "aliases": [
-     "Trash"
+     "Trash",
+     "take out the trash",
+     "take out trash",
+     "garbage",
+     "taking out the garbage"
     ],
     "points": 10
    },
    {
     "answer": "Sweeping",
-    "aliases": [],
+    "aliases": [
+     "sweep",
+     "sweep the floor"
+    ],
     "points": 10
    },
    {
     "answer": "Mopping",
-    "aliases": [],
+    "aliases": [
+     "mop",
+     "mop the floor"
+    ],
     "points": 10
    },
    {
     "answer": "Cleaning the bathroom",
-    "aliases": [],
+    "aliases": [
+     "clean the bathroom",
+     "clean bathroom"
+    ],
     "points": 10
    },
    {
     "answer": "Making the bed",
-    "aliases": [],
+    "aliases": [
+     "make the bed",
+     "make your bed",
+     "making your bed"
+    ],
     "points": 10
    },
    {
     "answer": "Mowing the lawn",
-    "aliases": [],
+    "aliases": [
+     "mow the lawn",
+     "mowing",
+     "mow"
+    ],
     "points": 10
    },
    {
     "answer": "Dusting",
-    "aliases": [],
+    "aliases": [
+     "dust"
+    ],
     "points": 10
    },
    {
     "answer": "Cleaning",
-    "aliases": [],
+    "aliases": [
+     "clean"
+    ],
     "points": 25
    },
    {
     "answer": "Cooking",
-    "aliases": [],
+    "aliases": [
+     "cook"
+    ],
     "points": 25
    },
    {
     "answer": "Folding clothes",
     "aliases": [
-     "Folding laundry"
+     "Folding laundry",
+     "fold clothes",
+     "fold laundry",
+     "folding"
     ],
     "points": 25
    },
    {
     "answer": "Walking the dog",
-    "aliases": [],
+    "aliases": [
+     "walk the dog",
+     "walk dog"
+    ],
     "points": 25
    },
    {
     "answer": "Raking leaves",
-    "aliases": [],
+    "aliases": [
+     "rake leaves",
+     "raking"
+    ],
     "points": 25
    },
    {
     "answer": "Cleaning your room",
-    "aliases": [],
+    "aliases": [
+     "clean your room",
+     "clean room",
+     "clean my room"
+    ],
     "points": 25
    },
    {
     "answer": "Shoveling snow",
     "aliases": [
-     "Shoveling"
+     "Shoveling",
+     "shovel snow",
+     "shovel"
     ],
     "points": 25
    },
    {
     "answer": "Setting the table",
-    "aliases": [],
+    "aliases": [
+     "set the table"
+    ],
     "points": 25
    },
    {
     "answer": "Feeding the pets",
     "aliases": [
-     "Feeding the dog"
+     "Feeding the dog",
+     "feed the dog",
+     "feed the pets",
+     "feed the cat"
     ],
     "points": 25
    },
    {
     "answer": "Emptying the dishwasher",
     "aliases": [
-     "Unloading the dishwasher"
+     "Unloading the dishwasher",
+     "empty the dishwasher",
+     "unload the dishwasher"
     ],
     "points": 25
    },
    {
     "answer": "Ironing",
-    "aliases": [],
+    "aliases": [
+     "iron"
+    ],
     "points": 25
    },
    {
     "answer": "Cleaning windows",
     "aliases": [
-     "Washing windows"
+     "Washing windows",
+     "clean windows",
+     "wash windows"
     ],
     "points": 25
    },
    {
     "answer": "Watering plants",
-    "aliases": [],
+    "aliases": [
+     "water plants",
+     "water the plants"
+    ],
     "points": 25
    },
    {
@@ -213301,24 +213559,31 @@
    },
    {
     "answer": "Loading the dishwasher",
-    "aliases": [],
+    "aliases": [
+     "load the dishwasher"
+    ],
     "points": 25
    },
    {
     "answer": "Recycling",
-    "aliases": [],
+    "aliases": [
+     "recycle"
+    ],
     "points": 45
    },
    {
     "answer": "Cleaning the toilet",
     "aliases": [
-     "Scrubbing the toilet"
+     "Scrubbing the toilet",
+     "clean the toilet"
     ],
     "points": 45
    },
    {
     "answer": "Cleaning the kitchen",
-    "aliases": [],
+    "aliases": [
+     "clean the kitchen"
+    ],
     "points": 45
    },
    {
@@ -213333,7 +213598,9 @@
    },
    {
     "answer": "Washing the car",
-    "aliases": [],
+    "aliases": [
+     "wash the car"
+    ],
     "points": 45
    },
    {
@@ -213813,7 +214080,11 @@
     "aliases": [
      "Eat dinner",
      "Go to dinner",
-     "Eat"
+     "Eat",
+     "restaurant",
+     "go to a restaurant",
+     "get dinner",
+     "have dinner"
     ],
     "points": 10
    },
@@ -213821,13 +214092,17 @@
     "answer": "Movie",
     "aliases": [
      "Go to the movies",
-     "Watch a movie"
+     "Watch a movie",
+     "see a movie",
+     "watch movies"
     ],
     "points": 10
    },
    {
     "answer": "Kiss",
-    "aliases": [],
+    "aliases": [
+     "make out"
+    ],
     "points": 10
    },
    {
@@ -213858,7 +214133,9 @@
    },
    {
     "answer": "Hold hands",
-    "aliases": [],
+    "aliases": [
+     "holding hands"
+    ],
     "points": 10
    },
    {
@@ -213870,12 +214147,16 @@
    },
    {
     "answer": "Bowling",
-    "aliases": [],
+    "aliases": [
+     "go bowling"
+    ],
     "points": 10
    },
    {
     "answer": "Mini golf",
-    "aliases": [],
+    "aliases": [
+     "play mini golf"
+    ],
     "points": 25
    },
    {
@@ -213924,7 +214205,9 @@
    },
    {
     "answer": "Ice skating",
-    "aliases": [],
+    "aliases": [
+     "go ice skating"
+    ],
     "points": 25
    },
    {
@@ -214715,7 +214998,8 @@
    {
     "answer": "Disney+",
     "aliases": [
-     "Disney Plus"
+     "Disney Plus",
+     "Disney"
     ],
     "points": 10
    },
@@ -214736,7 +215020,9 @@
     "answer": "Amazon Prime",
     "aliases": [
      "Prime Video",
-     "Amazon Prime Video"
+     "Amazon Prime Video",
+     "Prime",
+     "Amazon"
     ],
     "points": 10
    },
@@ -214758,7 +215044,8 @@
    {
     "answer": "Paramount+",
     "aliases": [
-     "Paramount Plus"
+     "Paramount Plus",
+     "Paramount"
     ],
     "points": 10
    },
@@ -215152,11 +215439,6 @@
     "points": 70
    },
    {
-    "answer": "Napster 2",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "UFC Fight Pass",
     "aliases": [],
     "points": 70
@@ -215227,6 +215509,18 @@
    },
    {
     "answer": "Radio Garden",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "MGM+",
+    "aliases": [
+     "Epix"
+    ],
+    "points": 70
+   },
+   {
+    "answer": "Cinemax",
     "aliases": [],
     "points": 70
    },
@@ -215571,7 +215865,9 @@
   "answers": [
    {
     "answer": "Chips",
-    "aliases": [],
+    "aliases": [
+     "potato chips"
+    ],
     "points": 10
    },
    {
@@ -215588,7 +215884,9 @@
    },
    {
     "answer": "Water",
-    "aliases": [],
+    "aliases": [
+     "bottled water"
+    ],
     "points": 10
    },
    {
@@ -215710,7 +216008,9 @@
    },
    {
     "answer": "Chocolate",
-    "aliases": [],
+    "aliases": [
+     "chocolate bar"
+    ],
     "points": 25
    },
    {
@@ -215942,6 +216242,19 @@
    },
    {
     "answer": "Combos",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Gummy bears",
+    "aliases": [
+     "Gummies",
+     "Haribo"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Nerds",
     "aliases": [],
     "points": 45
    },
@@ -256883,7 +257196,8 @@
    {
     "answer": "Panda",
     "aliases": [
-     "Giant panda"
+     "Giant panda",
+     "panda bear"
     ],
     "points": 25
    },
@@ -256983,7 +257297,9 @@
    },
    {
     "answer": "Wolf",
-    "aliases": [],
+    "aliases": [
+     "wolves"
+    ],
     "points": 45
    },
    {
@@ -257099,6 +257415,16 @@
    },
    {
     "answer": "Warthog",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Bird",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Fish",
     "aliases": [],
     "points": 45
    },
@@ -257443,6 +257769,11 @@
    },
    {
     "answer": "Butterfly",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Sea turtle",
     "aliases": [],
     "points": 70
    },
@@ -258521,7 +258852,9 @@
    },
    {
     "answer": "Hearts of palm",
-    "aliases": [],
+    "aliases": [
+     "Heart of palm"
+    ],
     "points": 100
    },
    {
@@ -258588,11 +258921,6 @@
    },
    {
     "answer": "Wasabi",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Heart of palm",
     "aliases": [],
     "points": 100
    }
@@ -258774,7 +259102,9 @@
    },
    {
     "answer": "Olive",
-    "aliases": [],
+    "aliases": [
+     "Olive green"
+    ],
     "points": 45
    },
    {
@@ -258833,6 +259163,26 @@
     "points": 45
    },
    {
+    "answer": "Light blue",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Dark blue",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Light green",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Dark green",
+    "aliases": [],
+    "points": 45
+   },
+   {
     "answer": "Ivory",
     "aliases": [],
     "points": 70
@@ -258849,7 +259199,9 @@
    },
    {
     "answer": "Mustard",
-    "aliases": [],
+    "aliases": [
+     "Mustard yellow"
+    ],
     "points": 70
    },
    {
@@ -258908,16 +259260,6 @@
     "points": 70
    },
    {
-    "answer": "Light blue",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Dark blue",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Neon green",
     "aliases": [],
     "points": 70
@@ -258939,7 +259281,9 @@
    },
    {
     "answer": "Eggplant",
-    "aliases": [],
+    "aliases": [
+     "Aubergine"
+    ],
     "points": 70
    },
    {
@@ -259030,21 +259374,6 @@
     "points": 70
    },
    {
-    "answer": "Olive green",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Light green",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Dark green",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Light pink",
     "aliases": [],
     "points": 70
@@ -259076,6 +259405,36 @@
    },
    {
     "answer": "Blood orange",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Burnt orange",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Dark purple",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Light purple",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Dark red",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Light brown",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Sea green",
     "aliases": [],
     "points": 70
    },
@@ -259274,11 +259633,6 @@
     "points": 100
    },
    {
-    "answer": "Aubergine",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Amethyst",
     "aliases": [],
     "points": 100
@@ -259295,11 +259649,6 @@
    },
    {
     "answer": "Tyrian purple",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Burnt orange",
     "aliases": [],
     "points": 100
    },
@@ -259409,11 +259758,6 @@
     "points": 100
    },
    {
-    "answer": "Mustard yellow",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Jet black",
     "aliases": [],
     "points": 100
@@ -259482,7 +259826,9 @@
    },
    {
     "answer": "Swimming",
-    "aliases": [],
+    "aliases": [
+     "swim"
+    ],
     "points": 25
    },
    {
@@ -259525,7 +259871,9 @@
    {
     "answer": "Running",
     "aliases": [
-     "Cross country"
+     "Cross country",
+     "run",
+     "jogging"
     ],
     "points": 25
    },
@@ -259536,7 +259884,9 @@
    },
    {
     "answer": "Skiing",
-    "aliases": [],
+    "aliases": [
+     "ski"
+    ],
     "points": 25
    },
    {
@@ -260133,16 +260483,13 @@
    },
    {
     "answer": "Ax throwing",
-    "aliases": [],
+    "aliases": [
+     "axe throwing"
+    ],
     "points": 100
    },
    {
     "answer": "Arm wrestling",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Curling stones",
     "aliases": [],
     "points": 100
    },
@@ -260195,11 +260542,6 @@
    },
    {
     "answer": "Snowshoeing",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Luge relay",
     "aliases": [],
     "points": 100
    },
@@ -260400,7 +260742,9 @@
    },
    {
     "answer": "Sausage",
-    "aliases": [],
+    "aliases": [
+     "Italian sausage"
+    ],
     "points": 10
    },
    {
@@ -260500,7 +260844,8 @@
    {
     "answer": "Sauce",
     "aliases": [
-     "Tomato sauce"
+     "Tomato sauce",
+     "marinara"
     ],
     "points": 25
    },
@@ -260682,6 +261027,18 @@
     "aliases": [
      "Fries"
     ],
+    "points": 45
+   },
+   {
+    "answer": "Vegetables",
+    "aliases": [
+     "Veggies"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Hot peppers",
+    "aliases": [],
     "points": 45
    },
    {
@@ -261521,13 +261878,16 @@
     "answer": "Reese's",
     "aliases": [
      "Reese's Peanut Butter Cups",
-     "Peanut butter cups"
+     "Peanut butter cups",
+     "Reese's cup"
     ],
     "points": 10
    },
    {
     "answer": "M&Ms",
-    "aliases": [],
+    "aliases": [
+     "peanut M&Ms"
+    ],
     "points": 10
    },
    {
@@ -261550,7 +261910,9 @@
    },
    {
     "answer": "Sour Patch Kids",
-    "aliases": [],
+    "aliases": [
+     "Sour Patch"
+    ],
     "points": 10
    },
    {
@@ -261610,7 +261972,8 @@
    {
     "answer": "Lollipop",
     "aliases": [
-     "Lollipops"
+     "Lollipops",
+     "sucker"
     ],
     "points": 25
    },
@@ -261823,7 +262186,9 @@
    },
    {
     "answer": "Werther's",
-    "aliases": [],
+    "aliases": [
+     "Werther's Original"
+    ],
     "points": 45
    },
    {
@@ -261933,7 +262298,9 @@
    },
    {
     "answer": "SweeTarts",
-    "aliases": [],
+    "aliases": [
+     "sweet tarts"
+    ],
     "points": 70
    },
    {
@@ -262053,11 +262420,6 @@
     "points": 70
    },
    {
-    "answer": "Werther's Original",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Cow Tales",
     "aliases": [],
     "points": 70
@@ -262162,11 +262524,6 @@
     "points": 70
    },
    {
-    "answer": "Smarties rockets",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Candy buttons",
     "aliases": [],
     "points": 70
@@ -262232,11 +262589,6 @@
    },
    {
     "answer": "Jawbreaker",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Snickers ice cream",
     "aliases": [],
     "points": 70
    },
@@ -262664,7 +263016,10 @@
    },
    {
     "answer": "Froot Loops",
-    "aliases": [],
+    "aliases": [
+     "Fruit Loops",
+     "Fruit Loop"
+    ],
     "points": 10
    },
    {
@@ -262906,6 +263261,13 @@
    {
     "answer": "Cinnamon Chex",
     "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Quaker",
+    "aliases": [
+     "Quaker Oats"
+    ],
     "points": 45
    },
    {
@@ -263401,17 +263763,23 @@
   "answers": [
    {
     "answer": "Superman",
-    "aliases": [],
+    "aliases": [
+     "Clark Kent"
+    ],
     "points": 10
    },
    {
     "answer": "Batman",
-    "aliases": [],
+    "aliases": [
+     "Bruce Wayne"
+    ],
     "points": 10
    },
    {
     "answer": "Spider-Man",
-    "aliases": [],
+    "aliases": [
+     "Peter Parker"
+    ],
     "points": 10
    },
    {
@@ -263421,7 +263789,9 @@
    },
    {
     "answer": "Iron Man",
-    "aliases": [],
+    "aliases": [
+     "Tony Stark"
+    ],
     "points": 10
    },
    {
@@ -263495,7 +263865,9 @@
    },
    {
     "answer": "Doctor Strange",
-    "aliases": [],
+    "aliases": [
+     "Dr Strange"
+    ],
     "points": 25
    },
    {
@@ -264124,6 +264496,16 @@
     "points": 70
    },
    {
+    "answer": "Black Adam",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Ironheart",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Kid Flash",
     "aliases": [],
     "points": 100
@@ -264493,11 +264875,6 @@
     "points": 100
    },
    {
-    "answer": "Man of Action",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Atom Eve",
     "aliases": [],
     "points": 100
@@ -264663,20 +265040,25 @@
     "answer": "Super Mario Bros",
     "aliases": [
      "Mario",
-     "Super Mario"
+     "Super Mario",
+     "Mario Bros"
     ],
     "points": 10
    },
    {
     "answer": "Call of Duty",
     "aliases": [
-     "COD"
+     "COD",
+     "Black Ops",
+     "Modern Warfare"
     ],
     "points": 10
    },
    {
     "answer": "Mario Kart",
-    "aliases": [],
+    "aliases": [
+     "Mario Kart 8"
+    ],
     "points": 10
    },
    {
@@ -264687,7 +265069,9 @@
    {
     "answer": "Grand Theft Auto",
     "aliases": [
-     "GTA"
+     "GTA",
+     "GTA 5",
+     "GTA V"
     ],
     "points": 10
    },
@@ -264726,7 +265110,11 @@
    },
    {
     "answer": "FIFA",
-    "aliases": [],
+    "aliases": [
+     "EA FC",
+     "FC 25",
+     "FC 26"
+    ],
     "points": 25
    },
    {
@@ -264737,7 +265125,8 @@
    {
     "answer": "The Sims",
     "aliases": [
-     "Sims"
+     "Sims",
+     "Sims 4"
     ],
     "points": 25
    },
@@ -264745,7 +265134,8 @@
     "answer": "Super Smash Bros",
     "aliases": [
      "Smash Bros",
-     "Smash"
+     "Smash",
+     "Smash Ultimate"
     ],
     "points": 25
    },
@@ -264827,7 +265217,8 @@
    {
     "answer": "Red Dead Redemption",
     "aliases": [
-     "Red Dead"
+     "Red Dead",
+     "Red Dead Redemption 2"
     ],
     "points": 45
    },
@@ -264848,7 +265239,9 @@
    },
    {
     "answer": "Stardew Valley",
-    "aliases": [],
+    "aliases": [
+     "Stardew"
+    ],
     "points": 45
    },
    {
@@ -265029,7 +265422,9 @@
    },
    {
     "answer": "Rainbow Six Siege",
-    "aliases": [],
+    "aliases": [
+     "Rainbow Six"
+    ],
     "points": 45
    },
    {
@@ -265098,6 +265493,11 @@
    },
    {
     "answer": "Geometry Dash",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Brawl Stars",
     "aliases": [],
     "points": 45
    },
@@ -265776,6 +266176,14 @@
     "answer": "Jackbox",
     "aliases": [
      "Jackbox Party Pack"
+    ],
+    "points": 70
+   },
+   {
+    "answer": "Batman Arkham",
+    "aliases": [
+     "Arkham Knight",
+     "Arkham City"
     ],
     "points": 70
    },
@@ -266693,7 +267101,9 @@
    },
    {
     "answer": "Lucid",
-    "aliases": [],
+    "aliases": [
+     "Lucid Motors"
+    ],
     "points": 70
    },
    {
@@ -266947,7 +267357,9 @@
    },
    {
     "answer": "MG",
-    "aliases": [],
+    "aliases": [
+     "MG Motor"
+    ],
     "points": 100
    },
    {
@@ -267220,11 +267632,6 @@
     "points": 100
    },
    {
-    "answer": "MG Motor",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Proton",
     "aliases": [],
     "points": 100
@@ -267239,11 +267646,6 @@
     "aliases": [
      "Maruti Suzuki"
     ],
-    "points": 100
-   },
-   {
-    "answer": "Lucid Motors",
-    "aliases": [],
     "points": 100
    },
    {
@@ -267303,7 +267705,9 @@
    },
    {
     "answer": "Knife",
-    "aliases": [],
+    "aliases": [
+     "knives"
+    ],
     "points": 10
    },
    {
@@ -267324,7 +267728,8 @@
    {
     "answer": "Plate",
     "aliases": [
-     "Plates"
+     "Plates",
+     "dishes"
     ],
     "points": 10
    },
@@ -267337,7 +267742,9 @@
    },
    {
     "answer": "Pot",
-    "aliases": [],
+    "aliases": [
+     "pots and pans"
+    ],
     "points": 25
    },
    {
@@ -267353,7 +267760,8 @@
    {
     "answer": "Cup",
     "aliases": [
-     "Glass"
+     "Glass",
+     "glasses"
     ],
     "points": 25
    },
@@ -267624,7 +268032,9 @@
    },
    {
     "answer": "Dish towel",
-    "aliases": [],
+    "aliases": [
+     "Tea towel"
+    ],
     "points": 45
    },
    {
@@ -267651,6 +268061,16 @@
    },
    {
     "answer": "Butter",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Towel",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Soap",
     "aliases": [],
     "points": 45
    },
@@ -268098,6 +268518,11 @@
     "points": 70
    },
    {
+    "answer": "Stool",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Mandoline",
     "aliases": [],
     "points": 100
@@ -268401,11 +268826,6 @@
     "points": 100
    },
    {
-    "answer": "Tea towel",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Cake stand",
     "aliases": [],
     "points": 100
@@ -268542,17 +268962,24 @@
   "answers": [
    {
     "answer": "Towel",
-    "aliases": [],
+    "aliases": [
+     "beach towel"
+    ],
     "points": 10
    },
    {
     "answer": "Sunscreen",
-    "aliases": [],
+    "aliases": [
+     "sunblock",
+     "suntan lotion"
+    ],
     "points": 10
    },
    {
     "answer": "Umbrella",
-    "aliases": [],
+    "aliases": [
+     "beach umbrella"
+    ],
     "points": 10
    },
    {
@@ -268560,7 +268987,8 @@
     "aliases": [
      "Bathing suit",
      "Bikini",
-     "Trunks"
+     "Trunks",
+     "swim trunks"
     ],
     "points": 10
    },
@@ -268600,7 +269028,9 @@
    },
    {
     "answer": "Hat",
-    "aliases": [],
+    "aliases": [
+     "sun hat"
+    ],
     "points": 25
    },
    {
@@ -268620,7 +269050,8 @@
    {
     "answer": "Bucket",
     "aliases": [
-     "Pail"
+     "Pail",
+     "sand bucket"
     ],
     "points": 25
    },
@@ -268766,7 +269197,8 @@
    {
     "answer": "Headphones",
     "aliases": [
-     "AirPods"
+     "AirPods",
+     "earbuds"
     ],
     "points": 45
    },
@@ -269536,7 +269968,9 @@
    },
    {
     "answer": "Burger King",
-    "aliases": [],
+    "aliases": [
+     "BK"
+    ],
     "points": 10
    },
    {
@@ -269629,7 +270063,9 @@
    },
    {
     "answer": "Sonic",
-    "aliases": [],
+    "aliases": [
+     "Sonic Drive-In"
+    ],
     "points": 25
    },
    {
@@ -269646,7 +270082,9 @@
    },
    {
     "answer": "Panda Express",
-    "aliases": [],
+    "aliases": [
+     "Panda"
+    ],
     "points": 25
    },
    {
@@ -269735,11 +270173,6 @@
     "points": 45
    },
    {
-    "answer": "Buffalo Wild Wings",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Krispy Kreme",
     "aliases": [],
     "points": 45
@@ -269778,7 +270211,9 @@
    },
    {
     "answer": "Bojangles",
-    "aliases": [],
+    "aliases": [
+     "Bojangles Famous"
+    ],
     "points": 45
    },
    {
@@ -269844,7 +270279,9 @@
    },
    {
     "answer": "Steak 'n Shake",
-    "aliases": [],
+    "aliases": [
+     "Steak and Shake"
+    ],
     "points": 70
    },
    {
@@ -270155,11 +270592,6 @@
     "points": 70
    },
    {
-    "answer": "Chuy's",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Taco John's",
     "aliases": [],
     "points": 70
@@ -270267,41 +270699,6 @@
    },
    {
     "answer": "Krispy Krunchy Chicken",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Waffle House",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "IHOP",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Denny's",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Chili's",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Applebee's",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Cheesecake Factory",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Red Robin",
     "aliases": [],
     "points": 70
    },
@@ -270416,11 +270813,6 @@
     "points": 100
    },
    {
-    "answer": "Old Chicago",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Fazoli's",
     "aliases": [],
     "points": 100
@@ -270517,11 +270909,6 @@
    },
    {
     "answer": "Biscuitville",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Bojangles Famous",
     "aliases": [],
     "points": 100
    },
@@ -270626,11 +271013,6 @@
     "points": 100
    },
    {
-    "answer": "Swiss Chalet",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Oporto",
     "aliases": [],
     "points": 100
@@ -270656,17 +271038,7 @@
     "points": 100
    },
    {
-    "answer": "Wagamama",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Itsu",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Yum China",
     "aliases": [],
     "points": 100
    },
@@ -270796,7 +271168,9 @@
    },
    {
     "answer": "Lemonade",
-    "aliases": [],
+    "aliases": [
+     "pink lemonade"
+    ],
     "points": 10
    },
    {
@@ -270831,7 +271205,9 @@
    },
    {
     "answer": "Iced tea",
-    "aliases": [],
+    "aliases": [
+     "ice tea"
+    ],
     "points": 25
    },
    {
@@ -270841,7 +271217,9 @@
    },
    {
     "answer": "Mountain Dew",
-    "aliases": [],
+    "aliases": [
+     "Mt Dew"
+    ],
     "points": 25
    },
    {
@@ -271124,7 +271502,8 @@
    {
     "answer": "Chai",
     "aliases": [
-     "Chai latte"
+     "Chai latte",
+     "Masala chai"
     ],
     "points": 45
    },
@@ -271167,6 +271546,21 @@
    },
    {
     "answer": "Grapefruit juice",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Ginger beer",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Orange soda",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Grape soda",
     "aliases": [],
     "points": 45
    },
@@ -271649,6 +272043,26 @@
     "points": 70
    },
    {
+    "answer": "Whole milk",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Lime juice",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Mango juice",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Virgin mojito",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Kvass",
     "aliases": [],
     "points": 100
@@ -271675,11 +272089,6 @@
    },
    {
     "answer": "Cel-Ray",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Manischewitz",
     "aliases": [],
     "points": 100
    },
@@ -271775,11 +272184,6 @@
    },
    {
     "answer": "Butter tea",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Masala chai",
     "aliases": [],
     "points": 100
    },
@@ -271918,11 +272322,6 @@
     "points": 100
    },
    {
-    "answer": "Coquito",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Mauby",
     "aliases": [],
     "points": 100
@@ -272021,11 +272420,6 @@
    },
    {
     "answer": "Barley water",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Ginger beer",
     "aliases": [],
     "points": 100
    },
@@ -272377,7 +272771,9 @@
     "answer": "Butt",
     "aliases": [
      "Buttocks",
-     "Bottom"
+     "Bottom",
+     "Rear end",
+     "bum"
     ],
     "points": 25
    },
@@ -272408,7 +272804,9 @@
    },
    {
     "answer": "Calf",
-    "aliases": [],
+    "aliases": [
+     "calves"
+    ],
     "points": 45
    },
    {
@@ -272518,7 +272916,10 @@
    },
    {
     "answer": "Pinky",
-    "aliases": [],
+    "aliases": [
+     "pinkie",
+     "pinky finger"
+    ],
     "points": 45
    },
    {
@@ -272937,11 +273338,6 @@
    },
    {
     "answer": "Breast",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Rear end",
     "aliases": [],
     "points": 70
    },
@@ -273428,7 +273824,10 @@
   "answers": [
    {
     "answer": "Christmas",
-    "aliases": [],
+    "aliases": [
+     "Xmas",
+     "Christmas Day"
+    ],
     "points": 10
    },
    {
@@ -273458,13 +273857,18 @@
     "answer": "Fourth of July",
     "aliases": [
      "Independence Day",
-     "July 4th"
+     "July 4th",
+     "4th of July",
+     "July 4",
+     "July Fourth"
     ],
     "points": 10
    },
    {
     "answer": "Valentine's Day",
-    "aliases": [],
+    "aliases": [
+     "Valentines"
+    ],
     "points": 10
    },
    {
@@ -273477,7 +273881,8 @@
    {
     "answer": "St Patrick's Day",
     "aliases": [
-     "St Paddy's Day"
+     "St Paddy's Day",
+     "Saint Patrick's Day"
     ],
     "points": 25
    },
@@ -273505,7 +273910,9 @@
     "answer": "MLK Day",
     "aliases": [
      "Martin Luther King Day",
-     "Martin Luther King Jr Day"
+     "Martin Luther King Jr Day",
+     "Martin Luther King",
+     "MLK"
     ],
     "points": 25
    },
@@ -273854,11 +274261,6 @@
    },
    {
     "answer": "Dragon Boat Festival",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Diwali eve",
     "aliases": [],
     "points": 70
    },
@@ -274425,11 +274827,6 @@
     "points": 100
    },
    {
-    "answer": "Lee's Birthday",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Kamehameha Day",
     "aliases": [],
     "points": 100
@@ -274451,11 +274848,6 @@
    },
    {
     "answer": "Mischief Night",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Punxsutawney Phil Day",
     "aliases": [],
     "points": 100
    },
@@ -274722,7 +275114,9 @@
    },
    {
     "answer": "Baby's breath",
-    "aliases": [],
+    "aliases": [
+     "Gypsophila"
+    ],
     "points": 45
    },
    {
@@ -274802,7 +275196,9 @@
    },
    {
     "answer": "Honeysuckle",
-    "aliases": [],
+    "aliases": [
+     "Honeysuckle vine"
+    ],
     "points": 45
    },
    {
@@ -274837,6 +275233,11 @@
    },
    {
     "answer": "Rhododendron",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Wildflower",
     "aliases": [],
     "points": 45
    },
@@ -274879,7 +275280,9 @@
    },
    {
     "answer": "Calla lily",
-    "aliases": [],
+    "aliases": [
+     "Zantedeschia"
+    ],
     "points": 70
    },
    {
@@ -275090,7 +275493,9 @@
    },
    {
     "answer": "Corpse flower",
-    "aliases": [],
+    "aliases": [
+     "Titan arum"
+    ],
     "points": 70
    },
    {
@@ -275137,11 +275542,6 @@
    },
    {
     "answer": "Lady's slipper",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Honeysuckle vine",
     "aliases": [],
     "points": 70
    },
@@ -275339,11 +275739,6 @@
     "points": 100
    },
    {
-    "answer": "Gypsophila",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Heliotrope",
     "aliases": [],
     "points": 100
@@ -275517,11 +275912,6 @@
     "points": 100
    },
    {
-    "answer": "Zantedeschia",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Cockscomb",
     "aliases": [],
     "points": 100
@@ -275585,11 +275975,6 @@
    },
    {
     "answer": "Bee orchid",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Titan arum",
     "aliases": [],
     "points": 100
    },
@@ -275678,7 +276063,8 @@
    {
     "answer": "Gingerbread",
     "aliases": [
-     "Gingersnap"
+     "Gingersnap",
+     "ginger snap"
     ],
     "points": 10
    },
@@ -275782,7 +276168,8 @@
    {
     "answer": "Nilla Wafers",
     "aliases": [
-     "Vanilla wafers"
+     "Vanilla wafers",
+     "Nilla"
     ],
     "points": 45
    },
@@ -275888,7 +276275,8 @@
    {
     "answer": "Smores",
     "aliases": [
-     "S'mores"
+     "S'mores",
+     "S'mores Girl Scout"
     ],
     "points": 45
    },
@@ -275961,17 +276349,27 @@
     "points": 45
    },
    {
-    "answer": "Milk's Favorite",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Cinnamon",
     "aliases": [],
     "points": 45
    },
    {
     "answer": "Ginger",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Chocolate",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "White chocolate chip",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Mint",
     "aliases": [],
     "points": 45
    },
@@ -276120,11 +276518,6 @@
    },
    {
     "answer": "Toffee-tastic",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "S'mores Girl Scout",
     "aliases": [],
     "points": 70
    },
@@ -276325,7 +276718,9 @@
    },
    {
     "answer": "Bourbon",
-    "aliases": [],
+    "aliases": [
+     "Bourbon cream"
+    ],
     "points": 70
    },
    {
@@ -276528,11 +276923,6 @@
    },
    {
     "answer": "Ginger Nut",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Bourbon cream",
     "aliases": [],
     "points": 100
    },
@@ -276802,16 +277192,6 @@
    },
    {
     "answer": "Ranger",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Hoo-hoo",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Wedding ring",
     "aliases": [],
     "points": 100
    }
@@ -277369,7 +277749,9 @@
    },
    {
     "answer": "Tomato",
-    "aliases": [],
+    "aliases": [
+     "Tomato sandwich"
+    ],
     "points": 70
    },
    {
@@ -277951,11 +278333,6 @@
     "points": 100
    },
    {
-    "answer": "Kapsalon",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Zapiekanka",
     "aliases": [],
     "points": 100
@@ -278026,11 +278403,6 @@
     "points": 100
    },
    {
-    "answer": "Pea wet",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Steak and kidney",
     "aliases": [],
     "points": 100
@@ -278046,20 +278418,10 @@
     "points": 100
    },
    {
-    "answer": "American chop suey",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Bean",
     "aliases": [
      "Baked bean"
     ],
-    "points": 100
-   },
-   {
-    "answer": "Tomato sandwich",
-    "aliases": [],
     "points": 100
    },
    {
@@ -278173,7 +278535,8 @@
    {
     "answer": "Cockroach",
     "aliases": [
-     "Roach"
+     "Roach",
+     "roaches"
     ],
     "points": 25
    },
@@ -278356,7 +278719,8 @@
     "answer": "Roly-poly",
     "aliases": [
      "Pill bug",
-     "Potato bug"
+     "Potato bug",
+     "Wood louse"
     ],
     "points": 45
    },
@@ -278466,7 +278830,9 @@
    },
    {
     "answer": "Water strider",
-    "aliases": [],
+    "aliases": [
+     "Pond skater"
+    ],
     "points": 70
    },
    {
@@ -278551,7 +278917,9 @@
    },
    {
     "answer": "Lacewing",
-    "aliases": [],
+    "aliases": [
+     "Aphid lion"
+    ],
     "points": 70
    },
    {
@@ -278763,10 +279131,8 @@
     "points": 70
    },
    {
-    "answer": "Aphid lion",
-    "aliases": [
-     "Antlion"
-    ],
+    "answer": "Antlion",
+    "aliases": [],
     "points": 100
    },
    {
@@ -278955,11 +279321,6 @@
     "points": 100
    },
    {
-    "answer": "Pond skater",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Psyllid",
     "aliases": [],
     "points": 100
@@ -279078,11 +279439,6 @@
    },
    {
     "answer": "Winter moth",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Wood louse",
     "aliases": [],
     "points": 100
    },
@@ -279247,7 +279603,9 @@
    },
    {
     "answer": "Clownfish",
-    "aliases": [],
+    "aliases": [
+     "Nemo"
+    ],
     "points": 25
    },
    {
@@ -279515,11 +279873,6 @@
     "points": 45
    },
    {
-    "answer": "Electric eel",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Moray eel",
     "aliases": [],
     "points": 45
@@ -279536,11 +279889,6 @@
    },
    {
     "answer": "Whale shark",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Halibut fish",
     "aliases": [],
     "points": 45
    },
@@ -279600,6 +279948,11 @@
    },
    {
     "answer": "Prawn",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Bass",
     "aliases": [],
     "points": 45
    },
@@ -280110,6 +280463,23 @@
     "points": 70
    },
    {
+    "answer": "Seagull",
+    "aliases": [
+     "Gull"
+    ],
+    "points": 70
+   },
+   {
+    "answer": "Sturgeon",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Reef shark",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Gulper eel",
     "aliases": [],
     "points": 100
@@ -280266,11 +280636,6 @@
    },
    {
     "answer": "Triton",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Nautilus shell",
     "aliases": [],
     "points": 100
    },
@@ -280694,7 +281059,8 @@
    {
     "answer": "R&B",
     "aliases": [
-     "RnB"
+     "RnB",
+     "rhythm and blues"
     ],
     "points": 10
    },
@@ -280845,7 +281211,8 @@
     "answer": "Musical theater",
     "aliases": [
      "Show tunes",
-     "Broadway"
+     "Broadway",
+     "musicals"
     ],
     "points": 45
    },
@@ -280871,7 +281238,9 @@
    },
    {
     "answer": "Alternative rock",
-    "aliases": [],
+    "aliases": [
+     "alt rock"
+    ],
     "points": 45
    },
    {
@@ -280980,7 +281349,9 @@
    },
    {
     "answer": "Rock and roll",
-    "aliases": [],
+    "aliases": [
+     "rock n roll"
+    ],
     "points": 45
    },
    {
@@ -281007,6 +281378,16 @@
    },
    {
     "answer": "World",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Pop rock",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Oldies",
     "aliases": [],
     "points": 45
    },
@@ -281631,6 +282012,16 @@
    },
    {
     "answer": "Phonk",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Christian rock",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Hair metal",
     "aliases": [],
     "points": 70
    },
@@ -282343,7 +282734,9 @@
    {
     "answer": "Looney Tunes",
     "aliases": [
-     "Bugs Bunny"
+     "Bugs Bunny",
+     "Daffy Duck",
+     "Road Runner"
     ],
     "points": 10
    },
@@ -282402,7 +282795,8 @@
    {
     "answer": "Mickey Mouse",
     "aliases": [
-     "Mickey Mouse Clubhouse"
+     "Mickey Mouse Clubhouse",
+     "Donald Duck"
     ],
     "points": 25
    },
@@ -282855,6 +283249,11 @@
     "points": 45
    },
    {
+    "answer": "Winnie the Pooh",
+    "aliases": [],
+    "points": 45
+   },
+   {
     "answer": "Thomas the Tank Engine",
     "aliases": [
      "Thomas and Friends"
@@ -282970,11 +283369,6 @@
    },
    {
     "answer": "Ni Hao Kai-Lan",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Yo Gabba Gabba",
     "aliases": [],
     "points": 70
    },
@@ -283760,11 +284154,6 @@
     "points": 70
    },
    {
-    "answer": "Odd Squad",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Sid the Science Kid",
     "aliases": [],
     "points": 70
@@ -283823,6 +284212,26 @@
    },
    {
     "answer": "Rusty Rivets",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Johnny Test",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "The Great North",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Gabby's Dollhouse",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "The Lion Guard",
     "aliases": [],
     "points": 70
    },
@@ -284099,16 +284508,6 @@
     "points": 100
    },
    {
-    "answer": "Out of the Box",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Bear in the Big Blue House",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Maggie and the Ferocious Beast",
     "aliases": [],
     "points": 100
@@ -284125,21 +284524,6 @@
    },
    {
     "answer": "Maisy",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Gullah Gullah Island",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Allegra's Window",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Eureeka's Castle",
     "aliases": [],
     "points": 100
    },
@@ -284753,6 +285137,13 @@
     "points": 25
    },
    {
+    "answer": "Saturday Night Live",
+    "aliases": [
+     "SNL"
+    ],
+    "points": 25
+   },
+   {
     "answer": "Malcolm in the Middle",
     "aliases": [],
     "points": 45
@@ -285112,6 +285503,21 @@
    },
    {
     "answer": "Shrinking",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Gilmore Girls",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Futurama",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "King of the Hill",
     "aliases": [],
     "points": 45
    },
@@ -286159,6 +286565,16 @@
     "points": 70
    },
    {
+    "answer": "That '90s Show",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "The Paper",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "The Larry Sanders Show",
     "aliases": [],
     "points": 100
@@ -286425,11 +286841,6 @@
    },
    {
     "answer": "Alice",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "One Day at a Time 1975",
     "aliases": [],
     "points": 100
    },
@@ -287135,17 +287546,23 @@
    },
    {
     "answer": "Yen",
-    "aliases": [],
+    "aliases": [
+     "Japanese yen"
+    ],
     "points": 10
    },
    {
     "answer": "Peso",
-    "aliases": [],
+    "aliases": [
+     "Mexican peso"
+    ],
     "points": 10
    },
    {
     "answer": "Rupee",
-    "aliases": [],
+    "aliases": [
+     "Indian rupee"
+    ],
     "points": 10
    },
    {
@@ -287157,13 +287574,17 @@
    },
    {
     "answer": "Won",
-    "aliases": [],
+    "aliases": [
+     "South Korean won",
+     "Korean won"
+    ],
     "points": 25
    },
    {
     "answer": "Yuan",
     "aliases": [
-     "Renminbi"
+     "Renminbi",
+     "Chinese yuan"
     ],
     "points": 25
    },
@@ -287174,7 +287595,9 @@
    },
    {
     "answer": "Real",
-    "aliases": [],
+    "aliases": [
+     "Brazilian real"
+    ],
     "points": 25
    },
    {
@@ -287189,22 +287612,31 @@
    },
    {
     "answer": "Ruble",
-    "aliases": [],
+    "aliases": [
+     "Russian ruble"
+    ],
     "points": 25
    },
    {
     "answer": "Shekel",
-    "aliases": [],
+    "aliases": [
+     "Israeli shekel",
+     "New shekel"
+    ],
     "points": 25
    },
    {
     "answer": "Lira",
-    "aliases": [],
+    "aliases": [
+     "Turkish lira"
+    ],
     "points": 25
    },
    {
     "answer": "Rand",
-    "aliases": [],
+    "aliases": [
+     "South African rand"
+    ],
     "points": 45
    },
    {
@@ -287219,12 +287651,16 @@
    },
    {
     "answer": "Baht",
-    "aliases": [],
+    "aliases": [
+     "Thai baht"
+    ],
     "points": 45
    },
    {
     "answer": "Dong",
-    "aliases": [],
+    "aliases": [
+     "Vietnamese dong"
+    ],
     "points": 45
    },
    {
@@ -287514,17 +287950,7 @@
     "points": 70
    },
    {
-    "answer": "Mexican peso",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Philippine peso",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Indian rupee",
     "aliases": [],
     "points": 70
    },
@@ -287731,7 +288157,7 @@
     "points": 100
    },
    {
-    "answer": "Florin Aruban",
+    "answer": "Aruban florin",
     "aliases": [],
     "points": 100
    },
@@ -287771,11 +288197,6 @@
     "points": 100
    },
    {
-    "answer": "Bernal",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Litecoin",
     "aliases": [],
     "points": 100
@@ -287791,12 +288212,7 @@
     "points": 100
    },
    {
-    "answer": "Balboa cent",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Pyunyang won",
+    "answer": "North Korean won",
     "aliases": [],
     "points": 100
    },
@@ -287812,7 +288228,9 @@
    },
    {
     "answer": "East Caribbean dollar",
-    "aliases": [],
+    "aliases": [
+     "Eastern Caribbean dollar"
+    ],
     "points": 100
    },
    {
@@ -287847,11 +288265,6 @@
    },
    {
     "answer": "Bermudian dollar",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Eastern Caribbean dollar",
     "aliases": [],
     "points": 100
    },
@@ -288016,31 +288429,6 @@
     "points": 100
    },
    {
-    "answer": "Brazilian real",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "South African rand",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "South Korean won",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Russian ruble",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Turkish lira",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Belarusian ruble",
     "aliases": [],
     "points": 100
@@ -288052,33 +288440,6 @@
    },
    {
     "answer": "Iraqi dinar",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Israeli shekel",
-    "aliases": [
-     "New shekel"
-    ],
-    "points": 100
-   },
-   {
-    "answer": "Chinese yuan",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Japanese yen",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Vietnamese dong",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Thai baht",
     "aliases": [],
     "points": 100
    }
@@ -288802,7 +289163,9 @@
    },
    {
     "answer": "Dragon tree",
-    "aliases": [],
+    "aliases": [
+     "Dragonblood tree"
+    ],
     "points": 70
    },
    {
@@ -289507,22 +289870,12 @@
     "points": 100
    },
    {
-    "answer": "Dragonblood tree",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Traveler's palm",
     "aliases": [],
     "points": 100
    },
    {
     "answer": "Sago palm",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Coconut crab palm",
     "aliases": [],
     "points": 100
    },
@@ -289570,12 +289923,18 @@
   "answers": [
    {
     "answer": "Nike",
-    "aliases": [],
+    "aliases": [
+     "Air Force Ones",
+     "Air Max",
+     "Dunks"
+    ],
     "points": 10
    },
    {
     "answer": "Adidas",
-    "aliases": [],
+    "aliases": [
+     "Sambas"
+    ],
     "points": 10
    },
    {
@@ -289585,7 +289944,9 @@
    },
    {
     "answer": "Converse",
-    "aliases": [],
+    "aliases": [
+     "Chuck Taylors"
+    ],
     "points": 10
    },
    {
@@ -289601,7 +289962,8 @@
    {
     "answer": "Jordan",
     "aliases": [
-     "Air Jordan"
+     "Air Jordan",
+     "Jordan Brand"
     ],
     "points": 10
    },
@@ -289640,7 +290002,8 @@
    {
     "answer": "Doc Martens",
     "aliases": [
-     "Dr Martens"
+     "Dr Martens",
+     "Docs"
     ],
     "points": 25
    },
@@ -290125,7 +290488,9 @@
    },
    {
     "answer": "Florsheim",
-    "aliases": [],
+    "aliases": [
+     "Florsheim Imperial"
+    ],
     "points": 70
    },
    {
@@ -290430,7 +290795,9 @@
    },
    {
     "answer": "Wolverine",
-    "aliases": [],
+    "aliases": [
+     "Wolverine 1000 Mile"
+    ],
     "points": 70
    },
    {
@@ -290690,11 +291057,6 @@
     "points": 100
    },
    {
-    "answer": "Florsheim Imperial",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Kinney",
     "aliases": [],
     "points": 100
@@ -290796,7 +291158,9 @@
    },
    {
     "answer": "Tretorn",
-    "aliases": [],
+    "aliases": [
+     "Tretorn Boots"
+    ],
     "points": 100
    },
    {
@@ -290997,11 +291361,6 @@
     "points": 100
    },
    {
-    "answer": "Wolverine 1000 Mile",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Chippewa",
     "aliases": [],
     "points": 100
@@ -291078,11 +291437,6 @@
    },
    {
     "answer": "Pajar",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Tretorn Boots",
     "aliases": [],
     "points": 100
    },
@@ -291192,7 +291546,9 @@
    },
    {
     "answer": "Finding Nemo",
-    "aliases": [],
+    "aliases": [
+     "Nemo"
+    ],
     "points": 10
    },
    {
@@ -291469,7 +291825,8 @@
    {
     "answer": "Into the Spider-Verse",
     "aliases": [
-     "Spider-Man Into the Spider-Verse"
+     "Spider-Man Into the Spider-Verse",
+     "Spider-Verse"
     ],
     "points": 45
    },
@@ -291496,7 +291853,10 @@
    {
     "answer": "The Super Mario Bros Movie",
     "aliases": [
-     "Super Mario Bros"
+     "Super Mario Bros",
+     "Mario Movie",
+     "Super Mario Movie",
+     "Mario"
     ],
     "points": 45
    },
@@ -291629,7 +291989,8 @@
    {
     "answer": "The SpongeBob Movie",
     "aliases": [
-     "SpongeBob"
+     "SpongeBob",
+     "SpongeBob SquarePants"
     ],
     "points": 45
    },
@@ -291640,6 +292001,33 @@
    },
    {
     "answer": "Hoppers",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Toy Story 5",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "The Super Mario Galaxy Movie",
+    "aliases": [
+     "Super Mario Galaxy"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Despicable Me 4",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Kung Fu Panda 4",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Incredibles 2",
     "aliases": [],
     "points": 45
    },
@@ -291814,7 +292202,9 @@
    },
    {
     "answer": "Shrek the Third",
-    "aliases": [],
+    "aliases": [
+     "Shrek 3"
+    ],
     "points": 70
    },
    {
@@ -292279,6 +292669,40 @@
    },
    {
     "answer": "Kung Fu Panda 3",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Minions The Rise of Gru",
+    "aliases": [
+     "Minions 2"
+    ],
+    "points": 70
+   },
+   {
+    "answer": "Puss in Boots The Last Wish",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "The Lego Batman Movie",
+    "aliases": [
+     "Lego Batman"
+    ],
+    "points": 70
+   },
+   {
+    "answer": "Sing 2",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "How to Train Your Dragon 2",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "The Bad Guys 2",
     "aliases": [],
     "points": 70
    },
@@ -292779,14 +293203,17 @@
    {
     "answer": "Earth",
     "aliases": [
-     "Globe"
+     "Globe",
+     "world"
     ],
     "points": 10
    },
    {
     "answer": "Coin",
     "aliases": [
-     "Quarter"
+     "Quarter",
+     "dime",
+     "nickel"
     ],
     "points": 10
    },
@@ -292817,7 +293244,9 @@
    },
    {
     "answer": "Donut",
-    "aliases": [],
+    "aliases": [
+     "doughnut"
+    ],
     "points": 25
    },
    {
@@ -292869,7 +293298,9 @@
    },
    {
     "answer": "Record",
-    "aliases": [],
+    "aliases": [
+     "Vinyl"
+    ],
     "points": 25
    },
    {
@@ -293192,6 +293623,18 @@
    },
    {
     "answer": "Pupil",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Disc",
+    "aliases": [
+     "Disk"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "Can",
     "aliases": [],
     "points": 45
    },
@@ -293578,6 +294021,21 @@
     "points": 70
    },
    {
+    "answer": "Snowman",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Snow globe",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Earring",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Disco ball",
     "aliases": [],
     "points": 100
@@ -293800,11 +294258,6 @@
     "points": 100
    },
    {
-    "answer": "Tomb",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Sundial",
     "aliases": [],
     "points": 100
@@ -293850,16 +294303,6 @@
     "points": 100
    },
    {
-    "answer": "Vinyl",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Pufferfish belly",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Fire pit",
     "aliases": [],
     "points": 100
@@ -293890,13 +294333,19 @@
    {
     "answer": "Flying",
     "aliases": [
-     "Flight"
+     "Flight",
+     "Levitation",
+     "fly"
     ],
     "points": 10
    },
    {
     "answer": "Invisibility",
-    "aliases": [],
+    "aliases": [
+     "being invisible",
+     "turning invisible",
+     "invisible"
+    ],
     "points": 10
    },
    {
@@ -293916,18 +294365,25 @@
    {
     "answer": "Telepathy",
     "aliases": [
-     "Mind reading"
+     "Mind reading",
+     "read minds",
+     "reading minds"
     ],
     "points": 10
    },
    {
     "answer": "Time travel",
-    "aliases": [],
+    "aliases": [
+     "time traveling"
+    ],
     "points": 10
    },
    {
     "answer": "Teleportation",
-    "aliases": [],
+    "aliases": [
+     "teleport",
+     "teleporting"
+    ],
     "points": 10
    },
    {
@@ -293951,7 +294407,8 @@
     "answer": "Laser eyes",
     "aliases": [
      "Laser vision",
-     "Heat vision"
+     "Heat vision",
+     "lasers"
     ],
     "points": 25
    },
@@ -293967,7 +294424,10 @@
    },
    {
     "answer": "Immortality",
-    "aliases": [],
+    "aliases": [
+     "living forever",
+     "live forever"
+    ],
     "points": 25
    },
    {
@@ -293982,14 +294442,16 @@
     "answer": "Ice",
     "aliases": [
      "Ice powers",
-     "Freezing"
+     "Freezing",
+     "Cryokinesis"
     ],
     "points": 25
    },
    {
     "answer": "Web shooting",
     "aliases": [
-     "Shooting webs"
+     "Shooting webs",
+     "shoot webs"
     ],
     "points": 25
    },
@@ -294001,7 +294463,8 @@
    {
     "answer": "Seeing the future",
     "aliases": [
-     "Precognition"
+     "Precognition",
+     "see the future"
     ],
     "points": 25
    },
@@ -294031,12 +294494,16 @@
    },
    {
     "answer": "Talking to animals",
-    "aliases": [],
+    "aliases": [
+     "talk to animals"
+    ],
     "points": 25
    },
    {
     "answer": "Breathing underwater",
-    "aliases": [],
+    "aliases": [
+     "breathe underwater"
+    ],
     "points": 25
    },
    {
@@ -294056,7 +294523,9 @@
    {
     "answer": "Stopping time",
     "aliases": [
-     "Freezing time"
+     "Freezing time",
+     "freeze time",
+     "stop time"
     ],
     "points": 25
    },
@@ -294116,7 +294585,8 @@
    {
     "answer": "Walking through walls",
     "aliases": [
-     "Phasing"
+     "Phasing",
+     "Intangibility"
     ],
     "points": 45
    },
@@ -294193,17 +294663,13 @@
    {
     "answer": "Bringing back the dead",
     "aliases": [
-     "Resurrection"
+     "Resurrection",
+     "Resurrecting"
     ],
     "points": 45
    },
    {
     "answer": "Controlling time",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Resurrecting",
     "aliases": [],
     "points": 45
    },
@@ -294296,11 +294762,6 @@
    },
    {
     "answer": "Wings",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Night flying",
     "aliases": [],
     "points": 70
    },
@@ -294532,11 +294993,6 @@
     "points": 100
    },
    {
-    "answer": "Cryokinesis",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Chronokinesis",
     "aliases": [],
     "points": 100
@@ -294596,22 +295052,12 @@
     "points": 100
    },
    {
-    "answer": "Wall-crawling hair",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Duplicating objects",
     "aliases": [],
     "points": 100
    },
    {
     "answer": "Retractable claws",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Intangibility",
     "aliases": [],
     "points": 100
    },
@@ -294761,11 +295207,6 @@
     "points": 100
    },
    {
-    "answer": "Levitation",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Waterbending",
     "aliases": [],
     "points": 100
@@ -294790,7 +295231,9 @@
   "answers": [
    {
     "answer": "Doctor",
-    "aliases": [],
+    "aliases": [
+     "physician"
+    ],
     "points": 10
    },
    {
@@ -294800,7 +295243,9 @@
    },
    {
     "answer": "Lawyer",
-    "aliases": [],
+    "aliases": [
+     "attorney"
+    ],
     "points": 10
    },
    {
@@ -294811,13 +295256,17 @@
    {
     "answer": "Police officer",
     "aliases": [
-     "Cop"
+     "Cop",
+     "policeman",
+     "police"
     ],
     "points": 10
    },
    {
     "answer": "Firefighter",
-    "aliases": [],
+    "aliases": [
+     "fireman"
+    ],
     "points": 10
    },
    {
@@ -294877,12 +295326,16 @@
    },
    {
     "answer": "Janitor",
-    "aliases": [],
+    "aliases": [
+     "custodian"
+    ],
     "points": 25
    },
    {
     "answer": "Actor",
-    "aliases": [],
+    "aliases": [
+     "actress"
+    ],
     "points": 25
    },
    {
@@ -294959,7 +295412,9 @@
    {
     "answer": "Programmer",
     "aliases": [
-     "Software engineer"
+     "Software engineer",
+     "software developer",
+     "coder"
     ],
     "points": 25
    },
@@ -295045,7 +295500,8 @@
    {
     "answer": "Mail carrier",
     "aliases": [
-     "Mailman"
+     "Mailman",
+     "postman"
     ],
     "points": 45
    },
@@ -295071,7 +295527,9 @@
    },
    {
     "answer": "Real estate agent",
-    "aliases": [],
+    "aliases": [
+     "realtor"
+    ],
     "points": 45
    },
    {
@@ -295331,6 +295789,38 @@
    },
    {
     "answer": "Butcher",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Investor",
+    "aliases": [
+     "Trader"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "YouTuber",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Rapper",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Football player",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Maid",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Intern",
     "aliases": [],
     "points": 45
    },
@@ -295997,6 +296487,11 @@
     "points": 70
    },
    {
+    "answer": "Air traffic controller",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Cartographer",
     "aliases": [],
     "points": 100
@@ -296183,11 +296678,6 @@
    },
    {
     "answer": "Chimney sweep",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Cooper's apprentice",
     "aliases": [],
     "points": 100
    },
@@ -296461,12 +296951,16 @@
   "answers": [
    {
     "answer": "Cow",
-    "aliases": [],
+    "aliases": [
+     "cattle"
+    ],
     "points": 10
    },
    {
     "answer": "Pig",
-    "aliases": [],
+    "aliases": [
+     "Hog"
+    ],
     "points": 10
    },
    {
@@ -296625,7 +297119,9 @@
    },
    {
     "answer": "Goose",
-    "aliases": [],
+    "aliases": [
+     "geese"
+    ],
     "points": 25
    },
    {
@@ -296652,7 +297148,9 @@
    },
    {
     "answer": "Stable",
-    "aliases": [],
+    "aliases": [
+     "Horse stable"
+    ],
     "points": 45
    },
    {
@@ -296694,11 +297192,6 @@
    },
    {
     "answer": "Wagon",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Horse stable",
     "aliases": [],
     "points": 45
    },
@@ -296917,6 +297410,13 @@
     "points": 45
    },
    {
+    "answer": "Hay bale",
+    "aliases": [
+     "Hay bales"
+    ],
+    "points": 45
+   },
+   {
     "answer": "Ox",
     "aliases": [],
     "points": 70
@@ -297026,13 +297526,6 @@
    {
     "answer": "Lasso",
     "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Hay bale",
-    "aliases": [
-     "Hay bales"
-    ],
     "points": 70
    },
    {
@@ -297655,11 +298148,6 @@
     "points": 100
    },
    {
-    "answer": "Hog",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Mill",
     "aliases": [],
     "points": 100
@@ -297764,7 +298252,10 @@
    },
    {
     "answer": "Bug spray",
-    "aliases": [],
+    "aliases": [
+     "insect repellent",
+     "bug repellent"
+    ],
     "points": 10
    },
    {
@@ -297891,7 +298382,9 @@
    },
    {
     "answer": "Phone",
-    "aliases": [],
+    "aliases": [
+     "cell phone"
+    ],
     "points": 25
    },
    {
@@ -297926,7 +298419,8 @@
    {
     "answer": "Stove",
     "aliases": [
-     "Camp stove"
+     "Camp stove",
+     "camping stove"
     ],
     "points": 45
    },
@@ -297988,7 +298482,9 @@
    {
     "answer": "Pots",
     "aliases": [
-     "Pots and pans"
+     "Pots and pans",
+     "pan",
+     "pot"
     ],
     "points": 45
    },
@@ -298022,7 +298518,8 @@
    {
     "answer": "Axe",
     "aliases": [
-     "Hatchet"
+     "Hatchet",
+     "ax"
     ],
     "points": 45
    },
@@ -298048,7 +298545,9 @@
    },
    {
     "answer": "Swimsuit",
-    "aliases": [],
+    "aliases": [
+     "bathing suit"
+    ],
     "points": 45
    },
    {
@@ -298213,6 +298712,21 @@
    },
    {
     "answer": "Underwear",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Toothpaste",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Shoes",
+    "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "Coat",
     "aliases": [],
     "points": 45
    },
@@ -298630,6 +299144,16 @@
     "points": 70
    },
    {
+    "answer": "Fire starter",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Board games",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Flint",
     "aliases": [
      "Flint and steel"
@@ -298918,7 +299442,9 @@
   "answers": [
    {
     "answer": "Cry",
-    "aliases": [],
+    "aliases": [
+     "crying"
+    ],
     "points": 10
    },
    {
@@ -298929,14 +299455,17 @@
    {
     "answer": "Cut their hair",
     "aliases": [
-     "Get a haircut"
+     "Get a haircut",
+     "haircut",
+     "cut hair"
     ],
     "points": 10
    },
    {
     "answer": "Drink",
     "aliases": [
-     "Get drunk"
+     "Get drunk",
+     "drinking"
     ],
     "points": 10
    },
@@ -298952,12 +299481,16 @@
    },
    {
     "answer": "Text their ex",
-    "aliases": [],
+    "aliases": [
+     "text ex"
+    ],
     "points": 10
    },
    {
     "answer": "Block them",
-    "aliases": [],
+    "aliases": [
+     "block their ex"
+    ],
     "points": 10
    },
    {
@@ -298969,13 +299502,17 @@
    },
    {
     "answer": "Delete photos",
-    "aliases": [],
+    "aliases": [
+     "delete pictures"
+    ],
     "points": 10
    },
    {
     "answer": "Date someone new",
     "aliases": [
-     "Rebound"
+     "Rebound",
+     "go on a date",
+     "dating apps"
     ],
     "points": 25
    },
@@ -298987,13 +299524,17 @@
    {
     "answer": "Go to the gym",
     "aliases": [
-     "Work out"
+     "Work out",
+     "gym",
+     "exercise"
     ],
     "points": 25
    },
    {
     "answer": "Watch movies",
-    "aliases": [],
+    "aliases": [
+     "watch a movie"
+    ],
     "points": 25
    },
    {
@@ -299023,7 +299564,9 @@
    },
    {
     "answer": "Dye their hair",
-    "aliases": [],
+    "aliases": [
+     "dye hair"
+    ],
     "points": 25
    },
    {
@@ -299046,7 +299589,8 @@
    {
     "answer": "Shop",
     "aliases": [
-     "Go shopping"
+     "Go shopping",
+     "shopping"
     ],
     "points": 25
    },
@@ -299072,7 +299616,9 @@
    },
    {
     "answer": "Go to therapy",
-    "aliases": [],
+    "aliases": [
+     "therapy"
+    ],
     "points": 25
    },
    {
@@ -299493,11 +300039,6 @@
    },
    {
     "answer": "Cook",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Stop eating",
     "aliases": [],
     "points": 70
    },

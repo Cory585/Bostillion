@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2433">
 <title>Bostillion</title>
 <meta name="description" content="Rare-answer trivia for Northeastern and Boston. The more obscure the answer, the farther the cop flies.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚨</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d2433'/><path d='M7 7c12 0 5 17 18 17' fill='none' stroke='%23ffd23f' stroke-width='6' stroke-linecap='round'/></svg>">
 <link rel="preload" href="fonts/bowlby-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,20 +14,38 @@
 <main id="app" data-screen="home">
   <canvas id="scene" aria-hidden="true"></canvas>
 
-  <header class="hud">
+  <header class="hud" id="hud">
     <div class="meter"><strong id="distance">0</strong> smoots</div>
     <ol id="pips" aria-hidden="true"></ol>
-    <button id="mute" class="square" aria-pressed="false" aria-label="Mute sound"></button>
+    <div class="tools">
+      <button id="mute" class="square" aria-pressed="false" aria-label="Mute sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg>
+      </button>
+      <button id="quit" class="square" aria-label="Quit game">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11"/></svg>
+      </button>
+    </div>
   </header>
 
   <section class="home">
-    <h1>Bostillion</h1>
-    <p class="lede">Seven prompts. 25 seconds each. The rarer your answer, the farther the cop flies.</p>
-    <div class="home-foot">
-      <p id="loadfail" role="alert"></p>
-      <button id="start" class="go" disabled>Loading</button>
-      <label class="check"><input type="checkbox" id="noclock"> Play without the clock</label>
-      <p class="fine">Distance is in smoots (5 ft 7 in each). Landmarks not to scale. Not affiliated with Northeastern University.</p>
+    <div class="home-top" id="hometop">
+      <h1>Bostillion</h1>
+      <p class="lede">Seven prompts, 25 seconds each. Wrong guesses are free, so keep trying.</p>
+    </div>
+    <div class="home-foot" id="homefoot">
+      <div class="teach">
+        <h2>Rarer answers fly farther</h2>
+        <p class="ask">Name an Orange Line stop</p>
+        <ol id="example"></ol>
+        <p class="miss">Run out of time and you're <b>Storrowed</b>: 0, like a moving truck that hits a low bridge on Storrow Drive.</p>
+      </div>
+      <div class="launch">
+        <p id="loadfail" role="alert"></p>
+        <button id="start" class="go" disabled>Loading</button>
+        <p id="saved" hidden></p>
+        <label class="check" id="clockchoice"><input type="checkbox" id="noclock"> Play without the clock</label>
+      </div>
+      <p class="fine">1 point = 1 smoot (5 ft 7 in). Landmarks not to scale. Not affiliated with Northeastern University.</p>
     </div>
   </section>
 
@@ -38,8 +56,12 @@
 
   <section class="reveal" id="reveal" hidden>
     <h2 id="tier"></h2>
-    <p id="said"></p>
-    <p id="line"></p>
+    <div class="card">
+      <p id="said"></p>
+      <p id="line"></p>
+      <div id="spread" aria-hidden="true"></div>
+      <p id="where"></p>
+    </div>
   </section>
 
   <form class="dock" id="dock" autocomplete="off" hidden>
@@ -51,17 +73,34 @@
     </div>
     <div class="fuse"><i id="fuse"></i></div>
   </form>
-  <button class="go next" id="next" aria-describedby="tier said line" hidden></button>
+  <button class="go next" id="next" aria-describedby="tier said line where" hidden></button>
 
-  <section class="recap" id="recap" hidden tabindex="-1">
-    <p class="exit" id="gameno"></p>
-    <h2 id="rank"></h2>
-    <p class="total"><strong id="total">0</strong> smoots of a possible 700</p>
-    <div class="actions">
-      <button class="go" id="share">Copy result</button>
-      <button class="go alt" id="again">Next game</button>
+  <section class="recap" id="recap" aria-labelledby="rank" hidden tabindex="-1">
+    <div class="trip">
+      <div class="hero" id="hero">
+        <div id="confetti" aria-hidden="true"></div>
+        <div class="plaque">
+          <h2 id="rank"></h2>
+          <p class="total"><strong id="total">0</strong> smoots of a possible 700</p>
+          <p id="rankline"></p>
+        </div>
+      </div>
+      <div class="map" id="map"></div>
+      <div class="finish">
+        <div class="actions">
+          <button class="go" id="share">Copy result</button>
+          <button class="go alt" id="again">Next game</button>
+          <button class="go alt icon" id="gohome" aria-label="Back to the start screen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 10v9.5h12V10"/></svg>
+          </button>
+        </div>
+        <p id="copied" role="status"></p>
+      </div>
     </div>
-    <p id="copied" role="status"></p>
+    <div class="answers">
+      <h3>Your seven answers</h3>
+      <p id="gameno"></p>
+    </div>
     <ol id="log"></ol>
     <div id="appeals" hidden>
       <h3>Rejected guesses</h3>
@@ -71,6 +110,15 @@
       <p id="listcopied" role="status"></p>
     </div>
   </section>
+
+  <dialog id="leave" aria-labelledby="leavetitle" aria-describedby="leavetext">
+    <h2 id="leavetitle">Quit this game?</h2>
+    <p id="leavetext"></p>
+    <div class="actions">
+      <button class="go" id="stay">Keep playing</button>
+      <button class="go alt" id="quityes">Quit game</button>
+    </div>
+  </dialog>
 </main>
 <script type="module" src="js/game.js"></script>
 </body>

@@ -86,6 +86,10 @@ h1 { font: 400 clamp(42px, 13.4vw, 92px)/.95 Bowlby, sans-serif; color: var(--cr
 .fuse i { display: block; height: 100%; background: var(--amber); transform-origin: left; }
 #hint { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 8px; }
 #hint > span { max-width: 100%; overflow-wrap: anywhere; }
+#fills { position: absolute; inset: auto 12px 100%; display: flex; justify-content: center; gap: 6px; padding-bottom: 8px; }
+#fills:empty { display: none; }
+#fills button { min-width: 0; min-height: 44px; padding: 7px 14px; border: 3px solid var(--ink); border-radius: 6px; background: var(--cream); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (hover: hover) and (pointer: fine) { #fills button:first-child::after { content: "Tab"; margin-left: 9px; padding: 1px 6px; border-radius: 4px; background: var(--ink); color: var(--cream); font-size: 13px; } }
 #hint > span, #hint button { background: var(--ink); color: var(--cream); border: 0; border-radius: 6px; padding: 7px 12px; }
 #hint button { background: var(--yellow); color: var(--ink); min-height: 44px; }
 
@@ -159,6 +163,9 @@ h1 { font: 400 clamp(42px, 13.4vw, 92px)/.95 Bowlby, sans-serif; color: var(--cr
 #copied:empty { display: block; min-height: 0; }
 #copied:not(:empty), #listcopied { margin-top: 12px; overflow-wrap: anywhere; }
 #listcopied { min-height: 26px; }
+#nextday { margin-top: 10px; text-align: center; font-size: 16px; }
+#nextday:empty { display: none; }
+#appeals a { color: inherit; font-weight: 800; }
 
 .answers { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 14px; padding: 20px 0 10px; }
 .answers h3, #appeals h3 { font: 400 21px/1.2 Bowlby, sans-serif; }
@@ -257,6 +264,7 @@ dialog .actions { flex-wrap: wrap; }
 #app.tiny .dock { max-width: none; padding-bottom: 6px; }
 #app.tiny .row { height: 46px; }
 #app.tiny .fuse { height: 5px; margin-top: 5px; }
+#app.tiny #fills { padding-bottom: 5px; } #app.tiny #fills button { min-height: 34px; padding: 2px 10px; border-width: 2px; font-size: 16px; }
 #app.tiny #hint { flex-wrap: nowrap; margin-bottom: 5px; }
 #app.tiny #hint > span { padding: 3px 10px; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #app.tiny #hint button { min-height: 32px; padding: 3px 10px; }

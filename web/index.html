@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#1d2433">
 <title>Bostillion</title>
 <meta name="description" content="Rare-answer trivia for Northeastern and Boston. The more obscure the answer, the farther the cop flies.">
+<meta property="og:title" content="Bostillion">
+<meta property="og:description" content="A new rare-answer trivia game every day, for Northeastern and Boston.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d2433'/><path d='M7 7c12 0 5 17 18 17' fill='none' stroke='%23ffd23f' stroke-width='6' stroke-linecap='round'/></svg>">
 <link rel="preload" href="fonts/bowlby-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -30,7 +32,7 @@
   <section class="home">
     <div class="home-top" id="hometop">
       <h1>Bostillion</h1>
-      <p class="lede">Seven prompts, 25 seconds each. Wrong guesses are free, so keep trying.</p>
+      <p class="lede" id="lede">Seven prompts, 25 seconds each. Wrong guesses are free, so keep trying.</p>
     </div>
     <div class="home-foot" id="homefoot">
       <div class="teach">
@@ -65,6 +67,7 @@
   </section>
 
   <form class="dock" id="dock" autocomplete="off" hidden>
+    <div id="fills" role="group" aria-label="Autofill"></div>
     <div id="hint" role="status"></div>
     <div class="row">
       <div class="signal" id="signal" role="timer" aria-label="Seconds left">25</div>
@@ -89,12 +92,13 @@
       <div class="finish">
         <div class="actions">
           <button class="go" id="share">Copy result</button>
-          <button class="go alt" id="again">Next game</button>
+          <button class="go alt" id="again" hidden></button>
           <button class="go alt icon" id="gohome" aria-label="Back to the start screen">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 10v9.5h12V10"/></svg>
           </button>
         </div>
         <p id="copied" role="status"></p>
+        <p id="nextday"></p>
       </div>
     </div>
     <div class="answers">
@@ -104,7 +108,7 @@
     <ol id="log"></ol>
     <div id="appeals" hidden>
       <h3>Rejected guesses</h3>
-      <p>Tick any that should have counted, then copy the list and send it to whoever runs the test.</p>
+      <p>Tick any that should have counted, copy the list, and <a href="https://github.com/Cory585/Bostillion/issues/new" target="_blank" rel="noopener">report it on GitHub</a>.</p>
       <ul id="rejected"></ul>
       <button class="go alt" id="copyrejects">Copy list</button>
       <p id="listcopied" role="status"></p>
@@ -112,11 +116,11 @@
   </section>
 
   <dialog id="leave" aria-labelledby="leavetitle" aria-describedby="leavetext">
-    <h2 id="leavetitle">Quit this game?</h2>
+    <h2 id="leavetitle"></h2>
     <p id="leavetext"></p>
     <div class="actions">
       <button class="go" id="stay">Keep playing</button>
-      <button class="go alt" id="quityes">Quit game</button>
+      <button class="go alt" id="quityes"></button>
     </div>
   </dialog>
 </main>

@@ -36,7 +36,7 @@ export function standing(points, answers) {
   return level === 1 ? `The rarest of all ${all} possible answers.` : `One of the ${level} rarest, out of ${all} possible answers.`;
 }
 
-export const shareText = (day, results) => {
+export const shareText = (name, results, { untimed = false, link = '' } = {}) => {
   const total = results.reduce((n, r) => n + r.points, 0);
-  return `Bostillion test ${day}: ${total} smoots\n${results.map((r) => tierFor(r.points).emoji).join('')}\n${rankFor(total)}`;
+  return `Bostillion ${name}: ${total} smoots\n${results.map((r) => tierFor(r.points).emoji).join('')}\n${rankFor(total)}${untimed ? ' (no clock)' : ''}${link ? `\n${link}` : ''}`;
 };

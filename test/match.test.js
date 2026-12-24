@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { match, atBuzzer, distance, knownNames } = require('../web/js/match.js');
+const { match, atBuzzer, complete, distance, knownNames, normalize } = require('../web/js/match.js');
 const prompts = require('../content/prompts.json');
 
 const known = knownNames(prompts);
@@ -79,4 +79,35 @@ test('an answer left in the box counts when time runs out', () => {
   assert.equal(left('fenw'), null);           // half an answer
   assert.equal(left('zzqx'), null);
   assert.equal(left('  '), null);
+});
+test('autofill finishes an answer that is mostly typed', () => {
+  const p = prompt(['Fenway Park', 10], ['Museum of Fine Arts', 25, 'MFA'], ['Dorchester', 25], ['North End', 45], ['1957', 70], ['The Departed', 10]);
+  const fill = (input, q = p) => complete(input, q, known);
+  assert.deepEqual(fill('fenway p'), ['Fenway Park']);
+  assert.deepEqual(fill('Museum of Fine'), ['Museum of Fine Arts']);
+  assert.deepEqual(fill('dorchst'), ['Dorchester']);   // a small typo
+  assert.deepEqual(fill('depart'), ['The Departed']);
+  assert.deepEqual(fill('north'), []);                 // would give away the second word
+  assert.deepEqual(fill('museum'), []);
+  assert.deepEqual(fill('dorc'), []);
+  assert.deepEqual(fill('195'), []);
+  assert.deepEqual(fill('zzqxzz'), []);
+  assert.deepEqual(fill('dorchester'), []);            // already finished
+  const people = { ...prompt(['Theodore Roosevelt', 25], ['Franklin Roosevelt', 10]), people: true };
+  assert.deepEqual(fill('roosev', people), ['Roosevelt']);
+});
+test('autofill never helps with under 4 letters or half an answer, and what it fills in counts', () => {
+  for (const p of prompts) {
+    for (const { answer } of p.answers) {
+      assert.deepEqual(complete(answer.slice(0, 3), p, known), []);
+      for (let n = 4; n < answer.length; n++) {
+        const typed = answer.slice(0, n);
+        for (const name of complete(typed, p, known)) {
+          const size = (s) => normalize(s).replace(/^(the|a|an|my|some) /, '').replace(/ /g, '').length;
+          assert.ok(size(typed) / size(name) > 0.5, `${p.id}: ${typed} -> ${name}`);
+          assert.notEqual(match(name, p, known).type, 'miss', `${p.id}: ${name}`);
+        }
+      }
+    }
+  }
 });

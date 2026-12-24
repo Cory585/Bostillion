@@ -11,11 +11,30 @@ export const TIERS = [
 ];
 export const tierFor = (points) => TIERS.find((t) => t.points === points);
 
-export const rankFor = (total) =>
-  total <= 150 ? 'Stuck at Park Street'
-    : total <= 300 ? 'Green Line Speed'
-      : total <= 450 ? 'Wicked Smaht'
-        : 'Raise the Banner';
+export const RANKS = [
+  { upTo: 150, name: 'Stuck at Park Street', line: 'The doors are closing. Any minute now.' },
+  { upTo: 300, name: 'Green Line Speed', line: "You'll get there. Eventually." },
+  { upTo: 450, name: 'Wicked Smaht', line: 'You know things the tour guides skip.' },
+  { upTo: Infinity, name: 'Raise the Banner', line: 'Clear some space in the rafters.' },
+];
+export const rankIndex = (total) => RANKS.findIndex((r) => total <= r.upTo);
+export const rankFor = (total) => RANKS[rankIndex(total)].name;
+
+// The worked example on the home screen. A test checks it against the question bank.
+export const EXAMPLE = {
+  id: 'bos-orange-line',
+  answers: [['Ruggles', 10], ['Haymarket', 25], ['Assembly', 45], ['Wellington', 70], ['Green Street', 100]],
+};
+
+// Where an answer sat among everything that counted, without naming any of it.
+export function standing(points, answers) {
+  const all = answers.length;
+  const rarer = answers.filter((a) => a.points > points).length;
+  const level = answers.filter((a) => a.points === points).length;
+  if (!points) return `${all} answer${all === 1 ? '' : 's'} would have counted.`;
+  if (rarer) return `${rarer} of the ${all} possible answers ${rarer === 1 ? 'was' : 'were'} rarer.`;
+  return level === 1 ? `The rarest of all ${all} possible answers.` : `One of the ${level} rarest, out of ${all} possible answers.`;
+}
 
 export const shareText = (day, results) => {
   const total = results.reduce((n, r) => n + r.points, 0);

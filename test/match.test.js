@@ -99,6 +99,7 @@ test('autofill finishes an answer that is mostly typed', () => {
   assert.deepEqual(fill('dorchester'), []);            // already finished
   const people = { ...prompt(['Theodore Roosevelt', 25], ['Franklin Roosevelt', 10]), people: true };
   assert.deepEqual(fill('roosev', people), ['Roosevelt']);
+  assert.deepEqual(fill('harpe', { ...prompt(['Ron Harper Jr.', 45]), people: true }), ['Harper']);   // not "Jr"
   const roberts = { ...prompt(['Robert Frost', 25], ['Robert Lowell', 70], ['Robert Pinsky', 100]), people: true };
   assert.deepEqual(fill('robert m', roberts), []);      // would list the other Roberts
   assert.deepEqual(fill('robret fro', roberts), ['Robert Frost']);

@@ -28,10 +28,11 @@ Ours adds an untimed option, reduced-motion support, and a list of rejected gues
 
 ## Autofill
 
-`complete()` in `match.js` offers to finish a word or phrase, by button or Tab. It fills the box and leaves sending to the player. To avoid handing out answers it needs:
+`complete()` in `match.js` offers to finish a word or phrase, or fix its spelling, by button or keyboard (Up and Down choose, Tab fills in). It fills the box and leaves sending to the player. To avoid handing out answers it needs:
 
-- at least 4 letters, and 60% of the answer (75% if it would add a whole word: "museum of fine" is enough, "north" for North End is not)
-- the right first letter, and no more than 1 typo from 6 letters or 2 from 9
+- at least 3 letters, and half of the answer (70% if it would add a whole word: "museum of fine" is enough, "north" for North End is not)
+- no more than 1 typo from 5 letters, 2 from 8 or 3 from 12, and none in a word under 4 letters, so "robert m" doesn't list the other Roberts; a wrong first letter only from 6 letters with nothing else wrong
+- if it starts from a later word ("fine arts"), at least 5 letters, half the answer, and only one answer containing it, so "island" doesn't list the islands
 - something that isn't already a complete name in the bank
 
 For people it only finishes the last name, so it never shows which Roosevelt is worth more. It never shows points.

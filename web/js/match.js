@@ -14,7 +14,9 @@ const PLACE_WORD = / (square|station|stop|hall|building)$/;
 const surname = (key) => key.replace(/ (jr|sr|ii|iii|iv)$/, '').split(' ').pop();
 
 // Edit distance where swapping two neighbouring letters counts as one mistake.
-export function distance(a, b) {
+export const distance = (a, b) => distances(a, b)[b.length];
+// The distance from a to every start of b: entry n compares it with the first n letters.
+function distances(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
   for (let j = 0; j <= b.length; j++) d[0][j] = j;
   for (let i = 1; i <= a.length; i++) {
@@ -26,7 +28,7 @@ export function distance(a, b) {
       }
     }
   }
-  return d[a.length][b.length];
+  return d[a.length];
 }
 
 // Every name in the bank. A guess that is a real answer to another prompt was spelled
@@ -62,6 +64,18 @@ function mistakes(guess, key) {
   return sum <= 2 ? sum : Infinity;
 }
 
+// Every name a prompt accepts, normalized once. Autofill reads this on each keystroke.
+const prepared = new WeakMap();
+function namesOf(prompt) {
+  if (!prepared.has(prompt)) {
+    prepared.set(prompt, prompt.answers.flatMap((answer) => [answer.answer, ...answer.aliases].map((name) => {
+      const full = normalize(name);
+      return { name, full, key: loose(full), answer };
+    })));
+  }
+  return prepared.get(prompt);
+}
+
 const result = (answers) => {
   const list = [...new Set(answers)];
   if (!list.length) return null;
@@ -74,8 +88,7 @@ export function match(input, prompt, known) {
   const typed = normalize(input);
   if (!typed) return { type: 'miss' };
   const guess = loose(typed);
-  const names = prompt.answers.flatMap((answer) =>
-    [answer.answer, ...answer.aliases].map((n) => ({ full: normalize(n), key: loose(normalize(n)), answer })));
+  const names = namesOf(prompt);
   const where = (test) => result(names.filter(test).map((n) => n.answer));
 
   const plural = (a, b) => a.length > 3 && b === `${a}s`;
@@ -112,40 +125,56 @@ export function atBuzzer(input, prompt, known) {
   return null;
 }
 
-// Autofill. Offers to finish a word or phrase only when most of a real answer has been typed,
-// so it saves keystrokes without handing out answers. Returns up to 3 names to fill in.
-const ENOUGH = 0.6;          // share of the letters needed once the last word is started
-const ENOUGH_BEFORE = 0.75;  // and before that, when it would add a whole word
+// Autofill. Offers to finish a word or phrase, or to fix its spelling, only when enough of a real
+// answer has been typed, so it saves keystrokes without handing out answers. Returns up to 3 names.
+const ENOUGH = 0.5;         // share of the letters needed once the last word is started
+const ENOUGH_BEFORE = 0.7;  // and before that, when it would add a whole word
+const LATER_WORD = 5;       // letters needed to find a name from a word in the middle of it
 export function complete(input, prompt, known) {
   const guess = loose(normalize(input));
-  const letters = squash(guess).length;
-  if (letters < 4 || isKnown(guess, prompt, known)) return [];   // "Boston" is finished; don't suggest The Bostonians
-  // Longer guesses can have a typo or two. Numbers have to be exact.
-  const slack = /\d/.test(guess) || letters < 6 ? 0 : letters < 9 ? 1 : 2;
+  const letters = Math.min(squash(guess).length, input.trim().length);   // "M&" is not "m and"
+  if (letters < 3 || /^\d+$/.test(guess) || isKnown(guess, prompt, known)) return [];   // "Boston" is finished; don't suggest The Bostonians
+  // Longer guesses can have more typos. Numbers have to be exact.
+  const slack = /\d/.test(guess) || letters < 5 ? 0 : letters < 8 ? 1 : letters < 12 ? 2 : 3;
 
-  let best = Infinity;
-  let found = [];
-  for (const { answer, aliases } of prompt.answers) {
-    let pick = null;
-    for (const name of [answer, ...aliases]) {
-      const words = name.split(/\s+/);
-      const full = loose(normalize(name));
-      const forms = [[name, full]];
-      // Only the last name, so it never says which Roosevelt is worth more.
-      if (prompt.people && full.includes(' ')) forms.push([words[words.length - 1], surname(full)]);
-      for (const [text, key] of forms) {
-        if (key === guess) return [];   // nothing left to finish
-        const size = squash(key).length;
-        const started = guess.split(' ').length >= key.split(' ').length;
-        if (size <= letters || letters / size < (started ? ENOUGH : ENOUGH_BEFORE) || key[0] !== guess[0]) continue;
-        const cuts = slack ? [-1, 0, 1] : [0];
-        const off = key.startsWith(guess) ? 0 : Math.min(...cuts.map((c) => distance(guess, key.slice(0, guess.length + c))));
-        if (off <= slack && (!pick || off < pick.off)) pick = { text, off };
-      }
+  const picks = new Map();   // the closest name for each answer
+  const later = new Map();
+  for (const { name, key: full, answer } of namesOf(prompt)) {
+    const forms = [[name, full]];
+    // Only the last name, so it never says which Roosevelt is worth more.
+    if (prompt.people && full.includes(' ')) forms.push([name.split(/\s+/).pop(), surname(full)]);
+    else if (letters >= LATER_WORD && full.includes(` ${guess}`) && !later.has(answer)) later.set(answer, name);
+    for (const [text, key] of forms) {
+      if (key === guess) return [];   // nothing left to finish
+      const started = guess.split(' ').length >= key.split(' ').length;
+      if (letters / squash(key).length < (started ? ENOUGH : ENOUGH_BEFORE)) continue;
+      const off = key.startsWith(guess) || squash(key).startsWith(squash(guess)) ? 0 : typos(guess, key, slack);
+      if (off <= slack && off < (picks.get(answer)?.off ?? Infinity)) picks.set(answer, { text, off });
     }
-    if (!pick || pick.off > best) continue;
-    if (pick.off < best) { best = pick.off; found = []; }
-    found.push(pick.text);
+  }
+  const best = Math.min(...[...picks.values()].map((p) => p.off));
+  let found = [...picks.values()].filter((p) => p.off === best).map((p) => p.text);
+  // "Fine arts" finds the Museum of Fine Arts, but "island" must not list every island.
+  if (!found.length && later.size === 1) {
+    found = [...later.values()].filter((name) => letters / squash(loose(normalize(name))).length >= ENOUGH);
   }
   return [...new Set(found)].sort((a, b) => a.length - b.length).slice(0, 3);
+}
+
+// Mistakes between a guess and the start of a name, word by word: every word but the last has to be
+// complete, and a word under 4 letters has to be right, so "Robert M" doesn't list the other Roberts.
+// A wrong first letter is allowed only in a longer guess with nothing else wrong.
+function typos(guess, key, slack) {
+  if (!slack || /\d/.test(key)) return Infinity;
+  const a = guess.split(' ');
+  const b = key.split(' ');
+  if (a.length > b.length) return Infinity;
+  let sum = 0;
+  for (let i = 0; i < a.length && sum <= slack; i++) {
+    const room = allowance(a[i].length);
+    const d = i < a.length - 1 ? distance(a[i], b[i]) : Math.min(...distances(a[i], b[i].slice(0, a[i].length + room)));
+    if (d > room) return Infinity;
+    sum += d;
+  }
+  return key[0] === guess[0] || (guess.length >= 6 && sum === 1) ? sum : Infinity;
 }

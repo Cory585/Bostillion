@@ -1,4 +1,4 @@
-import { match } from './match.js';
+import { match, knownNames } from './match.js';
 import { SECONDS, READ_SECONDS, TIERS, tierFor, rankFor, shareText } from './rules.js';
 import { createScene } from './scene.js';
 import { sounds, wake, isMuted, toggleMute } from './sound.js';
@@ -8,6 +8,7 @@ const $ = (id) => document.getElementById(id);
 const app = $('app');
 const scene = createScene($('scene'));
 let games = null;
+let known = null;     // every answer in the bank, so real names aren't mistaken for typos
 
 let gameNo = 0;       // zero-based
 let game = [];
@@ -119,7 +120,7 @@ $('dock').addEventListener('submit', (e) => {
   e.preventDefault();
   const text = $('guess').value.trim();
   if (phase !== 'answer' || !text) return;
-  const found = match(text, game[index]);
+  const found = match(text, game[index], known);
   if (found.type === 'hit') { settle(found.answer); return; }
   if (found.type === 'ambiguous') {
     hint(el('span', { textContent: 'Which one?' }), ...found.options.map((answer) =>
@@ -257,7 +258,9 @@ async function fetchGames() {
   try {
     const res = await fetch('data.json');
     if (!res.ok) throw new Error(`data.json: ${res.status}`);
-    games = await res.json();
+    const loaded = await res.json();
+    known = knownNames(loaded.flat());
+    games = loaded;
     $('start').textContent = 'Hit the slide';
   } catch {
     $('start').textContent = 'Try again';

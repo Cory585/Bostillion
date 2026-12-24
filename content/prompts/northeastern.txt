@@ -1,0 +1,356 @@
+# Flags: r = backed by docs/RESEARCH.md, m = from memory, v = changes often, o = open-ended
+@neu-residence-hall | r,v | Name a Northeastern residence hall
+10: International Village=IV; Stetson East=Stetson; East Village=EV; West Village H=West Village=WVH
+25: Speare; Stetson West; Smith; White Hall=White; West Village G=WVG; Davenport Commons=Davenport
+45: Hastings; Kennedy=Kennedy Hall; Melvin; Kerr; Light; Willis; 60 Belvidere; LightView; West Village E=WVE; West Village F=WVF
+70: Rubenstein; Loftman; Burstein; 153 Hemenway; 144 Hemenway; 337 Huntington; 319 Huntington; 407 Huntington; 780 Columbus; West Village A=WVA; West Village B=WVB; West Village C=WVC
+100: 10 Coventry=Coventry; 768 Columbus; 106 St Stephen; 110 St Stephen; 116 St Stephen; 122 St Stephen
+@neu-namesake | m | Name a person whose name is on a Northeastern building, hall or venue
+10: Snell; Curry; Marino; Matthews
+25: Ell; Shillman; Dodge; Richards; Churchill; Stetson; Speare
+45: Behrakis; Cabot; Hayden; Ryder; Egan; Mugar; Blackman; West; White; Smith; Kennedy
+70: Robinson; Kariotis; Dockser; Cullinane; Hurtig; Meserve; Holmes; Lake; Nightingale; Barletta; Knowles; Kerr; Melvin; Willis
+100: Cargill; Burstein; Loftman; Rubenstein; Hastings; Parsons; Kostas; Henderson
+@neu-campus-building | m,v | Name a Northeastern building or facility that isn't a residence hall
+10: Snell Library=Snell; Curry Student Center=Curry; Marino Center=Marino=Marino Recreation Center; ISEC=Interdisciplinary Science and Engineering Complex
+25: EXP; Ell Hall=Ell; Dodge Hall=Dodge; Shillman Hall=Shillman; Richards Hall=Richards; Cabot Center=Cabot
+45: Churchill Hall=Churchill; Behrakis Center=Behrakis; Hayden Hall=Hayden; Ryder Hall=Ryder; Snell Engineering=Snell Engineering Center; Blackman Auditorium=Blackman; Forsyth Building=Forsyth
+70: Mugar Hall=Mugar=Mugar Life Sciences; Egan Research Center=Egan; Robinson Hall=Robinson; Meserve Hall=Meserve; Holmes Hall=Holmes; Lake Hall=Lake; Nightingale Hall=Nightingale; Kariotis Hall=Kariotis; Cullinane Hall=Cullinane; Hurtig Hall=Hurtig; Dockser Hall=Dockser; Gallery 360; Columbus Garage
+100: Barletta Natatorium=Barletta; Cargill Hall=Cargill; Badger and Rosen SquashBusters Center=SquashBusters; Renaissance Park; O'Bryant African American Institute=O'Bryant=African American Institute; Latinx Student Cultural Center=LSCC
+@neu-dining | r,v | Name a place to get food on Northeastern's Boston campus
+10: Dunkin=Dunkin Donuts=Dunks; Stetson East=Stetson=The Eatery; International Village=IV=United Table
+25: Curry Student Center=Curry; Starbucks; Popeyes; Tatte
+45: Sal's Pizza=Sals; Choolaah; Stetson West=Kigo Kitchen=Kigo; 60 Belvidere=Campus Roots
+70: Market at Curry=Curry Market; The Market at 60 Belvidere=Belvidere Market; Churchill Hall=Churchill; EXP
+100: Chicken Lou's=Chicken Lous=Lous; Wollaston's=Wollastons=Wollys
+@neu-global-campus | r,v | Name a location with a Northeastern campus, other than Boston
+10: London; Oakland=Mills
+25: New York City=New York=NYC; Seattle; Miami; Toronto
+45: Vancouver; Charlotte; San Jose=Silicon Valley; Portland=Portland Maine
+70: Arlington; Burlington
+100: Nahant
+@neu-college | r | Name a college or school within Northeastern
+10: Khoury=Khoury College of Computer Sciences=Computer Science; D'Amore-McKim=DMSB=Business
+25: College of Engineering=COE=Engineering; College of Science=COS=Science
+45: Bouve=Bouve College of Health Sciences=Health Sciences; CAMD=College of Arts Media and Design=Arts Media and Design; CSSH=College of Social Sciences and Humanities=Social Sciences and Humanities
+70: School of Law=Law
+100: College of Professional Studies=CPS=Professional Studies; Mills College=Mills
+@neu-president | r | Name a Northeastern University president, past or present
+10: Joseph Aoun=Aoun
+45: John Curry=Curry=John A Curry; Richard Freeland=Freeland
+70: Carl Ell=Ell=Carl Stephens Ell; Frank Palmer Speare=Speare=Frank Speare
+100: Asa Knowles=Knowles; Kenneth Ryder=Ryder
+@neu-varsity | r | Name a varsity sport Northeastern plays, or used to play
+10: Ice hockey=Hockey; Basketball
+25: Soccer; Baseball; Volleyball
+45: Rowing=Crew; Track and field=Track; Swimming=Swimming and diving; Football
+70: Field hockey; Diving
+100: Cross country
+@neu-alum | r | Name a famous person who attended Northeastern
+10: Wendy Williams; Maura Healey; Shawn Fanning
+25: Toby Fox; Biz Stone; Jane Curtin; Reggie Lewis
+45: Maggie Hassan; Marc Raibert; Nikesh Arora; Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; Carlos Pena
+70: Beverly Johnson; Adam Ottavino; Aerin Frankel; Robert DeLeo; Ron Mariano; Richard Egan; Adam Gaudette; Jamie Oleksiak; Mo Cowan; Ashley Wagner; Barbara Kopple; Gregory Jarvis
+100: Albert Sacco; Hans Camenzind; Dan Ross; Walter Robinson=Walter V Robinson=Robby Robinson; David Ferriero; Bob Davis; Shaun Tomson; Courtney Hunt; Ernie Anastos; Wallace Stickney; David Poile; Alan McKim
+@neu-alum-athlete | r | Name a pro or Olympic athlete who went to Northeastern
+10: Reggie Lewis
+25: Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; JJ Barea=Jose Juan Barea
+45: Carlos Pena; Adam Gaudette; Aerin Frankel; Adam Ottavino
+70: Jamie Oleksiak; Dylan Sikura; Devon Levi; Cayden Primeau; Alina Mueller=Alina Muller; Dan Ross
+100: Boris Djerassi; Ashley Wagner; Shaun Tomson; Chris Nilan; Jordan Harris
+@neu-alum-founder | r | Name a founder or business leader who went to Northeastern
+10: Shawn Fanning
+25: Biz Stone
+45: Marc Raibert; Nikesh Arora
+70: Richard Egan; Alan McKim; Bob Davis; Jeff Clarke
+100: Amin Khoury; Sy Sternberg; Jerald Fishman=Jerry Fishman
+@neu-faculty | r | Name a well-known Northeastern professor, past or present
+10: Michael Dukakis=Dukakis
+25: Albert-Laszlo Barabasi=Barabasi; Lisa Feldman Barrett
+45: Matthias Felleisen=Felleisen; James Alan Fox=Jamie Fox; Joe Castiglione=Castiglione
+70: Daniel Aldrich=Daniel P Aldrich; Barry Bluestone; Hugh Dubberly; William Fowler=William M Fowler; Nicholas Daniloff; Tim Cresswell; Auroop Ganguly
+100: Nat Hentoff; Ed Bullins; Alexander Gorlov; Melissa Ferrick; Rose Laub Coser; Gary Goshgarian; Anthony Devaney; Belle Adler; Prince Charles Alexander
+@neu-ifc | r,v | Name a fraternity in Northeastern's Interfraternity Council
+10: Sigma Chi; Sigma Phi Epsilon=SigEp; Kappa Sigma=Kappa Sig
+25: Beta Theta Pi=Beta; Phi Delta Theta=Phi Delt; Alpha Epsilon Pi=AEPi; Phi Gamma Delta=Fiji
+45: Delta Tau Delta=Delt; Pi Kappa Phi=Pi Kapp; Zeta Beta Tau=ZBT
+70: Delta Kappa Epsilon=DKE=Deke
+100: Beta Gamma Epsilon=BGE; Alpha Kappa Sigma=AKS
+@neu-panhellenic | r,v | Name a sorority in Northeastern's Panhellenic Council
+10: Kappa Kappa Gamma=Kappa=KKG; Delta Zeta=DZ
+25: Alpha Chi Omega=AChiO=Alpha Chi; Chi Omega=Chi O; Kappa Delta=KD; Delta Gamma=DG
+45: Sigma Kappa; Sigma Delta Tau=SDT; Alpha Epsilon Phi=AEPhi
+70: Delta Phi Epsilon=DPhiE; Sigma Sigma Sigma=Tri Sigma
+100: Phi Sigma Rho=Phi Rho
+@neu-mgc | r,v | Name a chapter in Northeastern's Multicultural Greek Council
+25: Lambda Phi Epsilon=LPhiE; Kappa Phi Lambda=KPL
+45: Pi Delta Psi; Sigma Psi Zeta=SYZ; Sigma Beta Rho=SigRho
+70: Beta Chi Theta; Omega Phi Beta; Phi Iota Alpha
+100: Lambda Alpha Upsilon=LAU; Lambda Pi Chi
+@neu-greek-letter | r | Name a Greek letter used by an IFC, Panhellenic or MGC chapter at Northeastern
+10: Alpha; Beta; Delta; Sigma; Kappa
+25: Phi; Chi; Pi; Gamma; Epsilon
+45: Zeta; Theta; Omega; Lambda
+70: Tau; Psi; Rho
+100: Iota; Upsilon
+@neu-acappella | r,v | Name a Northeastern a cappella group
+10: Nor'easters=Noreasters
+45: Downbeats; Distilled Harmony
+70: Treble on Huntington; Pitch Please
+100: UniSons
+@neu-tradition | r | Name a Northeastern tradition or annual event
+10: Underwear Run=Undie Run; Husky Hunt
+25: Springfest; Fall Fest; Beanpot; Rubbing the husky's nose=Rub the nose=Husky statue
+45: Homecoming; Convocation; Commencement=Graduation; Co-op; Welcome Week
+70: Winter Fest; Huntington 100; Senior Week
+100: Greek Sing; Mardi Gras
+@neu-major | m,v | Name an undergraduate major at Northeastern
+10: Computer science=CS; Business administration=Business; Mechanical engineering; Nursing; Psychology
+25: Biology; Data science; Finance; Economics; Political science; Electrical engineering; Chemical engineering; Bioengineering; Behavioral neuroscience=Neuroscience
+45: Civil engineering; Industrial engineering; Cybersecurity; Journalism; Criminal justice; Communication studies=Communications; Architecture; Marine biology; Biochemistry; Mathematics=Math; Physics; Chemistry; International affairs; English; History; Philosophy; Music industry; Computer engineering; Environmental engineering; Game design
+70: Linguistics; Sociology; Health science; Theatre=Theater; Environmental science; International business; Media arts; Graphic design=Design; Human services; Public health; Cell and molecular biology; Applied physics; Media and screen studies; Studio art
+100: American Sign Language=ASL Interpreting; Landscape architecture; Religious studies; Africana studies; Jewish studies; Cultural anthropology=Anthropology; Music technology; Pharmaceutical sciences; Speech language pathology=Speech pathology
+@neu-course-code | m,v | Name a Northeastern course subject code (like the letters in front of a class number)
+10: CS; MATH; ENGW; PHYS; CHEM
+25: ECON; BIOL; PSYC; DS; FINA; ACCT; MKTG; PHIL
+45: EECE; ME; CIVE; CHME; NRSG; POLS; HIST; CY; ENGL; COMM; JRNL; GE; MGMT; IS
+70: BIOE; LING; SOCL; ARTG; ARCH; THTR; CRIM; INTL; GAME; ENTR; SCHM; STRT; ENVR; IE; MUSC
+100: ARTF; LPSC; CLTR; EEMB; ANTH; MUST; INSH; DEAF; AMSL; SPNS; JPNS; FRNH; GRMN; CHNS; PHTH
+@neu-hockey-east | m,v | Name a Hockey East school
+10: Boston University=BU; Boston College=BC; Northeastern
+25: Maine=UMaine; UConn=Connecticut; UMass=Massachusetts=UMass Amherst
+45: Providence=PC; New Hampshire=UNH
+70: UMass Lowell=Lowell; Vermont=UVM
+100: Merrimack; Holy Cross
+@neu-street | m | Name a street on or right next to Northeastern's Boston campus
+10: Huntington Avenue=Huntington=Huntington Ave
+25: Forsyth Street=Forsyth; St Stephen Street=St Stephen; Hemenway Street=Hemenway; Columbus Avenue=Columbus
+45: Tremont Street=Tremont; Massachusetts Avenue=Mass Ave; Ruggles Street=Ruggles; Gainsborough Street=Gainsborough; Parker Street=Parker
+70: Leon Street=Leon; Opera Place=Opera; Belvidere Street=Belvidere; Melnea Cass Boulevard=Melnea Cass; The Fenway=Fenway
+100: Coventry Street=Coventry; Camden Street=Camden; Greenleaf Street=Greenleaf; Symphony Road; Burbank Street=Burbank; Louis Prang Street=Louis Prang
+@neu-near-t | m | Name a T stop within a mile of Northeastern's quad
+10: Ruggles; Northeastern University=Northeastern
+25: Massachusetts Avenue=Mass Ave; Museum of Fine Arts=MFA; Symphony
+45: Longwood Medical Area=LMA; Prudential; Hynes Convention Center=Hynes; Roxbury Crossing; Back Bay
+70: Brigham Circle; Fenway; Longwood
+100: Nubian; Fenwood Road=Fenwood
+@neu-food | m,v | Name a food spot students go to near Northeastern
+10: Dunkin=Dunkin Donuts=Dunks; Chicken Lou's=Chicken Lous=Lous; Tatte; Chipotle
+25: Amelia's Taqueria=Amelias; Boston Shawarma; Wollaston's=Wollastons=Wollys; Panera; Popeyes
+45: Pho Basil; Moby Dick; Penguin Pizza; University House of Pizza=UHOP; El Jefe's=El Jefes; Qdoba; Ginger Exchange; Playa Bowls; Conor Larkin's=Conor Larkins; Whole Foods; Time Out Market
+70: Pho and I; Bangkok Pinto; Mamacita; Woody's=Woodys; Symphony Market; Mike's Donuts=Mikes Donuts; Crispy Dough=Crispy Dough Pizzeria; Lilly's=Lillys Gastronomia
+100: Punter's Pub=Punters; Our House East; Il Mondo; Laughing Monk; Squealing Pig; Flann O'Brien's=Flanns
+@neu-coop-company | m | Name an employer with a Boston-area office where someone could do a co-op
+10: Wayfair; Amazon; Google; Fidelity; Mass General=MGH=Mass General Brigham; HubSpot
+25: Moderna; Microsoft; State Street; Liberty Mutual; Raytheon=RTX; Dana-Farber; Boston Children's Hospital=Boston Childrens; Tufts Medical Center; Boston Dynamics; TJX=TJ Maxx; Deloitte; PwC
+45: Pfizer; Vertex; Biogen; Takeda; Bose; New Balance; DraftKings; Toast; Klaviyo; General Electric=GE; Beth Israel=Beth Israel Deaconess; Boston Scientific; Gillette; Reebok; Whoop; iRobot; Red Sox; MBTA=The T; EY; KPMG; Converse; Dell; City of Boston
+70: Novartis; Sanofi; Analog Devices; Thermo Fisher; MathWorks; PTC; Akamai; Rapid7; Wellington Management=Wellington; Santander; Putnam; Draper=Draper Lab; MITRE; Keurig Dr Pepper=Keurig; Hasbro; John Hancock; Philips; Teradyne; Insulet; Boston Globe; WBUR; GBH=WGBH; Massport; Bain; BCG
+100: Broad Institute; Ginkgo Bioworks; Museum of Science; Formlabs; Desktop Metal; Cabot Corporation; Turner Construction; Suffolk Construction; Lincoln Laboratory; American Tower; Ocean Spray; New England Aquarium; Federal Reserve Bank=Boston Fed; Gorton's=Gortons
+@neu-coop-interview | m,o | Name something people talk about in a co-op interview
+10: Strengths; Weaknesses=Biggest weakness; Teamwork=Working on a team; Resume; Experience; Tell me about yourself=About yourself
+25: Why this company=Why do you want to work here; Major; Leadership; Projects; Skills; Conflict=Handling conflict; Classes=Coursework
+45: Start date; Pay=Salary; Where you see yourself in five years=Five years; Challenge=Overcoming a challenge; GPA; Hobbies; Company culture=Culture; Clubs=Extracurriculars; Time management; Failure
+70: Commute; Remote work=Hybrid work; Dress code; References; Communication style; Career goals=Goals; Portfolio; Weather; Working hours
+100: Fun fact; Spirit animal; What dorm you live in=Dorm; Housing; Next steps; Mutual connections
+@neu-dorm-item | m,o | Name something you'd find in a first-year dorm room
+10: Bed; Desk; Fridge=Mini fridge; Lamp; Laundry; Posters=Poster; Pillow; Laptop
+25: String lights=Fairy lights=LED lights; Fan; Shower caddy; Chair; Blanket; Mattress topper; Ramen; Microwave; Roommate; Trash can=Trash
+45: Power strip=Extension cord; Shower shoes=Flip flops; Command strips=Command hooks; Rug; Mirror; Brita=Water filter; Hamper; Towel; Tapestry; Water bottle; Snacks; Closet; Dresser; Headphones
+70: Bed risers; Stuffed animal=Plushie; Whiteboard; Game console=Xbox=PlayStation=Switch; Air purifier; Guitar; Drying rack; Plant=Succulent; Husky Card; Dead plant; Vacuum
+100: Roommate agreement; Stolen dining hall cup=Dining hall cup; Traffic cone; Step stool; Lava lamp; Fire extinguisher; Tide pods; Passport
+@neu-8am-excuse | m,o | Name an excuse for missing an 8 a.m. class
+10: Overslept=Slept in; Sick; The T=Train was late=T was delayed=MBTA; Alarm didn't go off=Alarm
+25: Traffic; Tired; Snow=Weather; Hungover; Doctor's appointment=Appointment; Forgot
+45: Food poisoning; Family emergency; Up late studying=Studying=All nighter; Phone died; Headache=Migraine; Power outage; Interview=Co-op interview; Bus was late
+70: Fire alarm; Locked out; Wrong room=Went to the wrong building; Dentist; Internet outage=Wifi; Roommate; Elevator broke=Elevator; Time zone; Flight delayed=Flight
+100: Daylight saving time=Daylight savings; Jury duty; Bridge up; Laundry; Attacked by a turkey=Turkey; Religious holiday; Broken ankle; Pet emergency
+@neu-finals-backpack | m,o | Name something in a student's backpack during finals week
+10: Laptop; Notebook; Pen=Pens; Charger; Water bottle; Pencil=Pencils
+25: Energy drink=Red Bull=Celsius=Monster; Headphones=AirPods; Snacks=Snack; Textbook; Calculator; Coffee; Folder; iPad=Tablet
+45: Gum; Highlighter; Eraser; Flash cards=Flashcards; Cheat sheet; Advil=Ibuprofen=Tylenol; Husky Card; Tissues; Hoodie=Sweatshirt; Chapstick=Lip balm; Granola bar
+70: Umbrella; Keys; Blue book; Mouse; Portable battery=Power bank; Toothbrush; Deodorant; Gloves; Stapler; Ruler; Hand sanitizer; USB drive
+100: Blanket; Slippers; Change of clothes; Lucky charm; Eye drops; Banana peel=Banana; Caffeine pills; Lab goggles=Goggles
+@neu-study-spot | m,v | Name a place on or near campus to study
+10: Snell Library=Snell; Curry Student Center=Curry; ISEC; Dorm room=Dorm
+25: EXP; Tatte; Starbucks; Dining hall; Boston Public Library=BPL; International Village=IV
+45: Dodge Hall=Dodge; Shillman Hall=Shillman; Ell Hall=Ell; Centennial Common=Centennial; Lounge=Common room; Law library; Churchill Hall=Churchill; West Village H=WVH=Khoury
+70: Richards Hall=Richards; Snell Engineering; Behrakis; Ryder Hall=Ryder; Pavement=Pavement Coffeehouse; Empty classroom=Classroom; Museum of Fine Arts=MFA; Krentzman Quad=Krentzman; Caffe Bene
+100: Sacred Space; Robinson Hall=Robinson; Hayden Hall=Hayden; Christian Science Plaza; Back Bay Fens=Fens; Laundry room; Stairwell; Rooftop garden
+@neu-gym | m,o | Name something you'd find or see at the Marino Center
+10: Treadmill; Weights=Dumbbells; Basketball court=Basketball; Mirror=Mirrors; Bench=Bench press
+25: Squat rack; Elliptical; Exercise bike=Bike=Stationary bike; Barbell; Track=Running track; Yoga mat=Mat; Lockers=Locker room; Water fountain
+45: Rowing machine=Rower; StairMaster=Stair climber; Kettlebell; Leg press; Cable machine; Lat pulldown; Pull-up bar; Medicine ball; Smith machine; Volleyball; Towel; Line=Wait
+70: Foam roller; Resistance band=Bands; Protein shake; Turnstile=Card scanner; Personal trainer=Trainer; Preacher curl; Hip thrust machine; Wipes=Cleaning wipes; Battle ropes; Tripod=Someone filming
+100: Lifting chalk=Chalk; Lost and found; Lifting straps; Dip belt; Badminton; Ab roller; Juice bar; First aid kit
+@neu-tour | m,o | Name something a Northeastern campus tour guide will mention
+10: Co-op; Snell Library=Snell; Dorms=Residence halls=Housing; Dining halls=Food; Husky=Paws=Mascot; Boston
+25: Clubs; ISEC; Hockey; Study abroad; Marino Center=Gym; Class sizes; Dialogues=Dialogue of Civilizations; Safety=Blue lights
+45: The T=Green Line=Orange Line; EXP; Tunnels; Global campuses=Oakland=London; Research; NUin=NU in; Beanpot; Meal plan; Combined majors; Husky statue; Curry Student Center=Curry
+70: Husky Hunt; Fenway Park; Museum of Fine Arts=MFA; Makerspace; Centennial Common; PlusOne=Accelerated masters; Cy Young statue; Honors program; Acceptance rate; Greek life
+100: Walking backwards; Sacred Space; First World Series; WRBB; Underwear Run; Therapy dogs; Barletta Natatorium=Pool; Squash courts; NUPD
+@neu-gripe | m,o | Name something Northeastern students complain about
+10: Tuition=Cost=Money; Housing; Dining hall food=Food; Class registration=Registration; The T=MBTA; Co-op search=Co-op
+25: Rent; Weather=Cold; Construction; Finals; Wifi=NUwave; Group projects; Laundry; Meal plan
+45: Snell being full=Snell; Roommates; Waitlists=Waitlist; Fire alarms; Parking; 8 ams=Early classes; Gym crowds=Marino; NUpath=Gen eds; Professors; Elevators; Advising=Advisors
+70: Duo=Two factor=2FA; Canvas; Financial aid; Friends leaving on co-op=Everyone being on co-op; Wind; NUworks; Lines at Dunkin=Dunkin line; Mice=Rats; Mattresses; Short summer=Summer classes; No football team=Football
+100: Geese; Ticket prices; Printers=Printing; Matthews Arena being torn down=Matthews Arena; Time conflicts; E Line stopping short=E Line; Ruggles stairs
+@neu-husky-card | m,o | Name something you'd use a Husky Card for
+10: Dining hall=Meal swipe=Food; Dorm=Getting into the dorm=Doors; Gym=Marino; Laundry
+25: Library=Snell; Printing; ID=Identification; Coffee; Hockey tickets=Games=Sporting events; Student discount=Discounts
+45: Museum of Fine Arts=MFA=Museums; Guest sign in=Guests; Vending machine; Renting equipment=Checking out a laptop; Bookstore; Buying groceries
+70: Building access after hours; Voting=Student government elections; Taking exams=Exam check in; Health center; Attendance; Mailroom=Packages
+100: Ice scraper=Scraping ice; Bookmark; Opening a locked door=Jimmying a lock; Isabella Stewart Gardner Museum=Gardner Museum; Guitar pick
+@neu-tunnels | m | Name a building connected to Northeastern's tunnel system
+10: Curry Student Center=Curry; Snell Library=Snell; Ell Hall=Ell
+25: Dodge Hall=Dodge; Richards Hall=Richards; Churchill Hall=Churchill
+45: Hayden Hall=Hayden; Mugar Hall=Mugar; Forsyth Building=Forsyth
+70: Robinson Hall=Robinson; Snell Engineering; Cabot Center=Cabot
+100: Lake Hall=Lake; Meserve Hall=Meserve; Holmes Hall=Holmes; Nightingale Hall=Nightingale
+@neu-coop-city | m,o | Name a city outside Massachusetts where a Northeastern student might co-op
+10: New York City=New York=NYC; San Francisco=SF; London; Washington DC=DC=Washington; Los Angeles=LA; Seattle; Chicago
+25: Austin; Miami; Paris; Tokyo; San Diego; San Jose; Philadelphia=Philly; Toronto; Denver; Berlin; Dublin
+45: Atlanta; Houston; Dallas; Portland; Providence; Singapore; Hong Kong; Sydney; Amsterdam; Barcelona; Madrid; Munich; Raleigh; Charlotte; Nashville; Cape Town; Hartford; Oakland; Vancouver; Zurich; Geneva; Cupertino; Mountain View; Palo Alto; Redmond
+70: Pittsburgh; Minneapolis; Phoenix; Detroit; Salt Lake City; Brussels; Copenhagen; Stockholm; Seoul; Shanghai; Beijing; Mumbai; Bangalore=Bengaluru; Rome; Milan; Lisbon; Buenos Aires; Tel Aviv; Dubai; Orlando; Cape Canaveral; Bentonville; Cincinnati; Baltimore; Stamford
+100: Reykjavik; Anchorage; Nairobi; Accra; Kigali; Hawthorne; Los Alamos; Huntsville; Quito; Luxembourg; Honolulu; Boise; Cleveland; Kathmandu; Montevideo; Hanoi
+@neu-khoury-language | m | Name a programming language a Khoury student might put on a resume
+10: Python; Java; JavaScript=JS; C++=CPP; C
+25: SQL; TypeScript=TS; C#=C Sharp; HTML; CSS; R
+45: Rust; Go=Golang; Swift; Kotlin; Ruby; PHP; Racket; MATLAB
+70: Scala; Haskell; Bash=Shell; Dart; Julia; Lua; Assembly; Perl; Objective-C; Scheme; Lisp=Common Lisp; Clojure
+100: OCaml; Elixir; Erlang; Prolog; Coq=Rocq; Dafny; ACL2; Fortran; COBOL; Zig; Verilog; Solidity; Brainfuck; Forth; Ada; Pyret; Lean
+@neu-late-group-project | m,o | Name a reason the group project is late
+10: Procrastination; Nobody responded=No one answers the group chat=Group chat; One person did all the work=Someone didn't do their part=Slacker; Laptop died=Computer crashed
+25: Other classes=Other homework=Midterms; Forgot the deadline=Forgot; Scheduling conflicts=Could not find a time to meet; Someone dropped the class; Sick; Wifi
+45: Google Docs=Formatting; Argument=Disagreement; Clubs; Work=Co-op; Merge conflict; Beanpot=Hockey game; Overslept; Partying=Party; Misread the instructions
+70: Canvas went down=Canvas; File too big=Upload failed; Citations; Time zones; Slides font=Slides; Started over; Ghosted; Changed topics
+100: Git force push=Force push; Someone went to Montreal=Vacation; Breakup; Printer jam=Printer; Dead AWS credits; Lost the USB
+@neu-first-class | m,o | Name a subject someone might take in their first semester
+10: Calculus=Calc; Writing=First year writing=English; Chemistry=Chem; Physics; Biology=Bio; Psychology=Intro psych
+25: Economics=Econ=Microeconomics; Computer science=Fundies=Fundamentals of Computer Science; Statistics=Stats; Discrete structures=Discrete; Spanish; Sociology; Philosophy; History
+45: Cornerstone=Cornerstone of Engineering; Accounting; Linear algebra; Public speaking; Criminal justice; Anatomy; Macroeconomics=Macro; French; Drawing; Political science; Music
+70: Linguistics; Film; Theater; Astronomy; Japanese; Environmental science; Marketing; Anthropology; American Sign Language=ASL; Ethics; Drug discovery; Journalism
+100: Oceanography; Archaeology; Italian; Arabic; Food science; Meteorology; Religion; Ceramics; Latin; Forensic science; Geology
+@neu-friday-night | m,o | Name something Northeastern students do on a Friday night
+10: Party=Go to a party; Go to a bar=Bars; Study=Homework; Movie=Watch a movie; Sleep; Go out to eat=Dinner
+25: Hockey game; Concert; Clubbing=Club; Video games; Frat party=Frat; Go to Allston; Order food=DoorDash; Hang out in the dorm
+45: Bowling; Fenway=Red Sox game; Karaoke; Board games; Call home; Work; Museum of Fine Arts=MFA; Date; Trivia; Newbury Street; North End; Go home; Laundry; Watch TV=Netflix
+70: Improv show=Comedy show; A cappella show; Snell; Ice skating; Bake; Poker; Celtics game; Climbing=Rock climbing; Esplanade; Hot pot; Boba; Thrift; Escape room
+100: Stargazing; Contra dance=Square dance; Symphony=BSO; Candlepin bowling; Sail; Knit; Cop slide; Late night Marino=Gym; Night bus to New York; Shabbat dinner=Shabbat; Pottery
+@neu-dining-food | m,o | Name something you'd eat in a dining hall
+10: Pizza; Salad; Burger=Hamburger; Pasta; Chicken; Fries=French fries; Cereal
+25: Ice cream; Eggs=Scrambled eggs; Sandwich; Stir fry; Soup; Waffle; Rice; Cookie; Chicken tenders; Bagel; Pancakes; Tacos
+45: Bacon; Sushi; Quesadilla; Grilled cheese; Fruit; Potatoes=Mashed potatoes; Yogurt; Omelet; Broccoli; Mac and cheese; Banana; Hot dog; Oatmeal; Burrito; Tofu; Toast; Curry
+70: Ramen; Salmon; Brownie; Hummus; Falafel; Tater tots; Granola; Cottage cheese; Meatballs; Sausage; Beans; Pho; Lasagna; Muffin; Peanut butter; Cake; Corn; Shawarma
+100: Tilapia; Polenta; Couscous; Beets; Brussels sprouts; Cornbread; Meatloaf; Jello; Lentils; Edamame; Plantains; Congee; Shepherd's pie; Kimchi; Quinoa; Cantaloupe
+@neu-ruggles | m,o | Name something you'd see at Ruggles Station
+10: Train=Orange Line; Bus=Buses; Commuters=People; Dunkin; Students; Pigeon=Pigeons; Stairs
+25: Escalator; Commuter rail; Fare gates=Turnstile; Trash; Security=Police; Rat; Backpacks; Benches; Charlie Card machine=Fare machine; Bikes
+45: Elevator; Map=T map; Delay sign=Countdown clock; Luggage; Amtrak=Acela; Someone running for the train; Busker=Musician; Advertisements=Ads; Shuttle bus; Puddle; Headphones; Clock; Stroller
+70: Commuter with Celtics jersey=Celtics jersey; Skateboard; Umbrella; Newspaper; Vending machine; Construction; Coffee cup; Sculpture=Public art; Wet floor sign; Scooter; Street preacher; Parking garage; Graffiti
+100: Single glove; Turkey; Orchid=Flowers; Cello; Hockey stick; Cap and gown; Suitcase wheel; Wedding dress; Chess board
+@neu-roommate-fight | m,o | Name something roommates argue about
+10: Dishes; Noise; Cleaning=Mess; Temperature=Thermostat; Guests=Overnight guests; Food=Eating my food
+25: Sleep schedule=Bedtime; Lights; Music; Rent; Bathroom; Trash; Alarm; Smell; Boyfriend=Girlfriend=Significant other
+45: Laundry; Borrowed clothes; Snoring; Fridge space; Bills=Utilities; Fan; Pets; Shower time; Space=Closet space; Window; Parties; Politics
+70: Toilet paper; Hair in the drain; Wifi; Keys=Locked out; Phone calls; Door; Shoes; Decorations; Heat; Air conditioner; Typing; Quiet hours; Furniture; Microwave
+100: Fish=Microwaved fish; Bed choice=Top bunk; Thermostat ghost=Haunted; Trash bags; Sports teams; Plants; Charger; Parking; Incense=Candles; Crumbs; Plunger; Dish sponge=Sponge
+@neu-parents-say | m,o | Name something parents say on move-in day
+10: Call me=Call your mother; I love you; I miss you; Be safe; Do you have everything; Study hard; Make friends
+25: Make your bed; Eat healthy=Eat your vegetables; This room is small; It's expensive; Where's the bathroom; Lock your door; Don't party too much=Don't drink; Take a picture
+45: Do your laundry; Where do I park=Parking; Meet your roommate; Go to class; Wear a coat; Text me when you're home; We're so proud=Proud of you; It's hot=No AC; Back in my day; Are you hungry; Get some sleep
+70: Bring an umbrella; Do you need money; Use sunscreen; Wash your sheets; Get a job=Get a co-op; Where's the trash; Lift with your legs; Take your vitamins; Go to office hours; Join a club; Clean the fridge
+100: Is that a mouse; You forgot your pillow; Where's the U-Haul; Did you pack socks; We got a dog; We're turning your room into a gym; Send your grandmother a card; Is the elevator broken; Tip the movers
+@neu-hockey-game | m,o | Name something you'd see at a Northeastern hockey game
+10: Puck; Ice; Goalie; Fans; Paws=Mascot; DogHouse=The DogHouse=Student section; Hockey stick; Zamboni
+25: Fight; Pep band=Band; Jerseys; Referee=Ref; Skates; Scoreboard; Goal; Beer; Popcorn; Penalty box; Nets=Net
+45: Face-off; Cheerleaders; Helmets; T-shirt cannon=T-shirt toss; Hot dog; BU fans=BU; Red and black; Foam finger; Signs=Posters; Gloves; Camera; Coach; Mouthguard; Glass
+70: Beanpot trophy; Chuck-a-puck; Bench; Goal horn; National anthem; Alumni; Parents; Tape=Hockey tape; Broken stick; Water bottle; Whistle; Face paint; Missing teeth; Pretzel
+100: Skate sharpener; Lost mitten; Scouts=NHL scout; King Husky=Live husky; Octopus; Kazoo; Smelling salts; Cowbell; Trombone; Proposal
+@neu-club-type | m,v | Name a kind of student club you'd find at Fall Fest
+10: Chess; Debate; Dance; Robotics; A cappella; Soccer; Ultimate Frisbee=Frisbee; Outing club=Hiking
+25: Ski=Ski and snowboard; Rugby; Improv; Investing=Finance; Coding=Hackathon; Newspaper; Model UN; Fraternity=Greek life; Sailing; Volleyball; Climbing=Rock climbing; Photography; Rowing=Crew
+45: Entrepreneurship; Theater; Gaming=Video games=Esports; Anime; Cultural association=Cultural club; Volunteering=Community service; Cooking=Baking; Running; Lacrosse; Hockey; Tennis; Radio; Film; Student government=SGA; Gymnastics; Badminton; Rocketry; Electric racing=Formula racing; Yoga; Poker; Swimming; Religious group=Christian fellowship
+70: Quidditch=Quadball; Fencing; Cycling; Astronomy; Beekeeping; Knitting=Crochet; Taekwondo=Martial arts; Archery; Dungeons and Dragons=D&D; Math; Mock trial; Table tennis=Ping pong; Water polo; Triathlon; Figure skating; Consulting; Pre-med; Sustainability; Steel bridge; Concrete canoe; Magazine; Equestrian; Juggling; Boxing; Trivia
+100: Cheese; Origami; Birdwatching=Birding; Mushroom foraging=Mycology; Cubing=Rubik's cube; Aquarium; Pinball; Puppetry; Squirrel watching=Squirrel; Blacksmithing; Ceramics; Typewriters; Swing dance; Marching band; Taiko; Kendo; Curling; Mahjong; Magic; Stand-up comedy
+@neu-nuin-country | m,v | Name a country where Northeastern has run an NU.in first-semester program
+10: England=UK=United Kingdom; Greece; Ireland; Italy
+45: Germany; Portugal; Spain; Canada; Czech Republic=Czechia
+70: Australia; Scotland; Belgium; United States
+100: Costa Rica; Iceland; France
+@neu-dialogue-country | m,o | Name a country where you could spend a summer Dialogue of Civilizations
+10: Italy; Spain; France; Japan; Greece; England=UK; Germany
+25: Ireland; Portugal; South Korea=Korea; Switzerland; Costa Rica; South Africa; India; Mexico; Australia; Netherlands; China; Thailand
+45: Brazil; Argentina; Morocco; Egypt; Peru; Israel; Vietnam; Singapore; Iceland; Sweden; Denmark; Austria; Belgium; Cuba; Croatia; Indonesia; Turkey; Czech Republic=Czechia; Chile; Scotland; Poland; Kenya; Taiwan
+70: Ghana; Jordan; Norway; Finland; Hungary; Ecuador; Colombia; Tanzania; Senegal; Cambodia; New Zealand; Serbia; Rwanda; Dominican Republic; Panama; Balkans=Bosnia=Bosnia and Herzegovina; Malaysia; Philippines; Uganda; Nepal
+100: Zambia; Georgia; Armenia; Estonia; Benin; Malta; Oman; Slovenia; Latvia; Uruguay; Bolivia; Namibia; Lithuania; Botswana; Cyprus; Mongolia; Kosovo
+@neu-email-signoff | m | Name a way to sign off an email to a professor
+10: Best; Sincerely; Thanks; Thank you; Best regards; Regards
+25: Thanks in advance; Kind regards; Respectfully; Warm regards; Many thanks; All the best; Cheers
+45: Have a great day=Have a good day; Yours truly; Warmly; Take care; See you in class; Thank you for your time; Looking forward to hearing from you; Best wishes; Have a great weekend; Sent from my iPhone; Sorry; V/r=Very respectfully
+70: Cordially; With gratitude; Appreciatively; Talk soon; Faithfully=Yours faithfully; Hope to hear from you soon; Have a good one; Peace; Go Huskies; Love
+100: Hugs; Toodles; Ciao; XOXO; Your humble servant; Onward; Adieu; Godspeed; Stay warm; In solidarity; Tata; Fondly
+@neu-linkedin | m,o | Name a word you'd see in a LinkedIn post about a new co-op
+10: Excited; Thrilled; Happy; Grateful; Honored; Announce; Opportunity; Thankful
+25: Team; Journey; Learn; Humbled; Proud; Intern=Internship; Co-op; Accepted; Experience; Growth; Joining; Share; Network; Amazing; Engineer
+45: Blessed; Mentors=Mentor; Innovation; Passion=Passionate; Career; Chapter=Next chapter; Position; Role; Company; Impact; Support; Community; Skills; Future; Incredible; Pleased; Analyst; Developer; Offer; Connect
+70: Leadership; Dream; Delighted; Collaborate; Elated; Ecstatic; Summer; Boston; Interview; Fortunate; Milestone; Leverage; Family; Professional; Welcome; Synergy; Resilience; Rocket emoji=Emoji
+100: Agree=Agree?; Rejection; Tears; Unprecedented; Manifested; Disrupt; Hustle; Stakeholders; Tote bag; Paradigm; Serendipity; Swag; Cold emailed; Ecosystem; Thought leader
+@neu-snell-sounds | m,o | Name a sound you'd hear in Snell Library
+10: Typing=Keyboard; Whispering=Talking; Coughing=Cough; Footsteps; Printer; Page turning=Pages; Sneezing=Sneeze
+25: Phone ringing=Phone; Crying; Chairs=Chair squeak; Elevator; Mouse clicks=Clicking; Music from headphones=Music; Sighing; Chewing=Eating; Snoring; Pen clicking
+45: Zipper; Laughter=Laughing; Coffee slurping=Slurping; Door; Notifications=Text notification; Vacuum; Coins=Vending machine; Tapping; Fire alarm; Sniffling; Yawn; Can opening=Energy drink opening; Crinkling chip bag=Chip bag
+70: Zoom call; Humming; Laptop fan; Squeaky shoes; Marker=Whiteboard marker; Air conditioning=HVAC; Water bottle dropping; Card swipe=Turnstile; Announcement=Closing announcement; Stomach growling; Knuckles cracking; Security guard
+100: Stapler; Video playing out loud; Hiccups; A cappella; Keys jingling; Water fountain; Book falling; Microphone; Duck; Kiss; Velcro; Construction
+@neu-paws-does | m,o | Name something Paws the mascot does
+10: Dance; Wave; High five=High-fives; Cheer; Pose for photos=Take pictures; Hug; Skate
+25: Jump; Clap; Throw T-shirts=T-shirt toss; Bark=Howl; Run; Lead chants; Hand out stuff; Scare kids
+45: Sit with fans; Drum; Wag its tail; Ride the Zamboni; Mess with the referee; Hold a sign; Sweat; Fist bump; Point; Crowd surf; Attend Fall Fest
+70: Push-ups; Flex; Sled; Wear a jersey; Fight BU's Rhett=Fight Rhett; Go to weddings; Dunk; Take a nap; Sign autographs; Move-in day help; Do the worm; Steal hats
+100: Take the T; Take its head off in the locker room; Go on co-op; Moonwalk; Eat popcorn; Dab; Scratch; Stay silent; Conduct the pep band; Ride a scooter; Chug water
+@neu-caa | m,v | Name a school in the CAA (Coastal Athletic Association), full members
+10: Northeastern; Drexel; Hofstra; Towson
+25: Charleston=College of Charleston; William & Mary=William and Mary; Stony Brook; Elon
+45: Hampton; UNCW=UNC Wilmington; Monmouth
+70: Campbell; North Carolina A&T=NC A&T
+@neu-first-year-fear | m,o | Name something first-years worry about
+10: Making friends; Grades; Roommate; Getting lost; Homesickness=Being homesick; Money; Classes=Hard classes; Finding a co-op=Co-op
+25: Food; Time management; Exams; Gaining weight=Freshman 15; Being late; Fitting in; Laundry; Professors; Picking a major; Failing
+45: Parties; Communal bathrooms=Bathroom; Weather=Cold; The T; Losing their key=Losing Husky Card; Dating; Safety; Imposter syndrome; Sleep; Getting sick; Joining clubs; Moving out; Loneliness; Rushing
+70: Housing lottery=Next year's housing; Group projects; Loans=Debt; Sitting alone at the dining hall; Course registration; Fire alarms at 3am; Being called on; Wrong classroom; Parents visiting; Losing scholarship; NUpath; Snoring; Email etiquette; Public speaking
+100: Rats; Allergies; Elevator small talk; Shower shoes; Mold; Tripping on the stairs; Bed bugs; Finding a barber; Taxes; Icebreakers; The turkey
+@neu-late-night-food | m,o | Name a food you'd get late at night near campus
+10: Pizza; Burrito; Burger; Fries; Ramen; Tacos; Chicken nuggets=Nuggets; McDonald's=McDonalds
+25: Wings; Mac and cheese; Chips; Ice cream; Cookies=Insomnia Cookies; Mozzarella sticks; Sandwich=Sub; Hot dog; Quesadilla; Chicken tenders; Donut; Popcorn; Shawarma; Falafel
+45: Dumplings; Fried rice; Cereal; Grilled cheese; Boba=Bubble tea; Gyro; Nachos; Curry; Pho; Bagel; Kebab; Milkshake; Cheesesteak; Taquitos; Pad thai; Sushi; Calzone; Candy; Leftovers
+70: Halal cart=Halal; Onion rings; Hot pot; Cannoli; Tater tots; Brownie; Poutine; Egg roll; Garlic knots; Steak tips; Crepe; Lo mein; Jalapeno poppers; Pop-Tarts; Goldfish; Oreos; Kimbap; Breakfast sandwich; Pancakes
+100: Mozz stick sub=Fat sandwich; Scallion pancake; Tteokbokki; Pierogi; Sardines; Beef jerky; Pickles; Clam chowder; Oysters; Arancini; Takoyaki; Bao; String cheese; Empanada; Lamb over rice; Plain tortilla
+@neu-grad-gift | m,o | Name a gift for a graduating senior
+10: Money=Cash; Watch; Flowers; Card; Laptop; Gift card; Jewelry; Car; Champagne=Alcohol
+25: Diploma frame=Frame; Trip=Vacation; Book; Suitcase=Luggage; Briefcase; Pen; Suit; Sweatshirt; Photo album; Balloons; Necklace; Bag=Backpack
+45: Work bag; Blanket; Coffee maker; Wallet; Headphones; Teddy bear; Cookware=Pots and pans; Tool kit; Ring; Mug; Stock=Stocks; Cake; Phone; Dinner; Perfume=Cologne; Scrapbook; Lei; Plant; Business cards
+70: Vacuum; Husky plush; Air fryer; Passport holder; Knife set; Candle; Tie; Letter; Luggage tag; Concert tickets; Planner; Camera; Air mattress; Rent=First month's rent; Celtics tickets; Oh the Places You'll Go; Alumni gear; Umbrella; Bottle opener; Iron
+100: Matthews Arena brick; Cufflinks; Toaster; Cast iron pan; Fire extinguisher; Loan payment; Houseplant; Tax software; Bonds; Compass; Cemetery plot; Goldfish; Shredder; Stapler; LinkedIn Premium
+@neu-engineering | m | Name a type of engineering
+10: Mechanical; Civil; Electrical; Chemical; Computer; Software; Biomedical=Bioengineering; Aerospace
+25: Industrial; Environmental; Nuclear; Structural; Materials; Petroleum; Robotics; Systems; Aeronautical; Architectural
+45: Agricultural; Marine; Mining; Automotive; Manufacturing; Geotechnical; Transportation; Genetic; Electronics; Audio=Sound; Data; Biological; Network; Ocean; Mechatronics; Optical; Water resources; Telecommunications; Prompt; Process
+70: Acoustic; Reverse; Safety; Fire protection; Naval; Textile; Railway=Railroad; Metallurgical; Quality; Hydraulic; Photonics; Security; Social; Cloud; Geological; Power; Food; Polymer; Tissue; Nano=Nanoengineering; Coastal; Reliability; Construction
+100: Paper; Ceramic; Sanitary; Earthquake; Bridge; Corrosion; Financial; Traffic; Protein; Cryogenic; Military; Combat; Forensic; Tribology; Broadcast; Sales; Climate; Wind; Molecular; Elevator; Roller coaster; Neural; Packaging
+@neu-off-campus-apartment | m,o | Name something wrong with an off-campus Boston apartment
+10: Mice=Mouse; Expensive=Rent; Small; Leaks=Leak; No AC=No air conditioning; Cockroaches=Roaches; Cold=No heat; Landlord; Noise=Loud neighbors
+25: Mold; Rats; No laundry; Stairs=Walk-up; Broken dishwasher=No dishwasher; Broker fee; No parking; Bad water pressure=Water pressure; Creaky floors; Old; Smell; No closets; Thin walls
+45: Radiator; Broken stove=Stove; Drafty windows=Drafty; Uneven floors=Slanted floors; Far from the T; Tiny kitchen; September 1 lease=September 1; Clogged drain; No light=Dark; Basement; Bad wifi; Tiny bathroom; Bugs=Ants; Broken lock; Security deposit; Electrical=Outlets
+70: Shared bathroom; Peeling paint; Lead paint; Bed bugs; Asbestos; Raccoons; Trash day; Ceiling collapse; Yellow stains; Missing window screens; Package theft; Construction next door; Smoke detector chirping; Fire escape bedroom; Water heater; Bathtub in the kitchen; No living room; Clanking pipes
+100: Bats; Haunted=Ghost; Green Line rattles it; Pigeons in the attic; Bathroom door that won't close; Fuse box; Pull-chain toilet; Wallpaper; Squirrels; Carpet in the bathroom; Coin laundry; Loud bar downstairs; Nail holes; Flood; Allston couch
+@neu-laundry-room | m,o | Name something you'd find in a dorm laundry room
+10: Washer=Washing machine; Dryer; Detergent=Tide=Tide pods; Clothes; Dryer sheets; Socks; Basket=Hamper; Lint
+25: Lost sock=Single sock; Quarters=Coins; Soap; Towels; Underwear; Someone else's clothes; Table; Bleach; Fabric softener; Sink; Broken machine=Out of order sign; Trash can
+45: Hangers; Ironing board; Iron; Sheets; Stain remover; Folding table; Water puddle=Puddle; Chair; App QR code=QR code; Cart=Laundry cart; Shirts; Lint roller; Vent; Sweater; Jeans; Clothesline=Drying rack; Pillowcase
+70: Angry note=Note; Mold; Spider; Dryer balls; Hot air; Red shirt that turned everything pink; Receipt; Bra; Lost Husky Card; Chapstick; Husky hoodie; Hairball; Homework; Button; Mop; Vending machine
+100: Ruined AirPods=AirPods; Pen explosion; Crumpled dollar; Ghosted pile of clothes from September; Unknown stain; Tennis balls; Snail; Clothespin; Safety pin; Gum; Resume; Measuring cup
+@neu-lecture | m,o | Name something students do during a boring lecture
+10: Sleep; Phone=Text; Scroll=Social media=Instagram=TikTok; Doodle=Draw; Take notes; Homework; Online shopping=Shop; Leave
+25: Talk; Daydream=Zone out; Games=Video games; Check the time; Yawn; Eat; Watch Netflix=Watch videos=YouTube; Email; Play with their pen=Fidget; Whisper; Laugh
+45: Crossword=Connections=Wordle=NYT Games; Read; LinkedIn; Watch sports=March Madness; Count ceiling tiles; Pretend to listen; Apply to co-ops=Co-op applications; Look out the window; Drink coffee; Chew gum; Chess; Ask a question; Plan the weekend; Clash Royale; Pass notes; Study for another class; Go to the bathroom
+70: Draw on the desk; Book flights; Bet on sports; Solitaire; Set fantasy lineup=Fantasy football; Sketch the professor; Write poetry; Budget; Braid hair; Rubik's cube; Tetris; Online banking; Organize photos; Memorize the exit sign; Translate slides
+100: Knit; Write a novel; Meditate; Paint nails; Learn a language=Duolingo; Origami; Play this game=Bostillion; Whittle; Trade crypto; Geoguessr; Swipe=Tinder; Write a will; Pray; Count the professor's ums; Stretch

@@ -1,0 +1,117 @@
+@wild-dog-breed | m | Name a dog breed other than a husky
+10: Golden retriever; Labrador=Lab=Labrador retriever; Poodle; German shepherd; Bulldog; Chihuahua; Pug; Beagle
+25: Dachshund; Corgi; Boxer; Rottweiler; Great Dane; Shih Tzu; Dalmatian; Pomeranian; Doberman; French bulldog=Frenchie; Border collie; Yorkshire terrier=Yorkie; Australian shepherd=Aussie; Pit bull; Goldendoodle; Boston terrier
+45: Greyhound; Maltese; Saint Bernard; Cocker spaniel; Shiba Inu; Akita; Chow chow; Collie; Mastiff; Basset hound; Newfoundland; Jack Russell=Jack Russell terrier; Bichon Frise; Samoyed; Malamute=Alaskan malamute; Bernese mountain dog=Bernese; Schnauzer; Whippet; Vizsla; Weimaraner; Bloodhound; Labradoodle; Havanese; Cavalier King Charles spaniel=Cavalier
+70: Irish setter; Westie=West Highland terrier; Papillon; Pekingese; Lhasa Apso; Great Pyrenees; Afghan hound; Airedale=Airedale terrier; Rhodesian ridgeback; Pointer; Irish wolfhound; Shar Pei; Scottish terrier=Scottie; Bull terrier; Basenji; Borzoi; Old English sheepdog; Cane Corso; Australian cattle dog; Portuguese water dog; Keeshond; Belgian Malinois=Malinois; Springer spaniel; Cairn terrier; Miniature pinscher; Coton de Tulear; Puli; Sheltie=Shetland sheepdog
+100: Komondor; Xoloitzcuintli=Xolo; Saluki; Affenpinscher; Bouvier=Bouvier des Flandres; Leonberger; Otterhound; Schipperke; Azawakh; Lagotto Romagnolo=Lagotto; Kuvasz; Bergamasco; Norwegian Lundehund=Lundehund; Harrier; Briard; Chinook; Canaan; Pharaoh hound; Plott=Plott hound; Sealyham=Sealyham terrier; Catahoula; Barbet; Mudi; Sloughi
+@wild-ice-cream | m | Name an ice cream flavor
+10: Vanilla; Chocolate; Strawberry; Mint chocolate chip=Mint chip; Cookie dough; Cookies and cream=Oreo
+25: Butter pecan; Coffee; Rocky road; Pistachio; Neapolitan; Moose tracks; Birthday cake; Chocolate chip; Peanut butter cup; Rainbow sherbet; Salted caramel; Caramel
+45: Black raspberry; Cherry; Mango; Coconut; Rum raisin; Phish Food; Cherry Garcia; Green tea=Matcha; Cotton candy; Lemon; Half Baked; Maple walnut; Red velvet; Banana; Cinnamon; Dulce de leche; Hazelnut; Peach; Blueberry; Raspberry; Tonight Dough
+70: Ube; Superman; Spumoni; Chunky Monkey; Lavender; Honey; Pumpkin; Black sesame; Taro; Peppermint; S'mores=Smores; Stracciatella; Heath bar; Ginger; Orange; Americone Dream; Bubblegum; Tiramisu; Cheesecake; Watermelon; Lychee; Eggnog; Fudge
+100: Grape-Nut=Grape nut; Frozen pudding; Olive oil; Burnt sugar=Burnt caramel; Purple cow; Red bean; Durian; Rose; Saffron; Fig; Sweet corn; Blue moon; Avocado; Earl Grey; Garlic; Lobster; Squid ink; Teaberry; Bacon; Basil; Kulfi; Huckleberry
+@wild-olympic | m | Name an Olympic sport, summer or winter
+10: Swimming; Gymnastics; Track and field=Running; Basketball; Soccer; Figure skating; Skiing; Hockey=Ice hockey; Volleyball; Diving; Tennis
+25: Snowboarding; Curling; Bobsled; Fencing; Boxing; Wrestling; Rowing; Archery; Table tennis=Ping pong; Speed skating; Badminton; Judo; Cycling; Golf; Surfing; Skateboarding
+45: Luge; Skeleton; Biathlon; Weightlifting; Water polo; Rugby; Handball; Taekwondo; Triathlon; Equestrian; Sailing; Shooting; Field hockey; Canoeing=Kayaking; Beach volleyball; Climbing; Cross-country skiing; Baseball; Softball; Javelin; Marathon; Pole vault; Breaking=Breakdancing; High jump
+70: Artistic swimming=Synchronized swimming; Trampoline; BMX; Decathlon; Heptathlon; Ski jumping; Modern pentathlon=Pentathlon; Shot put; Discus; Hammer throw; Karate; Rhythmic gymnastics; Short track; Nordic combined; Steeplechase; Mountain biking; Lacrosse; Cricket; Flag football; Squash; Long jump; Triple jump; Moguls; Dressage
+100: Ski mountaineering=Skimo; Race walking; Tug of war; Polo; Croquet; Keirin; Madison; Kayak cross; Slalom; Halfpipe; Slopestyle; Omnium; Jeu de paume; Coastal rowing; Trap; Skeet; Hurdles; Pommel horse
+@wild-reindeer | m | Name one of Santa's reindeer
+10: Rudolph; Dasher; Dancer; Prancer
+25: Blitzen; Cupid
+45: Vixen; Comet
+100: Donner=Donder
+@wild-periodic | m | Name a chemical element
+10: Hydrogen; Oxygen; Carbon; Helium; Gold; Iron; Nitrogen; Silver
+25: Sodium; Calcium; Potassium; Copper; Lithium; Chlorine; Neon; Lead; Mercury; Uranium; Aluminum; Zinc; Sulfur; Titanium; Magnesium; Nickel; Tin; Platinum
+45: Fluorine; Phosphorus; Silicon; Boron; Beryllium; Iodine; Argon; Cobalt; Plutonium; Radium; Radon; Krypton; Xenon; Tungsten; Chromium; Manganese; Bromine; Arsenic; Barium
+70: Bismuth; Cadmium; Cesium; Einsteinium; Palladium; Polonium; Francium; Gallium; Germanium; Selenium; Strontium; Vanadium; Zirconium; Antimony; Thorium; Americium; Neodymium; Rubidium; Scandium; Iridium; Osmium; Astatine; Curium; Rhodium; Californium; Tantalum; Thallium; Indium; Fermium; Nobelium; Berkelium
+100: Molybdenum; Niobium; Technetium; Ruthenium; Tellurium; Lanthanum; Cerium; Praseodymium; Promethium; Samarium; Europium; Gadolinium; Terbium; Dysprosium; Holmium; Erbium; Thulium; Ytterbium; Lutetium; Hafnium; Rhenium; Actinium; Protactinium; Neptunium; Mendelevium; Lawrencium; Rutherfordium; Dubnium; Seaborgium; Bohrium; Hassium; Meitnerium; Darmstadtium; Roentgenium; Copernicium; Nihonium; Flerovium; Moscovium; Livermorium; Tennessine; Oganesson; Yttrium
+@wild-monopoly | m | Name a property on a classic US Monopoly board
+10: Boardwalk; Park Place
+25: Baltic Avenue=Baltic; Reading Railroad; Marvin Gardens; Pennsylvania Avenue
+45: Mediterranean Avenue=Mediterranean; Atlantic Avenue=Atlantic; New York Avenue; Electric Company; Water Works; B&O Railroad=B and O Railroad; Pennsylvania Railroad; St James Place; Kentucky Avenue
+70: Oriental Avenue; Vermont Avenue; Connecticut Avenue; Illinois Avenue; Indiana Avenue; Tennessee Avenue; Pacific Avenue; Short Line
+100: St Charles Place; States Avenue; Virginia Avenue; Ventnor Avenue=Ventnor; North Carolina Avenue
+@wild-shakespeare | m | Name a Shakespeare play
+10: Romeo and Juliet; Hamlet; Macbeth
+25: A Midsummer Night's Dream=Midsummer; Othello; Julius Caesar; King Lear; The Tempest; Twelfth Night
+45: Much Ado About Nothing; The Merchant of Venice; The Taming of the Shrew; As You Like It; Richard III; Henry V; Antony and Cleopatra
+70: The Comedy of Errors; Measure for Measure; The Winter's Tale; Titus Andronicus; Richard II; Coriolanus; Love's Labour's Lost; Henry IV=Henry IV Part 1=Henry IV Part 2; The Merry Wives of Windsor; All's Well That Ends Well; Henry VIII
+100: Cymbeline; Pericles; Timon of Athens; Troilus and Cressida; King John; The Two Gentlemen of Verona; The Two Noble Kinsmen; Henry VI=Henry VI Part 1=Henry VI Part 2=Henry VI Part 3
+@wild-chess | m | Name a chess term
+10: Checkmate; Check; Pawn; King; Queen; Knight; Rook; Bishop; Board
+25: Castling=Castle; Stalemate; Gambit; Opening; Draw; Sacrifice
+45: Fork; Pin; En passant; Promotion; Endgame; Resign; Rank; File; Capture; Grandmaster; Queen's Gambit; Sicilian Defense=Sicilian; Diagonal; Clock
+70: Skewer; Fianchetto; Zugzwang; Discovered check; Blunder; Tempo; Development; Middlegame; Elo; Ruy Lopez; Outpost; Isolated pawn; Passed pawn; Perpetual check; Scholar's Mate; Back rank mate; Notation; London System; Caro-Kann
+100: Zwischenzug; J'adoube; Desperado; Windmill; Smothered mate; Bongcloud; King's Indian; Hypermodern; Underpromotion; Luft; Battery; Triangulation; Nimzo-Indian; X-ray; Simul; Patzer
+@wild-pasta | m | Name a pasta shape
+10: Spaghetti; Penne; Macaroni=Elbows; Lasagna; Fettuccine; Ravioli; Rigatoni; Linguine; Bowtie=Farfalle
+25: Angel hair=Capellini; Rotini; Ziti; Orzo; Shells=Conchiglie; Tortellini; Fusilli; Gnocchi
+45: Bucatini; Orecchiette; Pappardelle; Cavatappi; Tagliatelle; Cannelloni; Manicotti; Ditalini; Vermicelli; Gemelli; Campanelle; Wagon wheels=Rotelle
+70: Radiatore; Cavatelli; Mafaldine=Mafalda; Paccheri; Casarecce; Acini di pepe; Pastina=Stelline; Tortelloni; Agnolotti; Alphabet; Mezze maniche; Fregola
+100: Strozzapreti; Garganelli; Trofie; Pici; Trottole; Busiate; Lumache; Croxetti; Cascatelli; Bigoli; Calamarata; Malloreddus; Testaroli; Vesuvio; Anelli; Corzetti
+@wild-taylor | m | Name a studio album by Taylor Swift
+10: 1989; Folklore; Reputation; Midnights; Lover; Red
+25: Fearless; Evermore; The Tortured Poets Department=TTPD=Tortured Poets Department
+45: Speak Now; The Life of a Showgirl=Life of a Showgirl
+100: Taylor Swift=Debut
+@wild-board-game | m | Name a board or tabletop game
+10: Monopoly; Chess; Checkers; Scrabble; Clue; Risk; Candy Land; Sorry; Life=The Game of Life; Uno; Trivial Pursuit; Battleship
+25: Catan=Settlers of Catan; Operation; Connect Four; Jenga; Ticket to Ride; Trouble; Pictionary; Chutes and Ladders; Codenames; Backgammon; Yahtzee; Mouse Trap; Guess Who; Boggle; Hungry Hungry Hippos; Taboo; Cards Against Humanity; Exploding Kittens
+45: Pandemic; Carcassonne; Azul; Wingspan; Apples to Apples; Stratego; Mastermind; Othello; Cranium; Parcheesi; Balderdash; Go; Mancala; Betrayal at House on the Hill; Dungeons and Dragons=D&D; Dominion; Splendor; Bananagrams; Ouija; Secret Hitler; Telestrations; Mahjong; Coup; Rummikub; Blokus; Scattergories; Dixit; Monopoly Deal; Qwirkle
+70: Gloomhaven; Agricola; Twilight Imperium; Terraforming Mars; 7 Wonders=Seven Wonders; Root; Power Grid; Patchwork; Axis and Allies; Diplomacy; Mysterium; Kingdomino; Everdell; King of Tokyo; Scythe; Spirit Island; Hive; Love Letter; Stone Age; Onitama; Sequence; Arkham Horror; Munchkin; Small World; Concordia; Sagrada; Cascadia; Resistance; Forbidden Island; Pente; Aggravation; Acquire; Puerto Rico; Lords of Waterdeep; Bohnanza; Ark Nova
+100: Brass=Brass Birmingham; Tigris and Euphrates; Senet; The Royal Game of Ur=Ur; Hnefatafl; Nine Men's Morris; Shogi; Xiangqi; Tzolkin; Quoridor; Camel Up; El Grande; Food Chain Magnate; Hex; Through the Desert; Fireball Island; Enchanted Forest; Cosmic Encounter; Ricochet Robots; Kahuna; Survive; Santorini; Hey That's My Fish; Pay Day; Careers; Squatter
+@wild-illion | m | Name a number ending in -illion
+10: Million; Billion; Trillion
+25: Quadrillion; Quintillion; Zillion
+45: Sextillion; Septillion; Octillion; Decillion; Gazillion; Bazillion; Jillion
+70: Nonillion; Centillion; Vigintillion; Undecillion; Duodecillion; Kajillion
+100: Tredecillion; Quattuordecillion; Quindecillion; Sexdecillion; Septendecillion; Octodecillion; Novemdecillion; Bostillion; Googolplexillion; Millinillion; Squillion; Trigintillion
+@wild-planet-moon | m | Name a moon in our solar system
+10: The Moon=Moon=Luna; Titan; Europa; Io
+25: Ganymede; Callisto; Phobos; Enceladus; Triton
+45: Deimos; Charon; Mimas; Rhea; Miranda; Iapetus; Titania; Oberon
+70: Dione; Tethys; Hyperion; Ariel; Umbriel; Phoebe; Janus; Nereid; Pan; Prometheus; Pandora; Amalthea
+100: Epimetheus; Himalia; Proteus; Metis; Thebe; Puck; Hydra; Nix; Kerberos; Styx; Atlas; Daphnis; Telesto; Calypso; Juliet; Cordelia; Ophelia; Larissa; Despina; Galatea; Pasiphae; Elara; Sycorax; Caliban; Ymir; Dactyl; Naiad; Thalassa; Hippocamp
+@wild-bread | m | Name a type of bread
+10: White=White bread; Wheat=Whole wheat; Sourdough; Bagel; Baguette; Banana bread; Garlic bread; Rye; Pita; Bun
+25: Naan; Ciabatta; Focaccia; Brioche; Croissant; Challah; Cornbread; Pumpernickel; Tortilla; Multigrain; Roll=Dinner roll; Biscuit; English muffin; Pretzel; Flatbread; Breadstick
+45: Texas toast; Irish soda bread=Soda bread; Matzo; Zucchini bread; Muffin; Sprouted; Cinnamon raisin; Potato bread; Roti; Gluten-free; Oat; Toast; Milk bread=Shokupan; Crumpet; Injera; Pumpkin bread; Monkey bread; Scone; French toast; Italian; Hawaiian roll; Lavash; Kaiser roll; Arepa; Paratha; Panettone
+70: Bao=Steamed bun; Ezekiel; Parker House roll; Chapati; Boule; Barbari; Zaatar=Manakish; Bialy; Bolillo; Pan de sal; Popover; Stollen; Pain de mie; Fougasse; Lefse; Fry bread; Khachapuri; Dosa; Puri; Spelt; Buttermilk; Marble rye; Cheese bread=Pao de queijo; Pide; Brown bread; Hot cross bun
+100: Anadama; Limpa; Vollkornbrot; Lahmacun; Simit; Pane carasau; Miche; Pugliese; Pain d'epi=Epi; Conchas=Concha; Hardtack; Appam; Msemen; Bannock; Damper; Piadina; Zopf; Pogaca; Sangak; Barmbrack; Malawach; Rugbrod; Spoonbread; Laffa; Portuguese sweet bread=Massa sovada; Bolo do caco
+@wild-disney-villain | m | Name a villain from a Disney or Pixar movie
+10: Scar; Ursula; Maleficent; Jafar; Cruella de Vil=Cruella; Captain Hook=Hook; Evil Queen; Gaston; Hades
+25: Lady Tremaine=Wicked Stepmother=Evil stepmother; Lotso; Syndrome; Queen of Hearts; Mother Gothel; Yzma; Hans=Prince Hans; Dr Facilier=Doctor Facilier; Shere Khan; Sid
+45: Randall=Randall Boggs; Claude Frollo=Frollo; Governor Ratcliffe=Ratcliffe; Oogie Boogie; Kaa; Shan Yu; Hopper; Ernesto de la Cruz; Te Ka; Tamatoa; Chick Hicks; Stinky Pete=Stinky Pete the Prospector; Bellwether; Charles Muntz; King Candy=Turbo; Anton Ego; Auto; Emperor Zurg=Zurg; Big Bad Wolf; Mr Waternoose=Waternoose; Ratigan=Professor Ratigan; Prince John; Clayton; Yokai; Darla; Screenslaver=Evelyn Deavor; Chef Skinner; Al=Al McWhiggin; Lucifer
+70: Madam Mim; Horned King; Edgar; Medusa=Madame Medusa; McLeach=Percival McLeach; Sykes; Stromboli; Monstro; The Coachman; Bowler Hat Guy; Namaari; Long John Silver; Flotsam=Jetsam; Commander Rourke=Rourke; King Magnifico=Magnifico; Alameda Slim; Foulfellow=Honest John; Miles Axlerod; Gantu; Iago; The Ringmaster; The Underminer; Mor'du=Mordu; Anastasia=Drizella; Madame Bouche; Sheriff of Nottingham; Ercole=Ercole Visconti; Bubbha the T Rex=Thunderclap
+100: Dr Finkelstein; Amos Slade; Gideon; Ronno; Pete; Willie the Giant; Brom Bones; Zira; Bradley Uppercrust III; Si=Am; Queen Narissa=Narissa; Judge Doom; Winifred Sanderson; Maestro Forte; Scroop; Mr Snoops; Sir Hiss
+@wild-card-game | m | Name a card game
+10: Poker; Uno; Go Fish; War; Solitaire; Blackjack; Crazy Eights; Old Maid; Rummy=Gin rummy
+25: Spades; Hearts; Bridge; Slapjack; Speed; BS=Bullshit=Cheat; Spoons; Texas Hold Em=Texas hold'em; Euchre; Cribbage; Egyptian Rat Screw=ERS; Pokemon=Pokemon TCG; Magic the Gathering=Magic; Yu-Gi-Oh; Skip-Bo; Phase 10
+45: Pinochle; Canasta; President; Big Two; Exploding Kittens; Cards Against Humanity; Apples to Apples; Baccarat; Set; Spit; Nerts; Kings; Kemps; Hanafuda; Monopoly Deal; Whist; Hand and Foot; Snap; FreeCell; Spider solitaire; Klondike; Memory=Concentration; Tarot; Ride the Bus; Rummy 500; Sheepshead; Omaha
+70: Durak; Hanabi; Oh Hell; Mao; Skat; Briscola; Scopa; Belote; Red Dog; Pai Gow; Bohnanza; Flip 7; Dutch Blitz; Schnapsen; Tichu; Golf; Teen Patti; Dou Dizhu; Lost Cities; Love Letter; Sushi Go; Mille Bornes; Pitch; Scat=31; Palace; Fan Tan; Pyramid; Chinese Poker; Rook; Tien Len; The Crew; Five Hundred; Jaipur; Star Wars Unlimited; Lorcana; Flesh and Blood; Tonk
+100: Piquet; Faro; Ombre; Bezique; Tressette; Truco; Karuta; Barbu; Napoleon; Tarock; Clabber; Speculation; Bourre; Ecarte; Noddy; Beggar My Neighbour; Klaverjassen; Loo; Primero; Conquian; Nap; Muggins; Cuttle; Skitgubbe; Mus; Cassino; Buraco
+@wild-things-with-wheels | m,o | Name something with wheels
+10: Car; Bike=Bicycle; Skateboard; Truck; Bus; Shopping cart; Wagon; Scooter; Motorcycle; Suitcase=Luggage; Train
+25: Roller skates; Wheelchair; Tractor; Stroller; Office chair=Desk chair; Trailer; Plane=Airplane; Van; Tricycle; Unicycle; Rollerblades; Go-kart
+45: Wheelbarrow; Dumpster; Hand truck=Dolly; Gurney=Hospital bed; Lawn mower; Golf cart; Heelys; RV; Segway; Ambulance; Fire truck; Trash can; Covered wagon; Carriage; Forklift; Toy car=Hot Wheels; Vacuum; Taxi; Food cart; Piano; Trolley; Tank; Longboard; Bed frame=Rolling bed
+70: Rickshaw; Chariot; Roomba; Cart; Creeper; Cement mixer; ATV; Library cart=Book cart; Gun carriage=Cannon; Baggage cart; Bulldozer; Toolbox; Sidecar; Hearse; TV stand; Zamboni; Steamroller; Hospital IV pole=IV pole; Snowblower; Mobile home; Soap box car=Soapbox car; Tour bus; Parade float; Duck boat; Tea trolley; Boat trailer
+100: Pullback racer; Penny farthing=Penny-farthing; Mars rover=Rover; Stagecoach; Plague cart; Roulette table; Spinning wheel; Pram; Handcar; Bumper car; Clown car; Rail bike; Street sweeper; Mobile whiteboard; Oxcart; Ice cream cart; Toy train; Tandem bicycle
+@wild-nba-city | m | Name a city or region with an NBA team other than Boston
+10: Los Angeles=LA; New York=NYC=New York City; Chicago; Miami; Golden State=San Francisco; Dallas; Houston; Philadelphia
+25: Denver; Phoenix; Cleveland; Milwaukee; Toronto; San Antonio; Atlanta; Brooklyn; Detroit; Orlando; Washington=Washington DC=DC
+45: Memphis; New Orleans; Portland; Sacramento; Utah=Salt Lake City; Oklahoma City=OKC; Minnesota=Minneapolis; Indiana=Indianapolis
+100: Charlotte
+@wild-breakfast | m,o | Name something you'd eat for breakfast
+10: Eggs; Cereal; Pancakes; Waffles; Bacon; Toast; Bagel; Oatmeal; Yogurt; Fruit; French toast; Sausage
+25: Muffin; Omelet; Donut; Hash browns; Granola; Croissant; Smoothie; Banana; Breakfast burrito=Burrito; Home fries; Ham; Pop-Tart; Avocado toast; Breakfast sandwich; Berries
+45: Grits; Biscuits and gravy=Biscuits; Quiche; Eggs Benedict; Cinnamon roll; Danish; Crepes; English muffin; Lox; Peanut butter; Orange; Scone; Cream of Wheat; Potatoes; Frittata; Granola bar; Chicken and waffles; Coffee cake; Pizza; Huevos rancheros; Coffee; Leftovers; Rice; Banana bread; Corned beef hash; Chia pudding
+70: Shakshuka; Congee; Chilaquiles; Dutch baby; Full English=Full English breakfast; Baked beans; Steak; Acai bowl; Natto; Miso soup; Dosa; Pho; Scrapple; Strata; Beignet; Cottage cheese; Idli; Kippers=Smoked fish; Black pudding; Muesli; Jam; Paratha; Spam; Churros; Overnight oats; Popover; Cheese; Turnover; Soup; Salad
+100: Goetta; Ful medames=Ful; Marmite=Vegemite; Kedgeree; Johnnycakes; Pastelitos; Pork roll=Taylor ham; Loco moco; Bubble and squeak; Medialunas; Jianbing; Youtiao; Soft-boiled egg; Msemen; Rice porridge; Mangu; Livermush; Aebleskiver; Kaya toast; Menemen; Cachitos; Upma; Sardines; Migas; Laverbread; Red flannel hash
+@wild-ocean-state | m | Name a US state that touches the ocean or the Gulf
+10: California; Florida; Massachusetts; Hawaii; New York; Maine
+25: Oregon; Washington; Alaska; New Jersey; North Carolina; South Carolina; Rhode Island; Texas
+45: Virginia; Georgia; Connecticut; Maryland; Louisiana
+70: Delaware; New Hampshire
+100: Alabama; Mississippi

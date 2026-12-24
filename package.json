@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-content.js --write && node scripts/build-web.js",
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node scripts/serve.js"
   }
 }

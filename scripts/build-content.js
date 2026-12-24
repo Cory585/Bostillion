@@ -1,0 +1,81 @@
+// Checks content/prompts/*.txt and writes content/prompts.json.
+// Usage: node scripts/build-content.js [--write]
+const fs = require('fs');
+const path = require('path');
+
+const root = path.join(__dirname, '..');
+const dir = path.join(root, 'content', 'prompts');
+const TIERS = [10, 25, 45, 70, 100];
+const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended' };
+
+// Must stay identical to the normalization the game uses when matching guesses.
+const normalize = (s) =>
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ')
+    .replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+
+const errors = [];
+const prompts = [];
+const ids = new Set();
+
+for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
+  let prompt = null;
+  let seen = null;
+  fs.readFileSync(path.join(dir, file), 'utf8').split(/\r?\n/).forEach((line, i) => {
+    const fail = (msg) => errors.push(`${file}:${i + 1} ${msg}`);
+    if (!line.trim() || line.startsWith('#')) return;
+
+    const head = line.match(/^@(\S+) \| ([a-z,]+) \| (.+)$/);
+    if (head) {
+      const [, id, flags, text] = head;
+      if (ids.has(id)) fail(`duplicate prompt id ${id}`);
+      ids.add(id);
+      const names = flags.split(',').map((f) => FLAGS[f] || fail(`unknown flag ${f}`));
+      prompt = {
+        id, text, category: path.basename(file, '.txt'), status: 'draft',
+        basis: names.includes('research') ? 'research' : 'memory',
+        volatile: names.includes('volatile'), openEnded: names.includes('open-ended'),
+        answers: [],
+      };
+      prompts.push(prompt);
+      seen = new Map();
+      return;
+    }
+
+    const tier = line.match(/^(\d+): (.+)$/);
+    if (!tier || !prompt) return fail(`cannot read: ${line.slice(0, 60)}`);
+    const points = Number(tier[1]);
+    if (!TIERS.includes(points)) fail(`unknown tier ${points}`);
+    for (const raw of tier[2].split(';')) {
+      const names = raw.split('=').map((s) => s.trim());
+      if (names.some((n) => !normalize(n))) { fail(`empty answer in ${prompt.id}`); continue; }
+      const own = new Set();
+      for (const name of names) {
+        const key = normalize(name);
+        if (own.has(key)) continue;
+        own.add(key);
+        if (seen.has(key)) fail(`${prompt.id}: "${name}" repeats "${seen.get(key)}"`);
+        seen.set(key, name);
+      }
+      prompt.answers.push({ answer: names[0], aliases: names.slice(1), points });
+    }
+  });
+}
+
+for (const p of prompts) if (p.answers.length < 5) errors.push(`${p.id}: only ${p.answers.length} answers`);
+
+const count = (c) => prompts.filter((p) => p.category === c).length;
+const [neu, bos, wild] = ['northeastern', 'boston', 'wildcard'].map(count);
+console.log(`${prompts.length} prompts (${neu} Northeastern, ${bos} Boston, ${wild} wildcard), ` +
+  `${prompts.reduce((n, p) => n + p.answers.length, 0)} answers`);
+console.log(`Days of play at 3/3/1 a day: ${Math.min(Math.floor(neu / 3), Math.floor(bos / 3), wild)}`);
+console.log(`Backed by research notes: ${prompts.filter((p) => p.basis === 'research').length}`);
+
+if (errors.length) {
+  console.error(`\n${errors.length} problem(s):\n${errors.join('\n')}`);
+  process.exit(1);
+}
+if (process.argv.includes('--write')) {
+  fs.writeFileSync(path.join(root, 'content', 'prompts.json'), JSON.stringify(prompts, null, 1) + '\n');
+  console.log('Wrote content/prompts.json');
+}

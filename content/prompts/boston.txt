@@ -66,25 +66,25 @@
 45: Revolution=New England Revolution=Revs
 70: Fleet=Boston Fleet; Boston Legacy=Legacy; Free Jacks=New England Free Jacks; Cannons=Boston Cannons
 100: Boston Breach; Boston Glory; Boston Renegades=Renegades
-@bos-celtic | m | Name a Boston Celtics player, past or present
+@bos-celtic | m,p | Name a Boston Celtics player, past or present
 10: Jayson Tatum=Tatum; Jaylen Brown; Larry Bird=Bird; Bill Russell=Russell; Paul Pierce; Kevin Garnett=KG
 25: Ray Allen; Rajon Rondo; Kyrie Irving; Al Horford; Marcus Smart; Derrick White; Kristaps Porzingis; Jrue Holiday; Isaiah Thomas; Kevin McHale; Robert Parish; Payton Pritchard; Shaquille O'Neal=Shaq
 45: Bob Cousy; John Havlicek; Dennis Johnson; Danny Ainge; Antoine Walker; Gordon Hayward; Kemba Walker; Robert Williams; Grant Williams; Dave Cowens; Reggie Lewis; Bill Walton; Kendrick Perkins; Sam Hauser; Tacko Fall; Luke Kornet; Neemias Queta; Glen Davis=Big Baby Davis; Avery Bradley; Jeff Green; Tony Allen; Terry Rozier; Evan Turner; Jae Crowder; Kelly Olynyk; Brian Scalabrine=Scal
 70: Jo Jo White; KC Jones; Sam Jones; Tommy Heinsohn; Cedric Maxwell; Nate Archibald=Tiny Archibald; Leon Powe; Eddie House; James Posey; Bill Sharman; Dee Brown; Nate Robinson; Aron Baynes; Enes Freedom=Enes Kanter; Dennis Schroder; Daniel Theis; Semi Ojeleye; Romeo Langford; Dominique Wilkins; Pete Maravich; Dino Radja; Chauncey Billups; Rick Fox; Satch Sanders; Don Nelson; Gary Payton
 100: Paul Silas; Greg Kite; Jerry Sichting; Vitaly Potapenko; Walter McCarty; Mark Blount; Ed Macauley; Frank Ramsey; Jim Loscutoff; Semih Erden; Luke Harangody; Fab Melo; Vitor Faverani; Guerschon Yabusele; Gerald Henderson; Bob McAdoo; ML Carr; Jordan Crawford; Phil Pressey; Greg Stiemsma; Chuck Cooper; Quinn Buckner; Brandon Bass
-@bos-red-sox | m | Name a Red Sox player, past or present
+@bos-red-sox | m,p | Name a Red Sox player, past or present
 10: David Ortiz=Big Papi=Ortiz; Ted Williams; Babe Ruth; Mookie Betts; Dustin Pedroia; Pedro Martinez
 25: Manny Ramirez; Xander Bogaerts; Rafael Devers; Carl Yastrzemski=Yaz; Jason Varitek; Curt Schilling; Johnny Damon; Wade Boggs; Roger Clemens; Jon Lester; Chris Sale; Tim Wakefield; Jonathan Papelbon; Jarren Duran; Carlton Fisk; Nomar Garciaparra; Roman Anthony; Jacoby Ellsbury; Garrett Crochet
 45: Kevin Youkilis; Jim Rice; Dwight Evans; Bill Buckner; JD Martinez; Andrew Benintendi; Jackie Bradley Jr=Jackie Bradley; Josh Beckett; Kevin Millar; Dave Roberts; Koji Uehara; Craig Kimbrel; David Price; Kike Hernandez=Enrique Hernandez; Alex Verdugo; Triston Casas; Trevor Story; Mike Lowell; Masataka Yoshida; Cy Young; Jimmie Foxx; Fred Lynn; Mike Napoli; Jonny Gomes; Rick Porcello; Nathan Eovaldi; Alex Bregman; Daisuke Matsuzaka=Dice-K; Ceddanne Rafaela; Shane Victorino; Mo Vaughn; Keith Foulke; Bill Mueller; Trot Nixon; Derek Lowe
 70: Luis Tiant; Bobby Doerr; Johnny Pesky; Tris Speaker; Dennis Eckersley; Mark Bellhorn; Orlando Cabrera; Steve Pearce; Brock Holt; Christian Vazquez; Brayan Bello; Hideki Okajima; Coco Crisp; Adrian Gonzalez; Lefty Grove; Tony Conigliaro; Bill Lee; Rico Petrocelli; Ellis Burks; Clay Buchholz; John Lackey; Pablo Sandoval; Hanley Ramirez; Bronson Arroyo; Smoky Joe Wood; Joe Kelly; Matt Barnes; Mitch Moreland; Eduardo Rodriguez; Connor Wong; Marcelo Mayer; Kristian Campbell; Doug Mirabelli
 100: Pumpsie Green; Dom DiMaggio; Harry Hooper; Daniel Nava; Julio Lugo; Oil Can Boyd=Dennis Boyd; Rich Gedman; Marty Barrett; Troy O'Leary; Pokey Reese; Will Middlebrooks; Dave Henderson; Butch Hobson; Jerry Remy; Dick Radatz; Hoyt Wilhelm; Gabe Kapler; Alex Cora; Brian Daubach; Reggie Jefferson; Mike Greenwell; George Scott; Travis Shaw; Tzu-Wei Lin; Ryan Brasier; Bernie Carbo
-@bos-bruin | m | Name a Boston Bruins player, past or present
+@bos-bruin | m,p | Name a Boston Bruins player, past or present
 10: Patrice Bergeron; David Pastrnak=Pasta; Brad Marchand; Bobby Orr; Zdeno Chara; Tuukka Rask
 25: Tim Thomas; Charlie McAvoy; Ray Bourque; Cam Neely; Jeremy Swayman; Milan Lucic; David Krejci; Phil Esposito; Tyler Seguin
 45: Torey Krug; Linus Ullmark; Jake DeBrusk; Shawn Thornton; Mark Recchi; Hampus Lindholm; Taylor Hall; Phil Kessel; Joe Thornton; Charlie Coyle; Nathan Horton; Jaromir Jagr; Brandon Carlo; Johnny Bucyk; Gerry Cheevers; Terry O'Reilly; Andrew Ference; Trent Frederic; Morgan Geekie
 70: Johnny Boychuk; Dennis Seidenberg; Marc Savard; Adam Oates; Derek Sanderson; Willie O'Ree; Eddie Shore; Milt Schmidt; Rick Middleton; Brad Park; Gregory Campbell; Daniel Paille; Rich Peverley; Michael Ryder; Chris Kelly; Matt Grzelcyk; Sean Kuraly; Noel Acciari; Mike Milbury; Sergei Samsonov; Bill Guerin; Adam McQuaid; Loui Eriksson; Reilly Smith; Pavel Zacha
 100: Dit Clapper; Tiny Thompson; Frank Brimsek; Hal Gill; PJ Axelsson; Glen Murray; Byron Dafoe; Andy Moog; Reggie Lemelin; Craig Janney; Ken Hodge; Wayne Cashman; Fred Stanfield; Dallas Smith; Tomas Kaberle; Danton Heinen; Karson Kuhlman; Zach Senyshyn; Blake Wheeler; Chris Nilan
-@bos-patriot | m | Name a New England Patriots player, past or present
+@bos-patriot | m,p | Name a New England Patriots player, past or present
 10: Tom Brady; Rob Gronkowski=Gronk; Julian Edelman; Randy Moss; Drake Maye
 25: Drew Bledsoe; Wes Welker; Adam Vinatieri; Tedy Bruschi; Vince Wilfork; Mac Jones; Malcolm Butler; Danny Amendola; Cam Newton; Ty Law; Stephon Gilmore; Christian Gonzalez; Devin McCourty; James White; Stefon Diggs
 45: Corey Dillon; Mike Vrabel; Rodney Harrison; Deion Branch; Troy Brown; Richard Seymour; Willie McGinest; Dont'a Hightower; LeGarrette Blount; Sony Michel; Matthew Slater; Jimmy Garoppolo; Stephen Gostkowski; Chandler Jones; Rhamondre Stevenson; Matthew Judon; Antonio Brown; Chris Hogan; Darrelle Revis; Logan Mankins; Kevin Faulk; Rex Burkhead; Hunter Henry; TreVeyon Henderson; Asante Samuel; JuJu Smith-Schuster; Junior Seau; Tim Tebow; Matt Cassel
@@ -204,13 +204,13 @@
 45: Big Night Live; The Sinclair=Sinclair; Wang Theatre=Wang=Boch Center; Berklee Performance Center; Hatch Shell; Xfinity Center=Great Woods; Middle East=The Middle East; Wilbur=The Wilbur; Jordan Hall; Agganis Arena=Agganis; Crystal Ballroom
 70: Wally's Cafe=Wallys; O'Brien's Pub=O'Briens; Somerville Theatre; Shubert Theatre=Shubert; City Winery; Regattabar; Scullers=Scullers Jazz Club; Club Passim=Passim; Sonia; The Lizard Lounge=Lizard Lounge; Plough and Stars; Midway Cafe; Cantab Lounge=Cantab; The Burren=Burren; Emerson Colonial Theatre=Colonial; Deep Cuts; Warehouse XI; Arts at the Armory
 100: The Beehive=Beehive; Toad; The Lilypad=Lilypad; Bill's Bar; Dorchester Brewing; Tavern at the End of the World; Sally O'Brien's; The Jungle; Isabella Stewart Gardner Museum=Calderwood Hall; Strand Theatre; Hibernian Hall; Groton Hill; Tsai Performance Center; Shalin Liu Performance Center; Blackman Auditorium
-@bos-revolution | m | Name a person from the American Revolution with a Boston-area connection
+@bos-revolution | m,p | Name a person from the American Revolution with a Boston-area connection
 10: Paul Revere; Samuel Adams=Sam Adams; John Adams; John Hancock; George Washington; Benjamin Franklin=Ben Franklin
 25: Abigail Adams; Crispus Attucks; William Dawes; Joseph Warren=Dr Joseph Warren; James Otis=James Otis Jr
 45: Phillis Wheatley; Henry Knox; Thomas Gage; William Howe; Thomas Hutchinson; Israel Putnam; William Prescott; Mercy Otis Warren; Thomas Preston; Samuel Prescott; John Quincy Adams; Benedict Arnold
 70: Deborah Sampson; Josiah Quincy; Peter Salem; Salem Poor; John Parker; Robert Treat Paine; Artemas Ward; Margaret Gage; John Pitcairn; Francis Smith; Christopher Seider; Robert Newman; Elbridge Gerry; Benjamin Church; Henry Pelham; Hugh Percy; Prince Hall; John Burgoyne; Henry Clinton; Andrew Oliver
 100: Samuel Gray; James Caldwell; Samuel Maverick; Patrick Carr; Isaiah Thomas; Benjamin Edes; Ebenezer Mackintosh; Peter Faneuil; George Robert Twelves Hewes; John Mein; Ebenezer Richardson; Sarah Bradlee Fulton; John Glover; Rachel Revere; John Pulling; Thomas Melvill; Hugh Montgomery; Isaac Davis
-@bos-celebrity | m | Name a celebrity who was born or grew up in the Boston area
+@bos-celebrity | m,p | Name a celebrity who was born or grew up in the Boston area
 10: Mark Wahlberg; Ben Affleck; Matt Damon; Chris Evans; John F Kennedy=JFK; Conan O'Brien
 25: Donnie Wahlberg; John Krasinski; Steve Carell; Casey Affleck; Amy Poehler; Mindy Kaling; Uma Thurman; Leonard Nimoy; Benjamin Franklin=Ben Franklin; Bill Burr; Aly Raisman; BJ Novak; Bobby Brown; Donna Summer
 45: Dane Cook; Jay Leno; Denis Leary; Maria Menounos; Eliza Dushku; Jennifer Coolidge; Barbara Walters; James Spader; Edward Norton=Ed Norton; Edgar Allan Poe; Ralph Waldo Emerson; Sylvia Plath; Louis CK; Michael Bloomberg; Joe Rogan; Ayo Edebiri; Robert F Kennedy=RFK; Ted Kennedy; Rachel Dratch; Nancy Kerrigan; Steven Wright; Lenny Clarke; Julianne Nicholson; Taylor Schilling; Matt LeBlanc
@@ -264,7 +264,7 @@
 45: Teammates; Samuel Adams=Sam Adams; Edgar Allan Poe=Poe; Holocaust Memorial=New England Holocaust Memorial; Boston Irish Famine Memorial=Irish Famine Memorial; Cy Young; Doug Flutie; Boston Women's Memorial=Womens Memorial; JFK=John F Kennedy; Kevin White; Tortoise and Hare=Tortoise and the Hare; Marathon memorial=Boston Marathon memorial
 70: Arthur Fiedler=Fiedler head; Leif Erikson=Leif Eriksson; Harriet Tubman=Step on Board; James Michael Curley=Curley; Alexander Hamilton; Boy and Bird; Ether Monument=Good Samaritan; Christopher Columbus; John Endecott; William Lloyd Garrison; Appeal to the Great Spirit; Mary Dyer; Anne Hutchinson; Night and Day=Baby heads=Giant baby heads; Quest Eternal; Phillis Wheatley; Abigail Adams; Lucy Stone; Carl Yastrzemski=Yaz
 100: Samuel Eliot Morison; Domingo Sarmiento; Patrick Collins; Edward Everett Hale; Charles Sumner; Wendell Phillips; Tadeusz Kosciuszko; Maurice Tobin; Eternal Presence; Asarotos; Hopscotch=City Carpet; Donkey; Thomas Cass; David Walsh; Founders Memorial; Brewer Fountain
-@bos-author | m | Name a writer with ties to Boston or Massachusetts
+@bos-author | m,p | Name a writer with ties to Boston or Massachusetts
 10: Edgar Allan Poe; Louisa May Alcott; Ralph Waldo Emerson; Henry David Thoreau; Emily Dickinson; Dr Seuss=Theodor Geisel
 25: Nathaniel Hawthorne; Henry Wadsworth Longfellow=Longfellow; Sylvia Plath; Robert Frost; Dennis Lehane; Jack Kerouac; Margaret Atwood; Robert McCloskey
 45: Herman Melville; Celeste Ng; Phillis Wheatley; EE Cummings; Anne Sexton; Jhumpa Lahiri; John Updike; Anita Diamant; Tom Perrotta; Elizabeth Bishop; David Foster Wallace; Henry James; Eric Carle; Edith Wharton; Atul Gawande; Lois Lowry; Tracy Kidder; Mary Oliver; William Cullen Bryant; Robert B Parker; Jodi Picoult; Kahlil Gibran
@@ -324,7 +324,7 @@
 45: Bare trees; Holiday lights=Lights on the Common; T delays=Late T=Delayed T; Frozen Charles River=Frozen river; Icicles; Sledding=Sleds; Hot chocolate; Hockey=Beanpot; Nor'easter; Black ice; Potholes; Snow emergency=Parking ban; Darkness at 4pm=Early sunset; Frozen ducks=Ducks; Shorts=Guy in shorts; Heaters; First Night=New Year's Eve fireworks; Polar plunge; Snowball fight; Ski racks
 70: Puffer jacket=Puffer; Salt stains; Sad pile of snow in a parking lot=Snow pile; Snow farm; Folding chair=Chair; Traffic cone; Ice scraper; Wreaths; Enchant=Snowport=Holiday market; Frozen harbor; L Street Brownies; Turkey; Window display; Nutcracker=The Nutcracker; Long Underwear; Red Sox Truck Day=Truck Day; Tracks in the snow=Footprints; Steam; Seagulls; Menorah; Cross-country skiers=Skis; Cancelled flights
 100: Yaktrax; Snow curling=Curling; Nova Scotia tree; Roof rake; Hand warmers; Ironing board space saver=Ironing board; Ducklings in scarves; Igloos; Neck gaiter; Heating bill; Ice dam=Ice dams; Shovel theft; Frozen bubbles
-@bos-mayor | m | Name a mayor of Boston, past or present
+@bos-mayor | m,p | Name a mayor of Boston, past or present
 10: Michelle Wu=Wu; Marty Walsh=Walsh; Thomas Menino=Tom Menino=Menino
 25: Kim Janey=Janey; Ray Flynn=Raymond Flynn; James Michael Curley=Curley; Kevin White
 45: John F Fitzgerald=Honey Fitz=John Fitzgerald; Josiah Quincy
@@ -336,7 +336,7 @@
 45: Eunice Kennedy Shriver=Eunice Shriver; Rosemary Kennedy; Maria Shriver; Joe Kennedy III; Ethel Kennedy; Patrick Kennedy; Jack Schlossberg; Carolyn Bessette Kennedy=Carolyn Bessette
 70: Sargent Shriver; Kathleen Kennedy=Kick Kennedy; Jean Kennedy Smith; Patricia Kennedy Lawford=Pat Lawford; Peter Lawford; Kathleen Kennedy Townsend; Kerry Kennedy; Rory Kennedy; Joan Kennedy; Katherine Schwarzenegger; Patrick Schwarzenegger; Cheryl Hines; Andrew Cuomo; Tatiana Schlossberg
 100: Edwin Schlossberg; Mark Shriver; Tim Shriver=Timothy Shriver; Anthony Shriver; Bobby Shriver; Stephen Smith; William Kennedy Smith; Victoria Reggie Kennedy=Vicki Kennedy; Rose Schlossberg; Chris Pratt; Michael Kennedy; David Kennedy; Honey Fitz
-@bos-ma-president | m | Name a US president or first lady born in Massachusetts
+@bos-ma-president | m,p | Name a US president or first lady born in Massachusetts
 10: John F Kennedy=JFK; John Adams
 25: John Quincy Adams=JQA; Abigail Adams
 70: George HW Bush=George Bush Sr=Bush Sr

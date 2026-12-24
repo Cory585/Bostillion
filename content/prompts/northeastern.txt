@@ -1,4 +1,4 @@
-# Flags: r = backed by docs/RESEARCH.md, m = from memory, v = changes often, o = open-ended
+# Flags: r = backed by docs/RESEARCH.md, m = from memory, v = changes often, o = open-ended, p = people (last names count)
 @neu-residence-hall | r,v | Name a Northeastern residence hall
 10: International Village=IV; Stetson East=Stetson; East Village=EV; West Village H=West Village=WVH
 25: Speare; Stetson West; Smith; White Hall=White; West Village G=WVG; Davenport Commons=Davenport
@@ -35,7 +35,7 @@
 45: Bouve=Bouve College of Health Sciences=Health Sciences; CAMD=College of Arts Media and Design=Arts Media and Design; CSSH=College of Social Sciences and Humanities=Social Sciences and Humanities
 70: School of Law=Law
 100: College of Professional Studies=CPS=Professional Studies; Mills College=Mills
-@neu-president | r | Name a Northeastern University president, past or present
+@neu-president | r,p | Name a Northeastern University president, past or present
 10: Joseph Aoun=Aoun
 45: John Curry=Curry=John A Curry; Richard Freeland=Freeland
 70: Carl Ell=Ell=Carl Stephens Ell; Frank Palmer Speare=Speare=Frank Speare
@@ -46,25 +46,25 @@
 45: Rowing=Crew; Track and field=Track; Swimming=Swimming and diving; Football
 70: Field hockey; Diving
 100: Cross country
-@neu-alum | r | Name a famous person who attended Northeastern
+@neu-alum | r,p | Name a famous person who attended Northeastern
 10: Wendy Williams; Maura Healey; Shawn Fanning
 25: Toby Fox; Biz Stone; Jane Curtin; Reggie Lewis
 45: Maggie Hassan; Marc Raibert; Nikesh Arora; Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; Carlos Pena
 70: Beverly Johnson; Adam Ottavino; Aerin Frankel; Robert DeLeo; Ron Mariano; Richard Egan; Adam Gaudette; Jamie Oleksiak; Mo Cowan; Ashley Wagner; Barbara Kopple; Gregory Jarvis
 100: Albert Sacco; Hans Camenzind; Dan Ross; Walter Robinson=Walter V Robinson=Robby Robinson; David Ferriero; Bob Davis; Shaun Tomson; Courtney Hunt; Ernie Anastos; Wallace Stickney; David Poile; Alan McKim
-@neu-alum-athlete | r | Name a pro or Olympic athlete who went to Northeastern
+@neu-alum-athlete | r,p | Name a pro or Olympic athlete who went to Northeastern
 10: Reggie Lewis
 25: Kendall Coyne Schofield=Kendall Coyne; Cam Schlittler; JJ Barea=Jose Juan Barea
 45: Carlos Pena; Adam Gaudette; Aerin Frankel; Adam Ottavino
 70: Jamie Oleksiak; Dylan Sikura; Devon Levi; Cayden Primeau; Alina Mueller=Alina Muller; Dan Ross
 100: Boris Djerassi; Ashley Wagner; Shaun Tomson; Chris Nilan; Jordan Harris
-@neu-alum-founder | r | Name a founder or business leader who went to Northeastern
+@neu-alum-founder | r,p | Name a founder or business leader who went to Northeastern
 10: Shawn Fanning
 25: Biz Stone
 45: Marc Raibert; Nikesh Arora
 70: Richard Egan; Alan McKim; Bob Davis; Jeff Clarke
 100: Amin Khoury; Sy Sternberg; Jerald Fishman=Jerry Fishman
-@neu-faculty | r | Name a well-known Northeastern professor, past or present
+@neu-faculty | r,p | Name a well-known Northeastern professor, past or present
 10: Michael Dukakis=Dukakis
 25: Albert-Laszlo Barabasi=Barabasi; Lisa Feldman Barrett
 45: Matthias Felleisen=Felleisen; James Alan Fox=Jamie Fox; Joe Castiglione=Castiglione

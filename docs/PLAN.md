@@ -76,7 +76,7 @@ One prompt per block. `=` separates aliases, `;` separates answers, and the numb
 100: Ouack
 ```
 
-Flags: `r` research-backed, `m` from memory, `v` changes often, `o` open-ended. `node scripts/build-content.js` checks for duplicates and mistakes; add `--write` to produce `content/prompts.json`. The checker finds formatting errors, not wrong facts.
+Flags: `r` research-backed, `m` from memory, `v` changes often, `o` open-ended, `p` people (a last name alone counts). `node scripts/build-content.js` checks for duplicates and mistakes; add `--write` to produce `content/prompts.json`. The checker finds formatting errors, not wrong facts.
 
 Use at most two open-ended prompts a day: they are the funniest but the hardest to judge fairly.
 

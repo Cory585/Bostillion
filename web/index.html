@@ -24,7 +24,8 @@
     <h1>Bostillion</h1>
     <p class="lede">Seven prompts. 25 seconds each. The rarer your answer, the farther the cop flies.</p>
     <div class="home-foot">
-      <button id="start" class="go">Hit the slide</button>
+      <p id="loadfail" role="alert"></p>
+      <button id="start" class="go" disabled>Loading</button>
       <label class="check"><input type="checkbox" id="noclock"> Play without the clock</label>
       <p class="fine">Distance is in smoots (5 ft 7 in each). Landmarks not to scale. Not affiliated with Northeastern University.</p>
     </div>
@@ -45,12 +46,12 @@
     <div id="hint" role="status"></div>
     <div class="row">
       <div class="signal" id="signal" role="timer" aria-label="Seconds left">25</div>
-      <input id="guess" type="text" aria-label="Your answer" placeholder="One answer" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <input id="guess" type="text" aria-labelledby="prompt" placeholder="One answer" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
       <button class="go small" id="send">Slide</button>
     </div>
     <div class="fuse"><i id="fuse"></i></div>
   </form>
-  <button class="go next" id="next" hidden></button>
+  <button class="go next" id="next" aria-describedby="tier said line" hidden></button>
 
   <section class="recap" id="recap" hidden tabindex="-1">
     <p class="exit" id="gameno"></p>
@@ -67,6 +68,7 @@
       <p>Tick any that should have counted, then copy the list and send it to whoever runs the test.</p>
       <ul id="rejected"></ul>
       <button class="go alt" id="copyrejects">Copy list</button>
+      <p id="listcopied" role="status"></p>
     </div>
   </section>
 </main>

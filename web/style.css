@@ -16,7 +16,7 @@ button { cursor: pointer; touch-action: manipulation; }
 #app { position: fixed; inset: 0 0 auto; height: var(--vh, 100dvh); overflow: hidden; }
 #scene { position: absolute; inset: 0; width: 100%; height: 100%; }
 
-.hud { position: absolute; z-index: 3; inset: max(10px, env(safe-area-inset-top)) 12px auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hud { position: absolute; z-index: 3; inset: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) auto max(12px, env(safe-area-inset-left)); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .meter { background: var(--ink); color: var(--cream); padding: 6px 12px; border-radius: 6px; min-width: 118px; font-variant-numeric: tabular-nums; }
 .meter strong { font: 400 20px/1 Bowlby, sans-serif; color: var(--yellow); }
 #pips { display: flex; gap: 5px; list-style: none; padding: 0; }
@@ -35,6 +35,8 @@ h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cre
 .check input { width: 20px; height: 20px; accent-color: var(--yellow); }
 
 .go { border: 3px solid var(--ink); border-radius: 8px; background: var(--yellow); color: var(--ink); font: 400 22px/1 Bowlby, sans-serif; padding: 17px 28px; box-shadow: 0 5px 0 var(--ink); transition: transform .12s var(--out), box-shadow .12s var(--out); }
+.go:disabled { opacity: .65; cursor: default; }
+#loadfail:not(:empty) { background: var(--ink); padding: 6px 12px; border-radius: 6px; }
 .go:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
 .go.small { font-size: 17px; padding: 0 16px; }
 .go.alt { background: var(--cream); }
@@ -58,6 +60,7 @@ h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cre
 .fuse { height: 7px; margin-top: 8px; background: var(--ink); border-radius: 4px; overflow: hidden; }
 .fuse i { display: block; height: 100%; background: var(--amber); transform-origin: left; }
 #hint { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 8px; }
+#hint > span { max-width: 100%; overflow-wrap: anywhere; }
 #hint > span, #hint button { background: var(--ink); color: var(--cream); border: 0; border-radius: 6px; padding: 7px 12px; }
 #hint button { background: var(--yellow); color: var(--ink); min-height: 40px; }
 
@@ -77,7 +80,7 @@ h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cre
 .total strong { font: 400 32px/1 Bowlby, sans-serif; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .actions .go { font-size: 18px; padding: 15px 20px; }
-#copied { min-height: 26px; margin-top: 10px; }
+#copied, #listcopied { min-height: 26px; margin-top: 10px; overflow-wrap: anywhere; }
 #log { list-style: none; padding: 0; }
 #log details { border-top: 3px solid var(--ink); padding: 12px 0; }
 #log summary { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; cursor: pointer; list-style: none; }
@@ -91,6 +94,7 @@ h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cre
 #appeals { border-top: 3px solid var(--ink); padding-top: 14px; }
 #appeals h3 { font: 400 20px/1.2 Bowlby, sans-serif; }
 #rejected { list-style: none; padding: 0; margin: 10px 0 16px; }
+#rejected label span { min-width: 0; overflow-wrap: anywhere; }
 #rejected label { display: flex; gap: 10px; align-items: center; min-height: 44px; }
 #rejected input { width: 20px; height: 20px; flex: none; accent-color: var(--brick); }
 
@@ -98,4 +102,15 @@ h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cre
 @media (max-height: 520px) { .home { padding-top: 58px; } h1 { font-size: 44px; } }
 #app.short .sign { inset-block-start: 60px; padding: 7px 14px 10px; }
 #app.short .sign h2 { font-size: 21px; margin-top: 4px; }
+/* Keyboard up on a small or sideways phone: the question and the input are all that matter. */
+#app.tiny[data-screen=play] .hud { display: none; }
+#app.tiny .sign { inset-block-start: 6px; max-width: none; padding: 5px 12px; box-shadow: 0 0 0 3px var(--green); }
+#app.tiny .sign .exit { display: none; }
+#app.tiny .sign h2 { font-size: 18px; margin: 0; }
+#app.tiny .dock { max-width: none; padding-bottom: 6px; }
+#app.tiny .row { height: 46px; }
+#app.tiny .fuse { height: 5px; margin-top: 5px; }
+#app.tiny #hint { flex-wrap: nowrap; margin-bottom: 5px; }
+#app.tiny #hint > span { padding: 3px 10px; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#app.tiny #hint button { min-height: 32px; padding: 3px 10px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

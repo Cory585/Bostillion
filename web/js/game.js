@@ -2,11 +2,12 @@ import { match } from './match.js';
 import { SECONDS, READ_SECONDS, TIERS, tierFor, rankFor, shareText } from './rules.js';
 import { createScene } from './scene.js';
 import { sounds, wake, isMuted, toggleMute } from './sound.js';
+import { load, save } from './storage.js';
 
 const $ = (id) => document.getElementById(id);
 const app = $('app');
 const scene = createScene($('scene'));
-const games = await (await fetch('data.json')).json();
+let games = null;
 
 let gameNo = 0;       // zero-based
 let game = [];
@@ -16,6 +17,7 @@ let rejects = [];
 let phase = 'home';   // home, read, answer, moving, reveal, recap
 let deadline = 0;
 let lastSecond = 0;
+let revealedAt = 0;
 
 const total = () => results.reduce((n, r) => n + r.points, 0);
 const show = (id, on) => { $(id).hidden = !on; };
@@ -28,6 +30,7 @@ function fit() {
   app.style.setProperty('--vh', `${h}px`);
   app.style.top = `${v ? v.offsetTop : 0}px`;
   app.classList.toggle('short', h < 520);
+  app.classList.toggle('tiny', h < 340);
 }
 window.visualViewport?.addEventListener('resize', fit);
 window.visualViewport?.addEventListener('scroll', fit);
@@ -40,6 +43,8 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 function hint(...nodes) { $('hint').replaceChildren(...nodes); }
+// Without the clock there has to be another way past a prompt you can't answer.
+const skip = () => el('button', { type: 'button', textContent: 'Skip this one', onclick: () => phase === 'answer' && settle(null) });
 function drawMute() {
   $('mute').textContent = isMuted() ? '🔇' : '🔊';
   $('mute').setAttribute('aria-pressed', isMuted());
@@ -94,7 +99,7 @@ function clock(now) {
     $('signal').className = 'signal';
     hint();
     sounds.go();
-    if ($('noclock').checked) $('signal').textContent = '∞';
+    if ($('noclock').checked) { $('signal').textContent = '∞'; hint(skip()); }
     return;
   }
   if ($('noclock').checked) return;
@@ -121,8 +126,9 @@ $('dock').addEventListener('submit', (e) => {
       el('button', { type: 'button', textContent: answer.answer, onclick: () => phase === 'answer' && settle(answer) })));
     return;
   }
-  rejects.push({ prompt: game[index].text, guess: text });
-  hint(el('span', { textContent: `“${text}” isn't on the list. Try another.` }));
+  const again = rejects.some((r) => r.prompt === game[index].text && r.guess.toLowerCase() === text.toLowerCase());
+  if (!again) rejects.push({ prompt: game[index].text, guess: text });
+  hint(el('span', { textContent: `“${text}” isn't on the list. Try another.` }), ...($('noclock').checked ? [skip()] : []));
   $('guess').select();
   sounds.nope();
   $('dock').classList.remove('shake');
@@ -151,31 +157,35 @@ async function settle(answer) {
   $('distance').textContent = total();
   $('reveal').style.setProperty('--tier', tier.color);
   $('tier').textContent = tier.name;
-  $('said').textContent = answer ? `${answer.answer}: +${points}` : 'Out of time: +0';
+  $('said').textContent = answer ? `${answer.answer}: +${points}` : `${$('noclock').checked ? 'Skipped' : 'Out of time'}: +0`;
   $('line').textContent = tier.line;
   phase = 'reveal';
   show('reveal', true);
   drawPips();
   $('next').textContent = index === 6 ? 'See how far you got' : 'Keep going';
   await pause(150);
+  revealedAt = performance.now();
   show('next', true);
   $('next').focus({ preventScroll: true });
 }
 
 $('next').addEventListener('click', () => {
-  if (phase !== 'reveal') return;
+  // A second tap meant for the answer shouldn't skip the result.
+  if (phase !== 'reveal' || performance.now() - revealedAt < 350) return;
   index += 1;
   if (index < 7) ask(); else recap();
 });
 
 function recap() {
   phase = 'recap';
+  saveNext();
   app.dataset.screen = 'recap';
   show('reveal', false); show('next', false);
   const sum = total();
   $('gameno').textContent = `Test game ${gameNo + 1} of ${games.length}`;
   $('rank').textContent = rankFor(sum);
   $('copied').textContent = '';
+  $('listcopied').textContent = '';
   $('log').replaceChildren(...results.map(logRow));
   $('rejected').replaceChildren(...rejects.map((r) =>
     el('li', {}, el('label', {}, el('input', { type: 'checkbox' }), el('span', { textContent: `${r.guess} (${r.prompt})` })))));
@@ -213,29 +223,46 @@ function logRow(r) {
     el('small', { textContent: `See all ${r.prompt.answers.length} answers` })), list));
 }
 
-async function copy(text, done) {
+async function copy(text, done, status) {
   try {
     await navigator.clipboard.writeText(text);
-    $('copied').textContent = done;
+    $(status).textContent = done;
   } catch {
-    $('copied').textContent = `Copying is blocked here. Copy this instead: ${text}`;
+    $(status).textContent = `Copying is blocked here. Copy this instead: ${text}`;
   }
 }
-$('share').addEventListener('click', () => copy(shareText(gameNo + 1, results), 'Result copied.'));
+$('share').addEventListener('click', () => copy(shareText(gameNo + 1, results) + ($('noclock').checked ? ' (no clock)' : ''), 'Result copied.', 'copied'));
 $('copyrejects').addEventListener('click', () => {
   const ticked = [...$('rejected').querySelectorAll('input')].map((box, i) => box.checked && rejects[i]).filter(Boolean);
-  if (!ticked.length) { $('copied').textContent = 'Tick at least one guess first.'; return; }
-  copy(ticked.map((r) => `${r.guess} | ${r.prompt}`).join('\n'), 'List copied.');
+  if (!ticked.length) { $('listcopied').textContent = 'Tick at least one guess first.'; return; }
+  copy(ticked.map((r) => `${r.guess} | ${r.prompt}`).join('\n'), 'List copied.', 'listcopied');
 });
-$('again').addEventListener('click', () => { wake(); saveNext(); begin(gameNo + 1); });
+$('again').addEventListener('click', () => { wake(); begin(gameNo + 1); });
 $('mute').addEventListener('click', () => { toggleMute(); wake(); drawMute(); });
-$('start').addEventListener('click', () => { wake(); begin(startAt()); });
+$('start').addEventListener('click', () => { if (!games) { fetchGames(); return; } wake(); begin(startAt()); });
 
-const saveNext = () => localStorage.setItem('bos-next', String((gameNo + 1) % games.length));
+const saveNext = () => save('bos-next', String((gameNo + 1) % games.length));
 // ?game=3 opens a particular game; otherwise carry on from the last one played.
 function startAt() {
   const asked = Number(new URLSearchParams(location.search).get('game'));
   if (Number.isInteger(asked) && asked >= 1 && asked <= games.length) return asked - 1;
-  return Number(localStorage.getItem('bos-next')) || 0;
+  return (Number(load('bos-next')) || 0) % games.length;
 }
 drawMute();
+
+async function fetchGames() {
+  $('start').disabled = true;
+  $('start').textContent = 'Loading';
+  $('loadfail').textContent = '';
+  try {
+    const res = await fetch('data.json');
+    if (!res.ok) throw new Error(`data.json: ${res.status}`);
+    games = await res.json();
+    $('start').textContent = 'Hit the slide';
+  } catch {
+    $('start').textContent = 'Try again';
+    $('loadfail').textContent = "The questions didn't load. Check your connection.";
+  }
+  $('start').disabled = false;
+}
+fetchGames();

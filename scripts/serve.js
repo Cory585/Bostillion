@@ -11,6 +11,7 @@ http.createServer((req, res) => {
   let file;
   try {
     file = path.join(root, decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
+    if (file.includes('\0')) throw new Error('bad path');
   } catch {
     res.writeHead(400).end();
     return;

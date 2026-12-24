@@ -786,9 +786,7 @@
    },
    {
     "answer": "Reservoir",
-    "aliases": [
-     "Cleveland Circle"
-    ],
+    "aliases": [],
     "points": 25
    },
    {
@@ -2305,11 +2303,6 @@
     "points": 70
    },
    {
-    "answer": "Moses Brown",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Juancho Hernangomez",
     "aliases": [],
     "points": 70
@@ -3317,7 +3310,6 @@
     "answer": "Kike Hernandez",
     "aliases": [
      "Enrique Hernandez",
-     "Kike",
      "Hernandez"
     ],
     "points": 45
@@ -11769,11 +11761,6 @@
     "points": 45
    },
    {
-    "answer": "Karate Kid Legends",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "The Drama",
     "aliases": [],
     "points": 45
@@ -12625,11 +12612,6 @@
     "points": 45
    },
    {
-    "answer": "Curious George",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Julia",
     "aliases": [],
     "points": 45
@@ -12740,11 +12722,6 @@
     "points": 70
    },
    {
-    "answer": "Proof",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Motherland Fort Salem",
     "aliases": [],
     "points": 70
@@ -12783,12 +12760,9 @@
    },
    {
     "answer": "Paul Sand in Friends and Lovers",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Friends and Lovers",
-    "aliases": [],
+    "aliases": [
+     "Friends and Lovers"
+    ],
     "points": 100
    },
    {
@@ -15295,7 +15269,9 @@
    },
    {
     "answer": "Garvey Playground",
-    "aliases": [],
+    "aliases": [
+     "Garvey Park"
+    ],
     "points": 100
    },
    {
@@ -15379,11 +15355,6 @@
    },
    {
     "answer": "Ross Field",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Garvey Park",
     "aliases": [],
     "points": 100
    },
@@ -15644,7 +15615,8 @@
     "aliases": [
      "Natural History Museum",
      "Harvard Natural History Museum",
-     "HMNH"
+     "HMNH",
+     "Glass Flowers"
     ],
     "points": 45
    },
@@ -16272,7 +16244,6 @@
    {
     "answer": "Harvard Mineralogical Museum",
     "aliases": [
-     "Glass Flowers",
      "Mineralogical Museum"
     ],
     "points": 100
@@ -23014,7 +22985,10 @@
     "answer": "Roller skates",
     "aliases": [
      "Rollerblades",
-     "Roller skater"
+     "Roller skater",
+     "Skates",
+     "Rollerblader",
+     "Rollerbladers"
     ],
     "points": 45
    },
@@ -23357,13 +23331,6 @@
    {
     "answer": "Motor home",
     "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Rollerblader",
-    "aliases": [
-     "Rollerbladers"
-    ],
     "points": 70
    },
    {
@@ -23912,11 +23879,6 @@
     "aliases": [
      "Jaywalkers"
     ],
-    "points": 70
-   },
-   {
-    "answer": "Skates",
-    "aliases": [],
     "points": 70
    },
    {
@@ -32593,14 +32555,15 @@
    {
     "answer": "Bulfinch Crossing",
     "aliases": [
-     "One Congress",
-     "Sudbury"
+     "One Congress"
     ],
     "points": 70
    },
    {
     "answer": "The Sudbury",
-    "aliases": [],
+    "aliases": [
+     "Sudbury"
+    ],
     "points": 70
    },
    {
@@ -33013,9 +32976,7 @@
    },
    {
     "answer": "Gillette Headquarters",
-    "aliases": [
-     "Westboro"
-    ],
+    "aliases": [],
     "points": 100
    },
    {
@@ -35708,18 +35669,6 @@
     "points": 45
    },
    {
-    "answer": "Biogen",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "LogMeIn",
-    "aliases": [
-     "GoTo"
-    ],
-    "points": 45
-   },
-   {
     "answer": "Boston Scientific",
     "aliases": [],
     "points": 45
@@ -35834,13 +35783,6 @@
    {
     "answer": "Teradyne",
     "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "MathWorks",
-    "aliases": [
-     "MATLAB"
-    ],
     "points": 45
    },
    {
@@ -36674,11 +36616,6 @@
    },
    {
     "answer": "Cape Air",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Old Town Trolley",
     "aliases": [],
     "points": 70
    },
@@ -37811,13 +37748,6 @@
     "points": 70
    },
    {
-    "answer": "Credit union",
-    "aliases": [
-     "Credit unions"
-    ],
-    "points": 70
-   },
-   {
     "answer": "Mutual fund",
     "aliases": [
      "Mutual funds"
@@ -38493,8 +38423,7 @@
    {
     "answer": "Big Moose",
     "aliases": [
-     "Big Moose Mountain",
-     "Squaw Mountain"
+     "Big Moose Mountain"
     ],
     "points": 100
    },
@@ -41873,7 +41802,8 @@
      "Ice skates",
      "Ice skating rink",
      "Ice rink",
-     "Skaters"
+     "Skaters",
+     "Skates"
     ],
     "points": 25
    },
@@ -42134,7 +42064,9 @@
    },
    {
     "answer": "Ski racks",
-    "aliases": [],
+    "aliases": [
+     "Ski rack"
+    ],
     "points": 45
    },
    {
@@ -42938,11 +42870,6 @@
     "points": 70
    },
    {
-    "answer": "Ski rack",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Ski bus",
     "aliases": [],
     "points": 70
@@ -42952,11 +42879,6 @@
     "aliases": [
      "Ski goggles"
     ],
-    "points": 70
-   },
-   {
-    "answer": "Skates",
-    "aliases": [],
     "points": 70
    },
    {
@@ -44095,16 +44017,6 @@
     "points": 100
    },
    {
-    "answer": "Patrick Bouvier Kennedy",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Arabella Kennedy",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "William Cavendish",
     "aliases": [
      "Billy Hartington",
@@ -44142,7 +44054,9 @@
    },
    {
     "answer": "Maeve Kennedy Townsend",
-    "aliases": [],
+    "aliases": [
+     "Maeve McKean"
+    ],
     "points": 100
    },
    {
@@ -44155,11 +44069,6 @@
     "aliases": [
      "Mary Augusta Hickey"
     ],
-    "points": 100
-   },
-   {
-    "answer": "Maeve McKean",
-    "aliases": [],
     "points": 100
    }
   ]
@@ -53659,9 +53568,7 @@
    },
    {
     "answer": "Long-tailed duck",
-    "aliases": [
-     "Oldsquaw"
-    ],
+    "aliases": [],
     "points": 100
    },
    {
@@ -64657,13 +64564,9 @@
    {
     "answer": "Boston Science Fiction Film Festival",
     "aliases": [
-     "Sci-fi film marathon"
+     "Sci-fi film marathon",
+     "Boston Sci-Fi Marathon"
     ],
-    "points": 100
-   },
-   {
-    "answer": "Boston Sci-Fi Marathon",
-    "aliases": [],
     "points": 100
    },
    {
@@ -70772,11 +70675,6 @@
    },
    {
     "answer": "Jig Is Up",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Gypsy Boots",
     "aliases": [],
     "points": 100
    },
@@ -78694,11 +78592,6 @@
     "points": 45
    },
    {
-    "answer": "Children of the Corn",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Bag of Bones",
     "aliases": [],
     "points": 70
@@ -78916,11 +78809,6 @@
     "aliases": [
      "Life of Chuck"
     ],
-    "points": 70
-   },
-   {
-    "answer": "1408",
-    "aliases": [],
     "points": 70
    },
    {
@@ -79722,13 +79610,9 @@
     "answer": "Radio 92.9",
     "aliases": [
      "92.9",
-     "WBOS"
+     "WBOS",
+     "Alt 92.9"
     ],
-    "points": 70
-   },
-   {
-    "answer": "Alt 92.9",
-    "aliases": [],
     "points": 70
    },
    {
@@ -101542,7 +101426,8 @@
    {
     "answer": "Someone is on vacation",
     "aliases": [
-     "Vacations"
+     "Vacations",
+     "Vacation"
     ],
     "points": 45
    },
@@ -102010,9 +101895,7 @@
    },
    {
     "answer": "Someone went to Montreal",
-    "aliases": [
-     "Vacation"
-    ],
+    "aliases": [],
     "points": 100
    },
    {
@@ -119461,7 +119344,10 @@
    },
    {
     "answer": "Taquitos",
-    "aliases": [],
+    "aliases": [
+     "Taquito",
+     "Rolled tacos"
+    ],
     "points": 45
    },
    {
@@ -119891,13 +119777,6 @@
    {
     "answer": "Banh mi",
     "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Taquito",
-    "aliases": [
-     "Rolled tacos"
-    ],
     "points": 70
    },
    {
@@ -134334,7 +134213,7 @@
     "answer": "Fortune teller",
     "aliases": [
      "Psychic",
-     "Gypsy fortune teller"
+     "Fortune teller"
     ],
     "points": 45
    },
@@ -140270,13 +140149,6 @@
     "points": 100
    },
    {
-    "answer": "Hallux",
-    "aliases": [
-     "Big toe"
-    ],
-    "points": 100
-   },
-   {
     "answer": "Proximal phalanx",
     "aliases": [],
     "points": 100
@@ -142350,128 +142222,112 @@
    {
     "answer": "Glycine",
     "aliases": [
-     "Gly",
-     "G"
+     "Gly"
     ],
     "points": 10
    },
    {
     "answer": "Lysine",
     "aliases": [
-     "Lys",
-     "K"
+     "Lys"
     ],
     "points": 10
    },
    {
     "answer": "Tryptophan",
     "aliases": [
-     "Trp",
-     "W"
+     "Trp"
     ],
     "points": 10
    },
    {
     "answer": "Alanine",
     "aliases": [
-     "Ala",
-     "A"
+     "Ala"
     ],
     "points": 10
    },
    {
     "answer": "Leucine",
     "aliases": [
-     "Leu",
-     "L"
+     "Leu"
     ],
     "points": 10
    },
    {
     "answer": "Glutamine",
     "aliases": [
-     "Gln",
-     "Q"
+     "Gln"
     ],
     "points": 25
    },
    {
     "answer": "Methionine",
     "aliases": [
-     "Met",
-     "M"
+     "Met"
     ],
     "points": 25
    },
    {
     "answer": "Serine",
     "aliases": [
-     "Ser",
-     "S"
+     "Ser"
     ],
     "points": 25
    },
    {
     "answer": "Valine",
     "aliases": [
-     "Val",
-     "V"
+     "Val"
     ],
     "points": 25
    },
    {
     "answer": "Tyrosine",
     "aliases": [
-     "Tyr",
-     "Y"
+     "Tyr"
     ],
     "points": 25
    },
    {
     "answer": "Arginine",
     "aliases": [
-     "Arg",
-     "R"
+     "Arg"
     ],
     "points": 45
    },
    {
     "answer": "Cysteine",
     "aliases": [
-     "Cys",
-     "C"
+     "Cys"
     ],
     "points": 45
    },
    {
     "answer": "Proline",
     "aliases": [
-     "Pro",
-     "P"
+     "Pro"
     ],
     "points": 45
    },
    {
     "answer": "Phenylalanine",
     "aliases": [
-     "Phe",
-     "F"
+     "Phe"
     ],
     "points": 45
    },
    {
     "answer": "Histidine",
     "aliases": [
-     "His",
-     "H"
+     "His"
     ],
     "points": 45
    },
    {
     "answer": "Isoleucine",
     "aliases": [
-     "Ile",
-     "I"
+     "Ile"
     ],
     "points": 45
    },
@@ -142479,8 +142335,7 @@
     "answer": "Aspartic acid",
     "aliases": [
      "Aspartate",
-     "Asp",
-     "D"
+     "Asp"
     ],
     "points": 70
    },
@@ -142488,24 +142343,21 @@
     "answer": "Glutamic acid",
     "aliases": [
      "Glutamate",
-     "Glu",
-     "E"
+     "Glu"
     ],
     "points": 70
    },
    {
     "answer": "Threonine",
     "aliases": [
-     "Thr",
-     "T"
+     "Thr"
     ],
     "points": 70
    },
    {
     "answer": "Asparagine",
     "aliases": [
-     "Asn",
-     "N"
+     "Asn"
     ],
     "points": 100
    }
@@ -143088,7 +142940,8 @@
      "The mom",
      "Dad friend",
      "Motherly",
-     "The parent"
+     "The parent",
+     "Mom"
     ],
     "points": 45
    },
@@ -144160,9 +144013,7 @@
    },
    {
     "answer": "Parents",
-    "aliases": [
-     "Mom"
-    ],
+    "aliases": [],
     "points": 100
    },
    {
@@ -154331,11 +154182,6 @@
    },
    {
     "answer": "Something Awful",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "8chan",
     "aliases": [],
     "points": 100
    },
@@ -205986,7 +205832,9 @@
      "Mint",
      "Mint choc chip",
      "Mint chocolate",
-     "Mint chocolate chip ice cream"
+     "Mint chocolate chip ice cream",
+     "Chocolate mint",
+     "Chocolate chip mint"
     ],
     "points": 10
    },
@@ -206934,13 +206782,6 @@
    {
     "answer": "Chocolate raspberry",
     "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Chocolate mint",
-    "aliases": [
-     "Chocolate chip mint"
-    ],
     "points": 70
    },
    {
@@ -207903,7 +207744,8 @@
     "answer": "Cross-country skiing",
     "aliases": [
      "Nordic skiing",
-     "XC skiing"
+     "XC skiing",
+     "Cross country"
     ],
     "points": 45
    },
@@ -208388,8 +208230,7 @@
     "answer": "Race walking",
     "aliases": [
      "Speed walking",
-     "Racewalking",
-     "Walking"
+     "Racewalking"
     ],
     "points": 100
    },
@@ -208639,7 +208480,7 @@
     "points": 100
    },
    {
-    "answer": "Cross country",
+    "answer": "Cross country running",
     "aliases": [
      "Cross country running"
     ],
@@ -212829,7 +212670,8 @@
    {
     "answer": "Labyrinth",
     "aliases": [
-     "The aMAZEing Labyrinth"
+     "The aMAZEing Labyrinth",
+     "Ravensburger Labyrinth"
     ],
     "points": 45
    },
@@ -213114,7 +212956,9 @@
    },
    {
     "answer": "Lost Cities",
-    "aliases": [],
+    "aliases": [
+     "Lost Cities Board Game"
+    ],
     "points": 70
    },
    {
@@ -213771,11 +213615,6 @@
     "points": 70
    },
    {
-    "answer": "Ravensburger Labyrinth",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Calico",
     "aliases": [],
     "points": 70
@@ -214322,11 +214161,6 @@
     "points": 100
    },
    {
-    "answer": "Lost Cities Board Game",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Kill Doctor Lucky",
     "aliases": [],
     "points": 100
@@ -214679,21 +214513,28 @@
     "answer": "Million",
     "aliases": [
      "One million",
-     "A million"
+     "A million",
+     "Ten million",
+     "Hundred million",
+     "One hundred million"
     ],
     "points": 10
    },
    {
     "answer": "Billion",
     "aliases": [
-     "One billion"
+     "One billion",
+     "Ten billion",
+     "Hundred billion",
+     "One hundred billion"
     ],
     "points": 10
    },
    {
     "answer": "Trillion",
     "aliases": [
-     "One trillion"
+     "One trillion",
+     "Hundred trillion"
     ],
     "points": 10
    },
@@ -214786,39 +214627,8 @@
     "points": 70
    },
    {
-    "answer": "Hundred million",
-    "aliases": [
-     "One hundred million"
-    ],
-    "points": 70
-   },
-   {
-    "answer": "Hundred billion",
-    "aliases": [
-     "One hundred billion"
-    ],
-    "points": 70
-   },
-   {
-    "answer": "Hundred trillion",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Ten million",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Ten billion",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Umptillion",
-    "aliases": [
-     "Umpteen million"
-    ],
+    "aliases": [],
     "points": 70
    },
    {
@@ -215049,18 +214859,6 @@
    {
     "answer": "Googolillion",
     "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Half a million",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Quarter million",
-    "aliases": [
-     "Quarter of a million"
-    ],
     "points": 100
    }
   ]
@@ -218937,7 +218735,8 @@
      "Egyptian Rat Slap",
      "Rat Screw",
      "Egyptian Ratscrew",
-     "Rat Slap"
+     "Rat Slap",
+     "Egyptian War"
     ],
     "points": 25
    },
@@ -220293,11 +220092,6 @@
     "aliases": [
      "Bartog"
     ],
-    "points": 100
-   },
-   {
-    "answer": "Egyptian War",
-    "aliases": [],
     "points": 100
    },
    {
@@ -231100,7 +230894,7 @@
     "points": 100
    },
    {
-    "answer": "Kaffir lime leaf",
+    "answer": "Makrut lime leaf",
     "aliases": [
      "Makrut lime leaf",
      "Lime leaf",
@@ -234339,13 +234133,6 @@
     "points": 70
    },
    {
-    "answer": "Berry",
-    "aliases": [
-     "Berries"
-    ],
-    "points": 70
-   },
-   {
     "answer": "Cacao",
     "aliases": [
      "Cocoa"
@@ -235020,7 +234807,7 @@
     "points": 100
    },
    {
-    "answer": "Kaffir lime",
+    "answer": "Makrut lime",
     "aliases": [
      "Makrut lime"
     ],
@@ -235229,9 +235016,7 @@
    },
    {
     "answer": "Bottle gourd",
-    "aliases": [
-     "Gourd"
-    ],
+    "aliases": [],
     "points": 100
    },
    {
@@ -240006,8 +239791,7 @@
    {
     "answer": "Parasaurolophus",
     "aliases": [
-     "Parasaur",
-     "Ducky"
+     "Parasaur"
     ],
     "points": 45
    },
@@ -240191,7 +239975,9 @@
    },
    {
     "answer": "Saurolophus",
-    "aliases": [],
+    "aliases": [
+     "Ducky"
+    ],
     "points": 70
    },
    {
@@ -244672,9 +244458,7 @@
    },
    {
     "answer": "Skanking",
-    "aliases": [
-     "Skank"
-    ],
+    "aliases": [],
     "points": 100
    },
    {

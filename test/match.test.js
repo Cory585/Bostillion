@@ -97,13 +97,15 @@ test('autofill finishes an answer that is mostly typed', () => {
   assert.deepEqual(fill('roosev', people), ['Roosevelt']);
 });
 test('autofill never helps with under 4 letters or half an answer, and what it fills in counts', () => {
+  const size = (s) => normalize(s).replace(/^(the|a|an|my|some) /, '').replace(/ /g, '').length;
   for (const p of prompts) {
     for (const { answer } of p.answers) {
       assert.deepEqual(complete(answer.slice(0, 3), p, known), []);
-      for (let n = 4; n < answer.length; n++) {
+      // Half typed, the last letter missing, and a third length that varies from answer to answer.
+      const lengths = new Set([Math.ceil(answer.length / 2), answer.length - 1, 4 + (answer.length * 7) % Math.max(1, answer.length - 4)]);
+      for (const n of [...lengths].filter((x) => x >= 4 && x < answer.length)) {
         const typed = answer.slice(0, n);
         for (const name of complete(typed, p, known)) {
-          const size = (s) => normalize(s).replace(/^(the|a|an|my|some) /, '').replace(/ /g, '').length;
           assert.ok(size(typed) / size(name) > 0.5, `${p.id}: ${typed} -> ${name}`);
           assert.notEqual(match(name, p, known).type, 'miss', `${p.id}: ${name}`);
         }

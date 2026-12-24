@@ -119,7 +119,7 @@ scripts/        build-content (done), import-content, refresh-mbta
 docs/           PLAN.md, RESEARCH.md
 ```
 
-Keeping prompts in the repo gives review and history for free. The repo is public by choice, so a determined player can look up answers. Keep the daily schedule out of the repo so nobody can tell which prompts are next.
+Keeping prompts in the repo gives review and history for free. The repo is public by choice, so a determined player can look up answers. For now the daily schedule is public too, in `content/games.json`, because the site has no server. Once there is one, keep the schedule out of the repo so nobody can tell which prompts are next.
 
 **Design:** mobile first; playable one-handed with the keyboard open; high contrast; reduced-motion support; never color alone for tiers; an untimed practice option for accessibility.
 

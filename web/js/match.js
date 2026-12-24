@@ -31,8 +31,17 @@ export function distance(a, b) {
 
 // Every name in the bank. A guess that is a real answer to another prompt was spelled
 // correctly, so it is never treated as a typo ("Boston" must not become "Bolton").
-export const knownNames = (prompts) => new Set(prompts.flatMap((p) =>
-  p.answers.flatMap((a) => [a.answer, ...a.aliases].map((n) => loose(normalize(n))))));
+// People are kept apart from everything else, so the gemstone garnet doesn't stop "Garnet"
+// from meaning Kevin Garnett.
+export function knownNames(prompts) {
+  const known = { people: new Set(), other: new Set() };
+  for (const p of prompts) {
+    const set = p.people ? known.people : known.other;
+    for (const a of p.answers) for (const n of [a.answer, ...a.aliases]) set.add(loose(normalize(n)));
+  }
+  return known;
+}
+const isKnown = (guess, prompt, known) => Boolean(known?.[prompt.people ? 'people' : 'other'].has(guess));
 
 const allowance = (length) => (length < 4 ? 0 : length < 8 ? 1 : 2);
 
@@ -60,8 +69,8 @@ const result = (answers) => {
 };
 
 // -> { type: 'hit', answer } | { type: 'ambiguous', options } | { type: 'miss' }
-// known: the set from knownNames(), so real names are not mistaken for typos.
-export function match(input, prompt, known = new Set()) {
+// known: the result of knownNames(), so real names are not mistaken for typos.
+export function match(input, prompt, known) {
   const typed = normalize(input);
   if (!typed) return { type: 'miss' };
   const guess = loose(typed);
@@ -76,7 +85,7 @@ export function match(input, prompt, known = new Set()) {
     || (prompt.people && where((n) => surname(n.key) === guess))
     || (PLACE_WORD.test(guess) && where((n) => n.key === guess.replace(PLACE_WORD, '')));
   if (found) return found;
-  if (known.has(guess)) return { type: 'miss' };
+  if (isKnown(guess, prompt, known)) return { type: 'miss' };
 
   let best = Infinity;
   let close = [];
@@ -107,10 +116,10 @@ export function atBuzzer(input, prompt, known) {
 // so it saves keystrokes without handing out answers. Returns up to 3 names to fill in.
 const ENOUGH = 0.6;          // share of the letters needed once the last word is started
 const ENOUGH_BEFORE = 0.75;  // and before that, when it would add a whole word
-export function complete(input, prompt, known = new Set()) {
+export function complete(input, prompt, known) {
   const guess = loose(normalize(input));
   const letters = squash(guess).length;
-  if (letters < 4 || known.has(guess)) return [];   // "Boston" is finished; don't suggest The Bostonians
+  if (letters < 4 || isKnown(guess, prompt, known)) return [];   // "Boston" is finished; don't suggest The Bostonians
   // Longer guesses can have a typo or two. Numbers have to be exact.
   const slack = /\d/.test(guess) || letters < 6 ? 0 : letters < 9 ? 1 : 2;
 

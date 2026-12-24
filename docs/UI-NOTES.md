@@ -22,8 +22,19 @@ Ours adds an untimed option, reduced-motion support, and a list of rejected gues
 - **A right answer left in the box counts.** When time runs out, whatever is typed is checked once. A match scores as usual and the reveal says "At the buzzer!"; if it could mean several answers, the lowest counts. A refresh clears the box.
 - **The clock never stops for a refresh.** The time a prompt runs out is saved when it appears (3 seconds to read, then 25). Come back sooner and you get what is left; come back later and that prompt is Storrowed. Leaving the page is treated the same as looking away from it.
 - "Play without the clock" is fixed when a game starts, so refreshing can't switch the clock off.
-- Quitting asks first, because it throws the game away. The clock keeps running behind the question.
+- There is one try at each daily game, so leaving one keeps it until midnight in Boston. Quitting a practice game throws it away. Both ask first, and the clock keeps running behind the question.
+- A finished daily game adds to the streak once. The streak, like everything else, is only on that device.
 - If the prompts in a saved game have changed, or `?game=` asks for a different game, the save is ignored.
+
+## Autofill
+
+`complete()` in `match.js` offers to finish a word or phrase, by button or Tab. It fills the box and leaves sending to the player. To avoid handing out answers it needs:
+
+- at least 4 letters, and 60% of the answer (75% if it would add a whole word: "museum of fine" is enough, "north" for North End is not)
+- the right first letter, and no more than 1 typo from 6 letters or 2 from 9
+- something that isn't already a complete name in the bank
+
+For people it only finishes the last name, so it never shows which Roosevelt is worth more. It never shows points.
 
 ## Results map
 

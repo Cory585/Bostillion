@@ -58,7 +58,7 @@ Maximum 700. On the results screen every answer sends the cop out of the slide a
 
 Code is the smaller half. Seven prompts a day is 49 a week.
 
-- **Drafted: 140 prompts (20 days)** in `content/prompts/`: 60 Northeastern, 60 Boston, 20 wildcard. All are drafts. 19 lean on RESEARCH.md; the rest are from memory and need sources.
+- **Drafted: 280 prompts (40 days)** in `content/prompts/`: 120 Northeastern, 120 Boston, 40 wildcard. All are drafts. 61 are backed by RESEARCH.md or a source checked while writing; the rest are from memory and need sources.
 - **Launch gate: 210 checked prompts (30 days)**, then a standing buffer of at least 14 days.
 - Rosters run out quickly (there are only so many dorms), so stretch them with constraints: "a residence hall named after a street", "a T stop named after a person".
 
@@ -119,7 +119,7 @@ scripts/        build-content (done), import-content, refresh-mbta
 docs/           PLAN.md, RESEARCH.md
 ```
 
-Keeping prompts in the repo gives review and history for free. The repo is public by choice, so a determined player can look up answers. Keep the daily schedule out of the repo so nobody can tell which prompts are next.
+Keeping prompts in the repo gives review and history for free. The repo is public by choice, so a determined player can look up answers. For now the daily schedule is public too, in `content/games.json`, because the site has no server. Once there is one, keep the schedule out of the repo so nobody can tell which prompts are next.
 
 **Design:** mobile first; playable one-handed with the keyboard open; high contrast; reduced-motion support; never color alone for tiers; an untimed practice option for accessibility.
 

@@ -1,10 +1,11 @@
-import { match, atBuzzer, knownNames } from './match.js';
+import { match, atBuzzer, complete, knownNames } from './match.js';
 import { SECONDS, READ_SECONDS, TIERS, RANKS, EXAMPLE, tierFor, rankIndex, shareText, standing } from './rules.js';
 import { createScene, STOPS } from './scene.js';
 import { pack, unpack } from './progress.js';
 import { drawTrip } from './map.js';
 import { sounds, wake, isMuted, toggleMute } from './sound.js';
 import { load, save } from './storage.js';
+import { dayNumber, gameFor, untilNext, countdown, readStats, tally, streakOn } from './daily.js';
 
 const $ = (id) => document.getElementById(id);
 const app = $('app');
@@ -12,6 +13,7 @@ const scene = createScene($('scene'));
 let games = null;
 let known = null;     // every answer in the bank, so real names aren't mistaken for typos
 
+let day = null;       // the daily game's number, or null for practice
 let gameNo = 0;       // zero-based
 let game = [];
 let index = 0;
@@ -87,8 +89,9 @@ function drawPips() {
   }));
 }
 
-function begin(no) {
-  gameNo = no % games.length;
+function begin() {
+  day = practice === null ? dayNumber(Date.now()) : null;
+  gameNo = practice ?? gameFor(day, games.length);
   game = games[gameNo];
   results = []; rejects = []; untimed = $('noclock').checked;
   enter();
@@ -106,18 +109,24 @@ function enter() {
 // Carry on with a saved game. A prompt that was on screen keeps the time it has left,
 // counted as if the page had never closed.
 function resume(saved) {
-  ({ gameNo, game, results, rejects, untimed } = saved);
+  ({ day, gameNo, game, results, rejects, untimed } = saved);
   enter();
   if (index >= game.length) { recap(); return; }
   ask(saved.left === null ? undefined : Math.max(0, saved.left - (Date.now() - saved.at)));
 }
-const keep = (endsAt = null) => save('bos-game', pack({ gameNo, game, results, rejects, untimed, endsAt }));
+const slot = () => (practice === null ? 'bos-game' : 'bos-practice');
+let latest = null;    // the same thing in memory, for browsers that block storage
+function keep(endsAt = null) {
+  latest = pack({ day, gameNo, game, results, rejects, untimed, endsAt });
+  save(slot(), latest);
+}
 
+// There is one try at each daily game, so leaving it keeps it. Practice games are thrown away.
 function goHome() {
   session += 1;
   phase = 'home';
-  waiting = null;
-  save('bos-game', '');
+  if (practice !== null) { latest = null; save(slot(), ''); }
+  waiting = findSaved();
   for (const id of ['sign', 'dock', 'reveal', 'next', 'recap']) show(id, false);
   app.dataset.screen = 'home';
   scene.idle();
@@ -127,10 +136,18 @@ function goHome() {
 }
 function drawHome() {
   $('noclock').checked = untimed;
+  shownDay = dayNumber(Date.now());
+  const streak = streakOn(readStats(load('bos-stats')), shownDay);
+  const done = waiting && waiting.results.length === waiting.game.length;
+  $('lede').textContent = `${practice === null ? `Daily Slide ${shownDay}` : `Practice: Slide ${practice + 1}`}. Seven prompts, 25 seconds each. Wrong guesses are free.`;
   show('clockchoice', !waiting);
-  show('saved', Boolean(waiting));
-  $('start').textContent = waiting ? `Resume at prompt ${waiting.results.length + 1}` : 'Hit the slide';
-  if (waiting) {
+  show('saved', Boolean(waiting) || (practice === null && streak > 0));
+  $('start').textContent = done ? 'See your result' : waiting ? `Resume at prompt ${waiting.results.length + 1}` : 'Hit the slide';
+  if (done) {
+    $('saved').textContent = practice === null ? comingUp(streak) : 'You finished this one.';
+  } else if (!waiting) {
+    $('saved').textContent = `${streak}-day streak. Keep it going.`;
+  } else {
     const sum = waiting.results.reduce((n, r) => n + r.points, 0);
     const away = waiting.left === null ? 'Pick up where you left off.'
       : waiting.left ? 'The clock is still running.' : 'Time ran out on this prompt.';
@@ -148,6 +165,7 @@ function ask(left = (READ_SECONDS + SECONDS) * 1000) {
   $('prompt').textContent = game[index].text;
   show('sign', true); show('dock', true);
   $('guess').value = '';
+  offer();
   $('guess').focus({ preventScroll: true });
   hint(el('span', { textContent: 'Read it. The clock is about to start.' }));
   $('fuse').style.transform = 'scaleX(1)';
@@ -189,6 +207,31 @@ function clock(now) {
   }
 }
 requestAnimationFrame(clock);
+
+// Autofill: buttons above the box, or Tab for the first one. It fills the box but doesn't send it.
+function offer() {
+  const names = phase === 'read' || phase === 'answer' ? complete($('guess').value, game[index], known) : [];
+  if (names.length && !untimed) hint();   // the last message makes way
+  $('fills').replaceChildren(...names.map((name) => {
+    const button = el('button', { type: 'button', textContent: name, onclick: () => fillIn(name) });
+    button.setAttribute('aria-label', `Fill in ${name}`);
+    return button;
+  }));
+}
+function fillIn(name) {
+  $('guess').value = name;
+  $('guess').focus({ preventScroll: true });
+  offer();
+}
+$('guess').addEventListener('input', offer);
+$('guess').addEventListener('keydown', (e) => {
+  const first = $('fills').firstElementChild;
+  if (e.key !== 'Tab' || e.shiftKey || !first || e.isComposing) return;
+  e.preventDefault();
+  first.click();
+});
+// Keep the phone keyboard open when a suggestion is tapped.
+$('fills').addEventListener('pointerdown', (e) => e.preventDefault());
 
 $('dock').addEventListener('submit', (e) => {
   e.preventDefault();
@@ -273,15 +316,35 @@ $('next').addEventListener('click', () => {
   if (index < 7) ask(); else recap();
 });
 
+const comingUp = (streak) => `${streak ? `${streak}-day streak. ` : ''}Next slide in ${countdown(untilNext(Date.now()))}.`;
+// What comes after this result: a countdown, or a way to today's game once there is a new one.
+function drawNext() {
+  shownDay = dayNumber(Date.now());
+  const waitForIt = day === shownDay;
+  show('again', !waitForIt);
+  $('again').textContent = "Today's slide";
+  $('nextday').textContent = waitForIt ? comingUp(streakOn(readStats(load('bos-stats')), shownDay)) : '';
+}
+// Someone may leave the page open past midnight.
+let shownDay = 0;
+setInterval(() => {
+  if (!games || (phase !== 'home' && phase !== 'recap')) return;
+  const newDay = dayNumber(Date.now()) !== shownDay;
+  if (phase === 'recap') { drawNext(); return; }
+  if (newDay && practice === null) { waiting = findSaved(); untimed = false; drawHome(); return; }
+  if (waiting && practice === null && waiting.results.length === waiting.game.length) drawHome();
+}, 15_000);
+
 function recap() {
   phase = 'recap';
-  saveNext();
+  if (day !== null) save('bos-stats', JSON.stringify(tally(readStats(load('bos-stats')), day, total())));
+  drawNext();
   app.dataset.screen = 'recap';
   show('sign', false); show('dock', false); show('reveal', false); show('next', false);
   const sum = total();
   const rank = rankIndex(sum);
   $('hero').dataset.rank = rank;
-  $('gameno').textContent = `Test game ${gameNo + 1} of ${games.length}${untimed ? ', no clock' : ''}`;
+  $('gameno').textContent = `${gameName()}${untimed ? ', no clock' : ''}`;
   $('rank').textContent = RANKS[rank].name;
   $('rankline').textContent = RANKS[rank].line;
   drawConfetti(rank === RANKS.length - 1);
@@ -355,15 +418,16 @@ async function copy(text, done, status) {
     $(status).textContent = `Copying is blocked here. Copy this instead: ${text}`;
   }
 }
-$('share').addEventListener('click', () => copy(shareText(gameNo + 1, results) + (untimed ? ' (no clock)' : ''), 'Result copied.', 'copied'));
+$('share').addEventListener('click', () => copy(
+  shareText(day === null ? `practice #${gameNo + 1}` : `#${day}`, results, { untimed, link: location.origin + location.pathname }), 'Result copied.', 'copied'));
 $('copyrejects').addEventListener('click', () => {
   const ticked = [...$('rejected').querySelectorAll('input')].map((box, i) => box.checked && rejects[i]).filter(Boolean);
   if (!ticked.length) { $('listcopied').textContent = 'Tick at least one guess first.'; return; }
   copy(ticked.map((r) => `${r.guess} | ${r.prompt}`).join('\n'), 'List copied.', 'listcopied');
 });
-$('again').addEventListener('click', () => { wake(); begin(gameNo + 1); });
+$('again').addEventListener('click', () => location.assign(location.pathname));
 $('mute').addEventListener('click', () => { toggleMute(); wake(); drawMute(); });
-$('start').addEventListener('click', () => { if (!games) { fetchGames(); return; } wake(); if (waiting) resume(waiting); else begin(startAt()); });
+$('start').addEventListener('click', () => { if (!games) { fetchGames(); return; } wake(); if (waiting) resume(waiting); else begin(); });
 $('gohome').addEventListener('click', goHome);
 
 // Leaving a game. The clock keeps running while the question is up, or it would be a free pause.
@@ -371,7 +435,12 @@ function askToQuit() {
   if (app.dataset.screen !== 'play' || $('leave').open) return;
   const sum = total();
   const timed = !untimed && (phase === 'read' || phase === 'answer');
-  $('leavetext').textContent = `${sum ? `You'll lose your ${sum} smoots` : "You'll lose this game"} and go back to the start.${timed ? ' The clock is still running.' : ''}`;
+  const daily = day !== null;
+  $('leavetitle').textContent = daily ? 'Take a break?' : 'Quit this game?';
+  $('quityes').textContent = daily ? 'Leave for now' : 'Quit game';
+  $('leavetext').textContent = (daily ? 'You can pick this game back up until midnight in Boston.'
+    : `${sum ? `You'll lose your ${sum} smoots` : "You'll lose this game"} and go back to the start.`)
+    + (timed ? ' The clock is still running.' : '');
   $('leave').showModal();
 }
 $('quit').addEventListener('click', askToQuit);
@@ -385,13 +454,16 @@ addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && !e.defaultPrevented && !$('leave').open) { e.preventDefault(); askToQuit(); }
 });
 
-const saveNext = () => save('bos-next', String((gameNo + 1) % games.length));
-// ?game=3 opens a particular game; otherwise carry on from the last one played.
-function startAt() {
+// ?game=3 opens a past game as practice, which doesn't touch the daily game or the streak.
+// Games that haven't come up yet only open on a local copy.
+let practice = null;
+function askedFor() {
   const asked = Number(new URLSearchParams(location.search).get('game'));
-  if (Number.isInteger(asked) && asked >= 1 && asked <= games.length) return asked - 1;
-  return (Number(load('bos-next')) || 0) % games.length;
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const upTo = local ? games.length : Math.min(games.length, dayNumber(Date.now()));
+  return Number.isInteger(asked) && asked >= 1 && asked <= upTo ? asked - 1 : null;
 }
+const gameName = () => (day === null ? `Practice: Slide ${gameNo + 1}` : `Daily Slide ${day}`);
 drawMute();
 
 async function fetchGames() {
@@ -404,24 +476,24 @@ async function fetchGames() {
     const loaded = await res.json();
     known = knownNames(loaded.flat());
     games = loaded;
-    findSaved();
+    practice = askedFor();
+    const saved = findSaved();
+    // Back from a refresh: a finished game shows its result again, an unfinished one offers to resume.
+    if (saved && saved.results.length === saved.game.length) resume(saved);
+    else { waiting = saved; if (saved) untimed = saved.untimed; drawHome(); }
   } catch {
     $('start').textContent = 'Try again';
     $('loadfail').textContent = "The questions didn't load. Check your connection.";
   }
   $('start').disabled = false;
 }
-// Back from a refresh: a finished game shows its result again, an unfinished one offers to resume.
-// A ?game= link to some other game wins over the saved one.
+// The saved game, if it is today's or the practice game that was asked for.
 function findSaved() {
-  const saved = unpack(load('bos-game'), games, Date.now());
-  if (saved && new URLSearchParams(location.search).has('game') && startAt() !== saved.gameNo) { drawHome(); return; }
-  if (saved && saved.results.length === saved.game.length) { resume({ ...saved, at: Date.now() }); return; }
-  if (saved && (saved.results.length || saved.left !== null || saved.untimed)) {
-    waiting = { ...saved, at: Date.now() };
-    untimed = saved.untimed;
-  }
-  drawHome();
+  const now = Date.now();
+  const saved = unpack(load(slot()) ?? latest, games, now);
+  if (!saved) return null;
+  if (practice === null ? saved.day !== dayNumber(now) : saved.gameNo !== practice) return null;
+  return saved.results.length || saved.left !== null || saved.untimed ? { ...saved, at: now } : null;
 }
 $('example').append(...EXAMPLE.answers.map(([name, points]) => {
   const tier = tierFor(points);

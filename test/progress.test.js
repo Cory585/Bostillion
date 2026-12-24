@@ -23,7 +23,7 @@ test('no clock and no prompt on screen both mean no time limit is carried over',
   assert.equal(unpack(pack(state({ endsAt: null })), games, at).left, null);
 });
 test('ignores anything missing, broken or out of date', () => {
-  for (const text of [null, '', '{', '{}', 'null', '[]', '{"v":1,"gameNo":9}']) assert.equal(unpack(text, games, at), null, String(text));
+  for (const text of [null, '', '{', '{}', 'null', '[]', '{"v":2,"gameNo":9}']) assert.equal(unpack(text, games, at), null, String(text));
   assert.equal(unpack(pack(state()), [game.map((p) => ({ ...p, id: `new-${p.id}` }))], at), null);
   assert.equal(unpack(pack(state()), [game.map((p) => ({ ...p, answers: [{ answer: 'Ruggles', points: 25 }] }))], at), null);
 });

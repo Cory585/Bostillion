@@ -208,7 +208,13 @@ function clock(now) {
 }
 requestAnimationFrame(clock);
 
-// Autofill: buttons above the box, or Tab for the first one. It fills the box but doesn't send it.
+// Autofill: buttons above the box. Up and Down choose one and Tab fills it in, but nothing is sent.
+let chosen = 0;
+function choose(i) {
+  const buttons = [...$('fills').children];
+  chosen = buttons.length ? (i + buttons.length) % buttons.length : 0;
+  buttons.forEach((b, n) => b.classList.toggle('chosen', n === chosen));
+}
 function offer() {
   const names = phase === 'read' || phase === 'answer' ? complete($('guess').value, game[index], known) : [];
   if (names.length && !untimed) hint();   // the last message makes way
@@ -217,6 +223,7 @@ function offer() {
     button.setAttribute('aria-label', `Fill in ${name}`);
     return button;
   }));
+  choose(0);
 }
 function fillIn(name) {
   $('guess').value = name;
@@ -225,10 +232,11 @@ function fillIn(name) {
 }
 $('guess').addEventListener('input', offer);
 $('guess').addEventListener('keydown', (e) => {
-  const first = $('fills').firstElementChild;
-  if (e.key !== 'Tab' || e.shiftKey || !first || e.isComposing) return;
+  const step = { ArrowDown: 1, ArrowUp: -1, Tab: 0 }[e.key];
+  const button = $('fills').children[chosen];
+  if (step === undefined || e.shiftKey || !button || e.isComposing) return;
   e.preventDefault();
-  first.click();
+  if (step) choose(chosen + step); else button.click();
 });
 // Keep the phone keyboard open when a suggestion is tapped.
 $('fills').addEventListener('pointerdown', (e) => e.preventDefault());

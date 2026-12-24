@@ -6,7 +6,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const dir = path.join(root, 'content', 'prompts');
 const TIERS = [10, 25, 45, 70, 100];
-const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended', p: 'people' };
+const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended', p: 'people', e: 'easy', h: 'hard' };
 
 // The game's own normalization, so the checker sees duplicates exactly as a player would.
 const { normalize } = require('../web/js/match.js');
@@ -29,11 +29,13 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
       ids.add(id);
       const names = flags.split(',').map((f) => FLAGS[f] || fail(`unknown flag ${f}`));
       if (names.includes('research') === names.includes('memory')) fail(`${id}: needs exactly one of r or m`);
+      if (names.includes('easy') && names.includes('hard')) fail(`${id}: can't be both e and h`);
       prompt = {
         id, text, category: path.basename(file, '.txt'), status: 'draft',
         basis: names.includes('research') ? 'research' : 'memory',
         volatile: names.includes('volatile'), openEnded: names.includes('open-ended'),
         people: names.includes('people'),
+        level: names.includes('easy') ? 'easy' : names.includes('hard') ? 'hard' : 'medium',
         answers: [],
       };
       prompts.push(prompt);
@@ -67,7 +69,8 @@ const count = (c) => prompts.filter((p) => p.category === c).length;
 const [neu, bos, wild] = ['northeastern', 'boston', 'wildcard'].map(count);
 console.log(`${prompts.length} prompts (${neu} Northeastern, ${bos} Boston, ${wild} wildcard), ` +
   `${prompts.reduce((n, p) => n + p.answers.length, 0)} answers`);
-console.log(`Days of play at 3/3/1 a day: ${Math.min(Math.floor(neu / 3), Math.floor(bos / 3), wild)}`);
+const at = (level) => prompts.filter((p) => p.level === level).length;
+console.log(`${at('easy')} easy, ${at('medium')} medium, ${at('hard')} hard`);
 console.log(`Backed by research notes: ${prompts.filter((p) => p.basis === 'research').length}`);
 
 if (errors.length) {

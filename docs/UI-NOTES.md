@@ -34,7 +34,7 @@ Ours adds an untimed option, reduced-motion support, and a list of rejected gues
 - at least 2 letters and half of the last word, once it is started: "robert c" doesn't list the Roberts
 - no more than 1 typo from 5 letters, 2 from 8 or 3 from 12, none in a word under 4 letters, and none at all if the guess is a correct start of some answer; a wrong first letter only from 6 letters with nothing else wrong
 - if it starts from a later word ("fine arts"), at least 5 letters, half the answer, only one answer containing it, and not a word that ends more than two names in the bank, such as "island"
-- something that isn't already a complete name in the bank
+- something that isn't already a complete name in the bank (from 5 letters)
 
 For people it only finishes the last name, so it never shows which Roosevelt is worth more. It never shows points.
 

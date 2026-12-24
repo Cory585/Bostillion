@@ -77,7 +77,12 @@ function namesOf(prompt) {
   if (!prepared.has(prompt)) {
     prepared.set(prompt, prompt.answers.flatMap((answer) => [answer.answer, ...answer.aliases].map((name) => {
       const full = normalize(name);
-      return { name, full, key: loose(full), answer };
+      const key = loose(full);
+      const forms = [{ text: name, key, tight: squash(key), size: key.split(' ').length }];
+      // Only the last name, so it never says which Roosevelt is worth more.
+      const last = surname(key);
+      if (prompt.people && key.includes(' ')) forms.push({ text: name.split(/\s+/).pop(), key: last, tight: last, size: 1 });
+      return { name, full, key, answer, forms };
     })));
   }
   return prepared.get(prompt);
@@ -141,36 +146,42 @@ const LATER_WORD = 5;       // letters needed to find a name from a word in the 
 export function complete(input, prompt, known) {
   const guess = loose(normalize(input));
   const letters = Math.min(squash(guess).length, input.trim().length);   // "M&" is not "m and"
-  if (letters < 3 || /^\d+$/.test(guess) || isKnown(guess, prompt, known)) return [];   // "Boston" is finished; don't suggest The Bostonians
+  if (letters < 3 || /^\d+$/.test(guess)) return [];
+  const words = guess.split(' ');
+  const tight = squash(guess);
+  const names = namesOf(prompt);
+  const all = names.flatMap((n) => n.forms);
+  if (all.some(({ key }) => key === guess || plural(key, guess) || plural(guess, key))) return [];   // nothing left to finish
+  // "Boston" is a finished name even where it's wrong, so it doesn't suggest The Bostonians.
+  // Shorter words are names of too many things to tell ("port" can still become Porter).
+  const finished = letters > 4 && isKnown(guess, prompt, known);
+  if (finished && words.length === 1) return [];
+  // If some answer starts this way, the guess is right so far and nothing is a typo.
+  // Spaces don't matter, except that "John s" isn't the start of Johnson.
+  const starts = (form) => form.key.startsWith(guess) || (!(prompt.people && form.size === 1) && form.tight.startsWith(tight));
+  const begun = all.some(starts);
   // Longer guesses can have more typos. Numbers have to be exact.
   const slack = /\d/.test(guess) || letters < 5 ? 0 : letters < 8 ? 1 : letters < 12 ? 2 : 3;
 
   const picks = new Map();   // the closest name for each answer
-  const later = new Map();
-  let begun = false;         // the guess is spelled right so far, so nothing is a typo
-  for (const { name, key: full, answer } of namesOf(prompt)) {
-    const forms = [[name, full, squash(full).startsWith(squash(guess))]];
-    // Only the last name, so it never says which Roosevelt is worth more.
-    if (prompt.people && full.includes(' ')) forms.push([name.split(/\s+/).pop(), surname(full), surname(full).startsWith(guess)]);
-    else if (letters >= LATER_WORD && full.includes(` ${guess}`) && !later.has(answer)) later.set(answer, name);
-    for (const [text, key, starts] of forms) {
-      if (key === guess || plural(key, guess) || plural(guess, key)) return [];   // nothing left to finish
-      begun ||= starts;
-      const words = guess.split(' ');
-      const last = key.split(' ')[words.length - 1];
-      const started = words.length >= key.split(' ').length;
-      if (letters / squash(key).length < (started ? ENOUGH : ENOUGH_BEFORE)) continue;
+  for (const { answer, forms } of finished ? [] : names) {
+    for (const form of forms) {
+      if (begun && !starts(form)) continue;
+      const started = words.length >= form.size;
+      if (letters / form.tight.length < (started ? ENOUGH : ENOUGH_BEFORE)) continue;
       // "Robert c" is over half of Robert Cialdini, but only one letter of the part that matters.
+      const last = form.key.split(' ')[words.length - 1];
       if (started && words.length > 1 && last && words.at(-1).length < Math.max(2, last.length / 2)) continue;
-      const off = starts ? 0 : typos(guess, key, slack);
-      if (off <= slack && off < (picks.get(answer)?.off ?? Infinity)) picks.set(answer, { text, off });
+      const off = begun ? 0 : typos(guess, form.key, slack);
+      if (off <= slack && off < (picks.get(answer)?.off ?? Infinity)) picks.set(answer, { text: form.text, off });
     }
   }
   const best = Math.min(...[...picks.values()].map((p) => p.off));
-  let found = begun && best ? [] : [...picks.values()].filter((p) => p.off === best).map((p) => p.text);
+  let found = [...picks.values()].filter((p) => p.off === best).map((p) => p.text);
   // "Fine arts" finds the Museum of Fine Arts, but "island" must not list every island.
-  if (!found.length && !begun && later.size === 1 && !isCommonEnding(guess, known)) {
-    found = [...later.values()].filter((name) => letters / squash(loose(normalize(name))).length >= ENOUGH);
+  if (!found.length && !begun && !prompt.people && letters >= LATER_WORD && !isCommonEnding(guess, known)) {
+    const later = names.filter((n) => n.key.includes(` ${guess}`));
+    if (new Set(later.map((n) => n.answer)).size === 1 && letters / squash(later[0].key).length >= ENOUGH) found = [later[0].name];
   }
   return [...new Set(found)].sort((a, b) => a.length - b.length).slice(0, 3);
 }

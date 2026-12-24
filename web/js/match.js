@@ -81,7 +81,7 @@ function namesOf(prompt) {
       const forms = [{ text: name, key, tight: squash(key), size: key.split(' ').length }];
       // Only the last name, so it never says which Roosevelt is worth more.
       const last = surname(key);
-      if (prompt.people && key.includes(' ')) forms.push({ text: name.split(/\s+/).pop(), key: last, tight: last, size: 1 });
+      if (prompt.people && key.includes(' ')) forms.push({ text: name.replace(/,? (jr|sr|ii|iii|iv)\.?$/i, '').split(/\s+/).pop(), key: last, tight: last, size: 1 });
       return { name, full, key, answer, forms };
     })));
   }

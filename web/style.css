@@ -1,0 +1,116 @@
+@font-face { font-family: Bowlby; src: url(fonts/bowlby-one-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 600; src: url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 800; src: url(fonts/barlow-semi-condensed-latin-800-normal.woff2) format("woff2"); font-display: swap; }
+
+:root {
+  --ink: #1d2433; --cream: #f8eed8; --green: #1c6b48; --yellow: #ffd23f; --brick: #b5452f; --amber: #ff9d2e;
+  --out: cubic-bezier(.2, .9, .25, 1);
+}
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; background: var(--ink); overscroll-behavior: none; }
+body { font: 600 18px/1.35 Barlow, sans-serif; color: var(--ink); -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 4px solid var(--yellow); outline-offset: 2px; }
+#app { position: fixed; inset: 0 0 auto; height: var(--vh, 100dvh); overflow: hidden; }
+#scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.hud { position: absolute; z-index: 3; inset: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) auto max(12px, env(safe-area-inset-left)); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.meter { background: var(--ink); color: var(--cream); padding: 6px 12px; border-radius: 6px; min-width: 118px; font-variant-numeric: tabular-nums; }
+.meter strong { font: 400 20px/1 Bowlby, sans-serif; color: var(--yellow); }
+#pips { display: flex; gap: 5px; list-style: none; padding: 0; }
+#pips li { width: 14px; height: 14px; border: 3px solid var(--ink); border-radius: 50%; background: var(--cream); }
+#pips li.now { background: var(--ink); }
+.square { width: 44px; height: 44px; border: 0; border-radius: 6px; background: var(--ink); color: var(--cream); font-size: 20px; }
+[data-screen=home] .meter, [data-screen=home] #pips, [data-screen=recap] .meter, [data-screen=recap] #pips, [data-screen=recap] #mute { visibility: hidden; }
+
+.home { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 74px 20px max(18px, env(safe-area-inset-bottom)); }
+#app:not([data-screen=home]) .home { display: none; }
+h1 { font: 400 clamp(44px, 14vw, 104px)/.95 Bowlby, sans-serif; color: var(--cream); text-shadow: 5.0px 0.0px 0 var(--ink), 4.6px 1.9px 0 var(--ink), 3.5px 3.5px 0 var(--ink), 1.9px 4.6px 0 var(--ink), 0.0px 5.0px 0 var(--ink), -1.9px 4.6px 0 var(--ink), -3.5px 3.5px 0 var(--ink), -4.6px 1.9px 0 var(--ink), -5.0px 0.0px 0 var(--ink), -4.6px -1.9px 0 var(--ink), -3.5px -3.5px 0 var(--ink), -1.9px -4.6px 0 var(--ink), -0.0px -5.0px 0 var(--ink), 1.9px -4.6px 0 var(--ink), 3.5px -3.5px 0 var(--ink), 4.6px -1.9px 0 var(--ink), 0 10px 0 var(--ink); }
+.lede { max-width: 25em; margin-top: 18px; font-size: 20px; text-wrap: balance; }
+.home-foot { margin-top: auto; display: grid; justify-items: center; gap: 10px; color: var(--cream); }
+.fine { font-size: 14px; max-width: 32em; background: var(--ink); padding: 6px 12px; border-radius: 6px; }
+.check { display: flex; align-items: center; gap: 8px; min-height: 44px; background: var(--ink); padding: 0 14px; border-radius: 6px; cursor: pointer; }
+.check input { width: 20px; height: 20px; accent-color: var(--yellow); }
+
+.go { border: 3px solid var(--ink); border-radius: 8px; background: var(--yellow); color: var(--ink); font: 400 22px/1 Bowlby, sans-serif; padding: 17px 28px; box-shadow: 0 5px 0 var(--ink); transition: transform .12s var(--out), box-shadow .12s var(--out); }
+.go:disabled { opacity: .65; cursor: default; }
+#loadfail:not(:empty) { background: var(--ink); padding: 6px 12px; border-radius: 6px; }
+.go:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+.go.small { font-size: 17px; padding: 0 16px; }
+.go.alt { background: var(--cream); }
+
+/* The prompt is a highway exit sign. */
+.sign { position: absolute; z-index: 2; inset: 66px 12px auto; margin: 0 auto; max-width: 620px; background: var(--green); color: #fff; border: 3px solid #fff; border-radius: 12px; box-shadow: 0 0 0 4px var(--green), 0 8px 0 4px rgba(29, 36, 51, .35); padding: 12px 18px 16px; animation: drop .42s var(--out); }
+.exit { display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 15px; padding: 2px 9px; border-radius: 4px; }
+.sign h2 { font: 800 clamp(23px, 6.4vw, 34px)/1.12 Barlow, sans-serif; margin-top: 8px; text-wrap: balance; }
+@keyframes drop { from { transform: translateY(-130%); } }
+
+.dock { position: absolute; z-index: 3; inset: auto 0 0; padding: 0 12px max(14px, env(safe-area-inset-bottom)); max-width: 644px; margin: 0 auto; }
+.row { display: flex; gap: 9px; height: 58px; }
+.signal { flex: none; width: 66px; display: grid; place-items: center; background: #0d0f14; color: var(--amber); border: 3px solid var(--yellow); border-radius: 8px; font: 400 27px/1 Bowlby, sans-serif; font-variant-numeric: tabular-nums; }
+.signal.wait { color: #fff; }
+.signal.low { color: #ff5a4a; border-color: #ff5a4a; animation: pulse 1s infinite; }
+@keyframes pulse { 40% { transform: scale(1.09); } }
+#guess { flex: 1; min-width: 0; border: 3px solid var(--ink); border-radius: 8px; background: #fff; padding: 0 14px; font-size: 20px; }
+#guess::placeholder { color: #6a7080; }
+.dock.shake .row { animation: shake .3s; }
+@keyframes shake { 25% { transform: translateX(-7px); } 60% { transform: translateX(6px); } }
+.fuse { height: 7px; margin-top: 8px; background: var(--ink); border-radius: 4px; overflow: hidden; }
+.fuse i { display: block; height: 100%; background: var(--amber); transform-origin: left; }
+#hint { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 8px; }
+#hint > span { max-width: 100%; overflow-wrap: anywhere; }
+#hint > span, #hint button { background: var(--ink); color: var(--cream); border: 0; border-radius: 6px; padding: 7px 12px; }
+#hint button { background: var(--yellow); color: var(--ink); min-height: 40px; }
+
+.reveal { position: absolute; z-index: 2; inset: 78px 12px auto; text-align: center; color: #fff; }
+.reveal h2 { font: 400 clamp(36px, 11vw, 76px)/1 Bowlby, sans-serif; color: var(--tier, #fff); text-shadow: 4.5px 0.0px 0 var(--ink), 4.2px 1.7px 0 var(--ink), 3.2px 3.2px 0 var(--ink), 1.7px 4.2px 0 var(--ink), 0.0px 4.5px 0 var(--ink), -1.7px 4.2px 0 var(--ink), -3.2px 3.2px 0 var(--ink), -4.2px 1.7px 0 var(--ink), -4.5px 0.0px 0 var(--ink), -4.2px -1.7px 0 var(--ink), -3.2px -3.2px 0 var(--ink), -1.7px -4.2px 0 var(--ink), -0.0px -4.5px 0 var(--ink), 1.7px -4.2px 0 var(--ink), 3.2px -3.2px 0 var(--ink), 4.2px -1.7px 0 var(--ink); animation: stamp .34s var(--out); }
+.reveal p { display: table; margin: 10px auto 0; background: var(--ink); color: var(--cream); border-radius: 6px; padding: 5px 13px; animation: rise .3s .12s var(--out) backwards; }
+#said { font-size: 21px; font-weight: 800; }
+@keyframes stamp { from { transform: scale(1.7) rotate(-5deg); opacity: 0; } }
+@keyframes rise { from { transform: translateY(12px); opacity: 0; } }
+.next { position: absolute; z-index: 3; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); translate: -50% 0; white-space: nowrap; animation: rise .25s var(--out); }
+
+.recap { position: absolute; z-index: 2; inset: 0; overflow-y: auto; background: var(--cream); padding: 22px 18px 40px; outline: 0; animation: rise .35s var(--out); }
+.recap > * { max-width: 620px; margin-left: auto; margin-right: auto; }
+.recap .exit { display: table; margin-left: max(0px, calc(50% - 310px)); }
+.recap h2 { font: 400 clamp(32px, 9.5vw, 58px)/1.02 Bowlby, sans-serif; color: var(--brick); margin-top: 12px; text-wrap: balance; }
+.total { margin-top: 8px; font-size: 20px; }
+.total strong { font: 400 32px/1 Bowlby, sans-serif; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.actions .go { font-size: 18px; padding: 15px 20px; }
+#copied, #listcopied { min-height: 26px; margin-top: 10px; overflow-wrap: anywhere; }
+#log { list-style: none; padding: 0; }
+#log details { border-top: 3px solid var(--ink); padding: 12px 0; }
+#log summary { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; cursor: pointer; list-style: none; }
+#log summary::-webkit-details-marker { display: none; }
+#log summary > b { font-weight: 800; }
+#log summary > small { grid-column: 1 / -1; font-size: 15px; text-decoration: underline; }
+.chip { align-self: start; background: var(--tier); border: 2px solid var(--ink); border-radius: 5px; padding: 1px 8px; font-weight: 800; font-size: 15px; white-space: nowrap; }
+#log dl { margin-top: 10px; display: grid; gap: 9px; font-size: 16px; }
+#log dt { font-weight: 800; }
+#log dd { margin: 0; overflow-wrap: anywhere; }
+#appeals { border-top: 3px solid var(--ink); padding-top: 14px; }
+#appeals h3 { font: 400 20px/1.2 Bowlby, sans-serif; }
+#rejected { list-style: none; padding: 0; margin: 10px 0 16px; }
+#rejected label span { min-width: 0; overflow-wrap: anywhere; }
+#rejected label { display: flex; gap: 10px; align-items: center; min-height: 44px; }
+#rejected input { width: 20px; height: 20px; flex: none; accent-color: var(--brick); }
+
+/* With a phone keyboard open there is little height, so tighten up. */
+@media (max-height: 520px) { .home { padding-top: 58px; } h1 { font-size: 44px; } }
+#app.short .sign { inset-block-start: 60px; padding: 7px 14px 10px; }
+#app.short .sign h2 { font-size: 21px; margin-top: 4px; }
+/* Keyboard up on a small or sideways phone: the question and the input are all that matter. */
+#app.tiny[data-screen=play] .hud { display: none; }
+#app.tiny .sign { inset-block-start: 6px; max-width: none; padding: 5px 12px; box-shadow: 0 0 0 3px var(--green); }
+#app.tiny .sign .exit { display: none; }
+#app.tiny .sign h2 { font-size: 18px; margin: 0; }
+#app.tiny .dock { max-width: none; padding-bottom: 6px; }
+#app.tiny .row { height: 46px; }
+#app.tiny .fuse { height: 5px; margin-top: 5px; }
+#app.tiny #hint { flex-wrap: nowrap; margin-bottom: 5px; }
+#app.tiny #hint > span { padding: 3px 10px; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#app.tiny #hint button { min-height: 32px; padding: 3px 10px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

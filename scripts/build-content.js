@@ -1,18 +1,15 @@
 // Checks content/prompts/*.txt and writes content/prompts.json.
-// Usage: node scripts/build-content.js [--write]
+// Usage: node scripts/build-content.js [--write | --check]   (--check fails if the JSON is out of date)
 const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
 const dir = path.join(root, 'content', 'prompts');
 const TIERS = [10, 25, 45, 70, 100];
-const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended' };
+const FLAGS = { r: 'research', m: 'memory', v: 'volatile', o: 'open-ended', p: 'people' };
 
-// Must stay identical to the normalization the game uses when matching guesses.
-const normalize = (s) =>
-  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-    .replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ')
-    .replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// The game's own normalization, so the checker sees duplicates exactly as a player would.
+const { normalize } = require('../web/js/match.js');
 
 const errors = [];
 const prompts = [];
@@ -31,10 +28,12 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
       if (ids.has(id)) fail(`duplicate prompt id ${id}`);
       ids.add(id);
       const names = flags.split(',').map((f) => FLAGS[f] || fail(`unknown flag ${f}`));
+      if (names.includes('research') === names.includes('memory')) fail(`${id}: needs exactly one of r or m`);
       prompt = {
         id, text, category: path.basename(file, '.txt'), status: 'draft',
         basis: names.includes('research') ? 'research' : 'memory',
         volatile: names.includes('volatile'), openEnded: names.includes('open-ended'),
+        people: names.includes('people'),
         answers: [],
       };
       prompts.push(prompt);
@@ -75,7 +74,12 @@ if (errors.length) {
   console.error(`\n${errors.length} problem(s):\n${errors.join('\n')}`);
   process.exit(1);
 }
+const out = path.join(root, 'content', 'prompts.json');
+const json = JSON.stringify(prompts, null, 1) + '\n';
 if (process.argv.includes('--write')) {
-  fs.writeFileSync(path.join(root, 'content', 'prompts.json'), JSON.stringify(prompts, null, 1) + '\n');
+  fs.writeFileSync(out, json);
   console.log('Wrote content/prompts.json');
+} else if (process.argv.includes('--check') && fs.readFileSync(out, 'utf8').replace(/\r\n/g, '\n') !== json) {
+  console.error('content/prompts.json is out of date. Run: npm run build');
+  process.exit(1);
 }

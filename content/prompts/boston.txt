@@ -1,5 +1,5 @@
-@bos-neighborhood | r | Name an official Boston neighborhood
-10: Back Bay; Fenway=Fenway-Kenmore=Kenmore; South Boston=Southie; North End; Beacon Hill
+@bos-neighborhood | r | Name a Boston neighborhood
+10: Back Bay; Fenway=Fenway-Kenmore=Kenmore; South Boston=Southie; North End; Beacon Hill; Seaport=Seaport District
 25: Dorchester=Dot; Allston; South End; Jamaica Plain=JP; Roxbury; Chinatown=Leather District; Charlestown
 45: East Boston=Eastie; Mission Hill; Brighton; Downtown; West End; Mattapan
 70: Roslindale=Rozzie; Hyde Park; West Roxbury=Westie
@@ -32,7 +32,7 @@
 10: Harvard; JFK UMass=JFK
 25: Ruggles; Porter; Davis
 45: Andrew; Maverick; Kendall=Kendall MIT; Jackson Square; Sullivan Square
-70: Bowdoin; Boylston; Griggs Street=Griggs; Eliot; Wollaston; Gilman Square; Magoun Square; Copley; Coolidge Corner; Quincy Center; Quincy Adams
+70: Bowdoin; Boylston; Griggs Street=Griggs; Eliot; Wollaston; Gilman Square; Magoun Square; Copley; Coolidge Corner; Quincy Center; Quincy Adams; Lechmere
 100: Packard's Corner=Packards Corner; Warren Street; Brigham Circle; Fields Corner
 @bos-t-water | m | Name a T subway stop with a name about water, ships or the shore
 10: Aquarium; Revere Beach
@@ -66,25 +66,25 @@
 45: Revolution=New England Revolution=Revs
 70: Fleet=Boston Fleet; Boston Legacy=Legacy; Free Jacks=New England Free Jacks; Cannons=Boston Cannons
 100: Boston Breach; Boston Glory; Boston Renegades=Renegades
-@bos-celtic | m | Name a Boston Celtics player, past or present
+@bos-celtic | m,p | Name a Boston Celtics player, past or present
 10: Jayson Tatum=Tatum; Jaylen Brown; Larry Bird=Bird; Bill Russell=Russell; Paul Pierce; Kevin Garnett=KG
 25: Ray Allen; Rajon Rondo; Kyrie Irving; Al Horford; Marcus Smart; Derrick White; Kristaps Porzingis; Jrue Holiday; Isaiah Thomas; Kevin McHale; Robert Parish; Payton Pritchard; Shaquille O'Neal=Shaq
 45: Bob Cousy; John Havlicek; Dennis Johnson; Danny Ainge; Antoine Walker; Gordon Hayward; Kemba Walker; Robert Williams; Grant Williams; Dave Cowens; Reggie Lewis; Bill Walton; Kendrick Perkins; Sam Hauser; Tacko Fall; Luke Kornet; Neemias Queta; Glen Davis=Big Baby Davis; Avery Bradley; Jeff Green; Tony Allen; Terry Rozier; Evan Turner; Jae Crowder; Kelly Olynyk; Brian Scalabrine=Scal
 70: Jo Jo White; KC Jones; Sam Jones; Tommy Heinsohn; Cedric Maxwell; Nate Archibald=Tiny Archibald; Leon Powe; Eddie House; James Posey; Bill Sharman; Dee Brown; Nate Robinson; Aron Baynes; Enes Freedom=Enes Kanter; Dennis Schroder; Daniel Theis; Semi Ojeleye; Romeo Langford; Dominique Wilkins; Pete Maravich; Dino Radja; Chauncey Billups; Rick Fox; Satch Sanders; Don Nelson; Gary Payton
 100: Paul Silas; Greg Kite; Jerry Sichting; Vitaly Potapenko; Walter McCarty; Mark Blount; Ed Macauley; Frank Ramsey; Jim Loscutoff; Semih Erden; Luke Harangody; Fab Melo; Vitor Faverani; Guerschon Yabusele; Gerald Henderson; Bob McAdoo; ML Carr; Jordan Crawford; Phil Pressey; Greg Stiemsma; Chuck Cooper; Quinn Buckner; Brandon Bass
-@bos-red-sox | m | Name a Red Sox player, past or present
+@bos-red-sox | m,p | Name a Red Sox player, past or present
 10: David Ortiz=Big Papi=Ortiz; Ted Williams; Babe Ruth; Mookie Betts; Dustin Pedroia; Pedro Martinez
 25: Manny Ramirez; Xander Bogaerts; Rafael Devers; Carl Yastrzemski=Yaz; Jason Varitek; Curt Schilling; Johnny Damon; Wade Boggs; Roger Clemens; Jon Lester; Chris Sale; Tim Wakefield; Jonathan Papelbon; Jarren Duran; Carlton Fisk; Nomar Garciaparra; Roman Anthony; Jacoby Ellsbury; Garrett Crochet
 45: Kevin Youkilis; Jim Rice; Dwight Evans; Bill Buckner; JD Martinez; Andrew Benintendi; Jackie Bradley Jr=Jackie Bradley; Josh Beckett; Kevin Millar; Dave Roberts; Koji Uehara; Craig Kimbrel; David Price; Kike Hernandez=Enrique Hernandez; Alex Verdugo; Triston Casas; Trevor Story; Mike Lowell; Masataka Yoshida; Cy Young; Jimmie Foxx; Fred Lynn; Mike Napoli; Jonny Gomes; Rick Porcello; Nathan Eovaldi; Alex Bregman; Daisuke Matsuzaka=Dice-K; Ceddanne Rafaela; Shane Victorino; Mo Vaughn; Keith Foulke; Bill Mueller; Trot Nixon; Derek Lowe
 70: Luis Tiant; Bobby Doerr; Johnny Pesky; Tris Speaker; Dennis Eckersley; Mark Bellhorn; Orlando Cabrera; Steve Pearce; Brock Holt; Christian Vazquez; Brayan Bello; Hideki Okajima; Coco Crisp; Adrian Gonzalez; Lefty Grove; Tony Conigliaro; Bill Lee; Rico Petrocelli; Ellis Burks; Clay Buchholz; John Lackey; Pablo Sandoval; Hanley Ramirez; Bronson Arroyo; Smoky Joe Wood; Joe Kelly; Matt Barnes; Mitch Moreland; Eduardo Rodriguez; Connor Wong; Marcelo Mayer; Kristian Campbell; Doug Mirabelli
-100: Pumpsie Green; Dom DiMaggio; Harry Hooper; Daniel Nava; Julio Lugo; Oil Can Boyd=Dennis Boyd; Rich Gedman; Marty Barrett; Troy O'Leary; Pokey Reese; Will Middlebrooks; Dave Henderson; Butch Hobson; Jerry Remy; Dick Radatz; Hoyt Wilhelm; Gabe Kapler; Alex Cora; Brian Daubach; Reggie Jefferson; Mike Greenwell; George Scott; Travis Shaw; Tzu-Wei Lin; Ryan Brasier; Bernie Carbo
-@bos-bruin | m | Name a Boston Bruins player, past or present
+100: Pumpsie Green; Dom DiMaggio; Harry Hooper; Daniel Nava; Julio Lugo; Oil Can Boyd=Dennis Boyd; Rich Gedman; Marty Barrett; Troy O'Leary; Pokey Reese; Will Middlebrooks; Dave Henderson; Butch Hobson; Jerry Remy; Dick Radatz; Gabe Kapler; Alex Cora; Brian Daubach; Reggie Jefferson; Mike Greenwell; George Scott; Travis Shaw; Tzu-Wei Lin; Ryan Brasier; Bernie Carbo
+@bos-bruin | m,p | Name a Boston Bruins player, past or present
 10: Patrice Bergeron; David Pastrnak=Pasta; Brad Marchand; Bobby Orr; Zdeno Chara; Tuukka Rask
 25: Tim Thomas; Charlie McAvoy; Ray Bourque; Cam Neely; Jeremy Swayman; Milan Lucic; David Krejci; Phil Esposito; Tyler Seguin
 45: Torey Krug; Linus Ullmark; Jake DeBrusk; Shawn Thornton; Mark Recchi; Hampus Lindholm; Taylor Hall; Phil Kessel; Joe Thornton; Charlie Coyle; Nathan Horton; Jaromir Jagr; Brandon Carlo; Johnny Bucyk; Gerry Cheevers; Terry O'Reilly; Andrew Ference; Trent Frederic; Morgan Geekie
 70: Johnny Boychuk; Dennis Seidenberg; Marc Savard; Adam Oates; Derek Sanderson; Willie O'Ree; Eddie Shore; Milt Schmidt; Rick Middleton; Brad Park; Gregory Campbell; Daniel Paille; Rich Peverley; Michael Ryder; Chris Kelly; Matt Grzelcyk; Sean Kuraly; Noel Acciari; Mike Milbury; Sergei Samsonov; Bill Guerin; Adam McQuaid; Loui Eriksson; Reilly Smith; Pavel Zacha
 100: Dit Clapper; Tiny Thompson; Frank Brimsek; Hal Gill; PJ Axelsson; Glen Murray; Byron Dafoe; Andy Moog; Reggie Lemelin; Craig Janney; Ken Hodge; Wayne Cashman; Fred Stanfield; Dallas Smith; Tomas Kaberle; Danton Heinen; Karson Kuhlman; Zach Senyshyn; Blake Wheeler; Chris Nilan
-@bos-patriot | m | Name a New England Patriots player, past or present
+@bos-patriot | m,p | Name a New England Patriots player, past or present
 10: Tom Brady; Rob Gronkowski=Gronk; Julian Edelman; Randy Moss; Drake Maye
 25: Drew Bledsoe; Wes Welker; Adam Vinatieri; Tedy Bruschi; Vince Wilfork; Mac Jones; Malcolm Butler; Danny Amendola; Cam Newton; Ty Law; Stephon Gilmore; Christian Gonzalez; Devin McCourty; James White; Stefon Diggs
 45: Corey Dillon; Mike Vrabel; Rodney Harrison; Deion Branch; Troy Brown; Richard Seymour; Willie McGinest; Dont'a Hightower; LeGarrette Blount; Sony Michel; Matthew Slater; Jimmy Garoppolo; Stephen Gostkowski; Chandler Jones; Rhamondre Stevenson; Matthew Judon; Antonio Brown; Chris Hogan; Darrelle Revis; Logan Mankins; Kevin Faulk; Rex Burkhead; Hunter Henry; TreVeyon Henderson; Asante Samuel; JuJu Smith-Schuster; Junior Seau; Tim Tebow; Matt Cassel
@@ -112,26 +112,26 @@
 10: Clam chowder=Chowder=Chowdah; Lobster roll; Lobster; Boston cream pie; Baked beans; Dunkin=Coffee
 25: Cannoli; Oysters; Roast beef sandwich=North Shore roast beef=Roast beef; Fried clams; Sam Adams; Cod=Scrod; Steak tips; Boston Kreme donut=Boston cream donut
 45: Fenway Frank=Hot dog; Fluffernutter; Clam bake; Bar pizza=South Shore bar pizza; Maple syrup; Apple cider; Parker House rolls; Cranberries=Cranberry; Brown bread; Steamers; Scallops; Moxie; Frappe; Ice cream
-70: Corned beef and cabbage=Boiled dinner=New England boiled dinner; Whoopie pie; Indian pudding; Coffee milk; Stuffed quahog=Stuffies; Lime rickey; Chop suey sandwich=American chop suey; Marshmallow fluff=Fluff; Toll House cookie=Chocolate chip cookie; Necco Wafers; Fish and chips; Cider donuts; Arancini; Haddock
-100: Joe Froggers=Joe Frogger; Ward Eight; Johnnycake; Anadama bread; Hoodsie cup=Hoodsie; Spuckie; Grape-Nut ice cream=Grapenut pudding; Salt water taffy; Linguica; Squirrel Nut Zippers; Del's lemonade=Dels; Marshmallow Fluff frappe; Bluefish pate
+70: Corned beef and cabbage=Boiled dinner=New England boiled dinner; Whoopie pie; Indian pudding; Coffee milk; Stuffed quahog=Stuffies; Lime rickey; Marshmallow fluff=Fluff; Toll House cookie=Chocolate chip cookie; Necco Wafers; Fish and chips; Cider donuts; Arancini; Haddock; American chop suey
+100: Joe Froggers=Joe Frogger; Ward Eight; Johnnycake; Anadama bread; Hoodsie cup=Hoodsie; Spuckie; Salt water taffy; Linguica; Squirrel Nut Zippers; Del's lemonade=Dels; Marshmallow Fluff frappe; Bluefish pate; Chop suey sandwich; Grape-Nut ice cream; Grapenut pudding=Grape-Nut custard
 @bos-movie | m | Name a movie set in Boston or nearby
 10: Good Will Hunting; The Departed; The Town; Ted
 25: Mystic River; Boondock Saints=The Boondock Saints; Gone Baby Gone; Spotlight; The Social Network; Shutter Island; Fever Pitch; Little Women; Legally Blonde
-45: Manchester by the Sea; Patriots Day; Black Mass; The Fighter; Hocus Pocus; Knives Out; The Holdovers; Ghostbusters=Ghostbusters 2016; The Equalizer; Stronger; Ted 2; Hubie Halloween; Grown Ups; The Perfect Storm; Zookeeper; Mona Lisa Smile; Boston Strangler; Edge of Darkness
-70: A Civil Action; The Verdict; Love Story; The Friends of Eddie Coyle; Next Stop Wonderland; With Honors; School Ties; Paul Blart Mall Cop=Mall Cop; 21; The Finest Hours; R.I.P.D.=RIPD; Surrogates; What's Your Number=Whats Your Number; The Heat; Monument Ave; Chappaquiddick; Johnny Tremain; Spenser Confidential; Confess Fletch; The Company Men; The Instigators
+45: Manchester by the Sea; Patriots Day; Black Mass; The Fighter; Hocus Pocus; Knives Out; The Holdovers; The Equalizer; Stronger; Ted 2; Hubie Halloween; Grown Ups; The Perfect Storm; Zookeeper; Mona Lisa Smile; Boston Strangler; Edge of Darkness
+70: A Civil Action; The Verdict; Love Story; The Friends of Eddie Coyle; Next Stop Wonderland; With Honors; School Ties; 21; The Finest Hours; R.I.P.D.=RIPD; Surrogates; What's Your Number=Whats Your Number; The Heat; Monument Ave; Chappaquiddick; Johnny Tremain; Spenser Confidential; Confess Fletch; The Company Men; The Instigators
 100: Blown Away; The Thomas Crown Affair; The Brink's Job; Starting Over; The Paper Chase; Between the Lines; Walk East on Beacon; Mystery Street; The Bostonians; Housesitter; Malice; What's the Worst That Could Happen; Girl Interrupted; Alex and Emma; My Best Friend's Girl; Southie; Squeeze; Session 9; The Last Hurrah; Prozac Nation; Harvard Man; Sorry Baby; Coma
 @bos-tv | m | Name a TV show set in or around Boston
 10: Cheers; Boston Legal; Rizzoli and Isles
 25: Fringe; Ally McBeal; St Elsewhere; Boston Public; The Practice; City on a Hill; Boston Blue
-45: Crossing Jordan; Dawson's Creek; Being Human; Leverage; Spenser For Hire; Defending Jacob; SMILF; The Handmaid's Tale=Handmaids Tale; Wings; Two Guys and a Girl; Wahlburgers; Sabrina the Teenage Witch
+45: Crossing Jordan; Dawson's Creek; Being Human; Leverage; Spenser For Hire; Defending Jacob; SMILF; The Handmaid's Tale=Handmaids Tale; Two Guys and a Girl; Wahlburgers; Sabrina the Teenage Witch
 70: Banacek; Falling Skies; Goodnight Beantown; Boston Common; Southie Rules; Boston Med; Boston's Finest; Salem; John Adams; Zoom; Fetch with Ruff Ruffman
-100: The Paper Chase; James at 15; Park Street Under=Park St Under; Beacon Hill; Gideon's Crossing; The Law and Harry McGraw; The Tortellis
+100: The Paper Chase; James at 15; Park Street Under=Park St Under; Beacon Hill; Gideon's Crossing; The Law and Harry McGraw
 @bos-band | m | Name a band or musician from the Boston area
 10: Aerosmith; Boston; Dropkick Murphys; New Edition; New Kids on the Block=NKOTB
-25: The Cars; Pixies; James Taylor; Donna Summer; Guster; Bobby Brown; Noah Kahan; Clairo; Dispatch
+25: The Cars; Pixies; James Taylor; Donna Summer; Guster; Bobby Brown; Clairo; Dispatch
 45: The Lemonheads; Passion Pit; J Geils Band=J. Geils Band; Godsmack; Staind; Converge; Mighty Mighty Bosstones; Tracy Chapman; Bell Biv DeVoe; Marky Mark=Marky Mark and the Funky Bunch; Extreme; Dinosaur Jr; State Radio; Amanda Palmer; Bia; Joyner Lucas; Cousin Stizz; Vundabar; Aimee Mann; Killswitch Engage; Rob Zombie=White Zombie; American Hi-Fi; Boys Like Girls; Juliana Hatfield; Karmin
 70: Morphine; Mission of Burma; Letters to Cleo; The Breeders; Throwing Muses; Dresden Dolls; Buffalo Tom; Jonathan Richman=The Modern Lovers; Galaxie 500; Til Tuesday; Gang Starr=Guru; Lake Street Dive; Speedy Ortiz; Four Year Strong; Belly; Sebadoh; Piebald; Bad Rabbits; Edo G=Ed OG; Oompa; Dutch Rebelle; Have Heart; American Nightmare; Street Dogs; Millyz; Krill; Pile; Ballroom Thieves; Horse Jumper of Love
-100: The Remains; Barry and the Remains; Human Sexual Response; The Neighborhoods; Gang Green; SS Decontrol=SSD; Jerry's Kids; Slapshot; DYS; The Real Kids; Willie Loco Alexander; Big Dipper; Swirlies; Helium; Karate; Christmas; The Lyres=Lyres; O Positive; Treat Her Right; The Del Fuegos=Del Fuegos; Roy Haynes; Tavares; Jordan Knight; Freddy Cannon; Orbit; Damone; Eli Paperboy Reed; Darlingside; The Shods
+100: Human Sexual Response; The Neighborhoods; Gang Green; SS Decontrol=SSD; Jerry's Kids; Slapshot; DYS; The Real Kids; Willie Loco Alexander; Big Dipper; Swirlies; Helium; Karate; Christmas; The Lyres=Lyres; O Positive; Treat Her Right; The Del Fuegos=Del Fuegos; Roy Haynes; Tavares; Jordan Knight; Freddy Cannon; Orbit; Damone; Eli Paperboy Reed; Darlingside; The Shods; The Remains=Barry and the Remains
 @bos-harbor-island | m | Name a Boston Harbor island
 10: Georges Island=Georges; Spectacle Island=Spectacle; Castle Island
 25: Long Island; Deer Island; Thompson Island=Thompson
@@ -154,14 +154,14 @@
 10: Boston Common=The Common; Public Garden; Esplanade=Charles River Esplanade
 25: Back Bay Fens=Fens=The Fens; Rose Kennedy Greenway=Greenway; Arnold Arboretum=Arboretum; Franklin Park; Seaport Common
 45: Jamaica Pond=Jamaica Pond Park; Castle Island; Christopher Columbus Park; Southwest Corridor=Southwest Corridor Park; Riverway; Olmsted Park; Millennium Park; Piers Park; Commonwealth Avenue Mall=Comm Ave Mall; Copley Square; Peters Park; McLaughlin Playground; Ringer Park
-70: Post Office Square=Norman B Leventhal Park; Paul Revere Mall=The Prado; Larz Anderson Park; Evans Way Park; Harambee Park; Ramler Park; Titus Sparrow Park; Joe Moakley Park=Moakley Park; Ronan Park; Malcolm X Park; Martin's Park=Martins Park; Langone Park; Stony Brook Reservation; Belle Isle Marsh; Fan Pier Park=Fan Pier; Thomas Park=Dorchester Heights
+70: Post Office Square=Norman B Leventhal Park; Paul Revere Mall=The Prado; Evans Way Park; Harambee Park; Ramler Park; Titus Sparrow Park; Joe Moakley Park=Moakley Park; Ronan Park; Malcolm X Park; Martin's Park=Martins Park; Langone Park; Stony Brook Reservation; Belle Isle Marsh; Fan Pier Park=Fan Pier; Thomas Park=Dorchester Heights
 100: Kelleher Rose Garden; Allandale Woods; Pope John Paul II Park; Bremen Street Park; LoPresti Park; Condor Street Urban Wild; Kevin Fitzgerald Park; Highland Park=Fort Hill; Sherrin Woods; Paul Dudley White Path; Statler Park; Tenean Beach; Symphony Community Park; Lawn on D
 @bos-museum | m | Name a museum in the Boston area
 10: Museum of Fine Arts=MFA; Museum of Science=MOS; Isabella Stewart Gardner Museum=Gardner Museum=Isabella Stewart Gardner; Boston Children's Museum=Childrens Museum
 25: Institute of Contemporary Art=ICA; Boston Tea Party Ships and Museum=Tea Party Museum; New England Aquarium=Aquarium; JFK Library=John F Kennedy Presidential Library
 45: Harvard Art Museums=Fogg Museum; MIT Museum; Harvard Museum of Natural History; Paul Revere House; USS Constitution Museum; Old State House; Peabody Essex Museum=PEM; Museum of Bad Art=MOBA; Museum of Ice Cream; Peabody Museum
 70: West End Museum; Museum of African American History=African Meeting House; Mapparium=Mary Baker Eddy Library; Edward M Kennedy Institute; The Sports Museum=Sports Museum; McMullen Museum; Nichols House Museum; Gibson House Museum=Gibson House; Otis House; deCordova; Salem Witch Museum; Commonwealth Museum; Rose Art Museum; Bunker Hill Museum
-100: Warren Anatomical Museum; Paul S Russell Museum=Russell Museum of Medical History; Vilna Shul; MassArt Art Museum=MAAM; Waterworks Museum=Metropolitan Waterworks Museum; National Center of Afro-American Artists=NCAAA; Loring Greenough House; Shirley-Eustis House; Museum of Modern Renaissance; Larz Anderson Auto Museum; Ether Dome; Carpenter Center; Concord Museum; Dorchester Shirley Museum
+100: Warren Anatomical Museum; Paul S Russell Museum=Russell Museum of Medical History; Vilna Shul; MassArt Art Museum=MAAM; Waterworks Museum=Metropolitan Waterworks Museum; National Center of Afro-American Artists=NCAAA; Loring Greenough House; Shirley-Eustis House; Museum of Modern Renaissance; Larz Anderson Auto Museum; Ether Dome; Carpenter Center; Concord Museum
 @bos-slang | m,o | Name a piece of Boston slang
 10: Wicked; Dunks; The T; Bubbler; Packie; Kid
 25: Masshole; Pissa=Wicked pissah=Pissah; Southie; Bang a uey=Uey=Bang a U-ey; Rotary; Jimmies; Frappe; Sox; Regular=Regular coffee
@@ -204,13 +204,13 @@
 45: Big Night Live; The Sinclair=Sinclair; Wang Theatre=Wang=Boch Center; Berklee Performance Center; Hatch Shell; Xfinity Center=Great Woods; Middle East=The Middle East; Wilbur=The Wilbur; Jordan Hall; Agganis Arena=Agganis; Crystal Ballroom
 70: Wally's Cafe=Wallys; O'Brien's Pub=O'Briens; Somerville Theatre; Shubert Theatre=Shubert; City Winery; Regattabar; Scullers=Scullers Jazz Club; Club Passim=Passim; Sonia; The Lizard Lounge=Lizard Lounge; Plough and Stars; Midway Cafe; Cantab Lounge=Cantab; The Burren=Burren; Emerson Colonial Theatre=Colonial; Deep Cuts; Warehouse XI; Arts at the Armory
 100: The Beehive=Beehive; Toad; The Lilypad=Lilypad; Bill's Bar; Dorchester Brewing; Tavern at the End of the World; Sally O'Brien's; The Jungle; Isabella Stewart Gardner Museum=Calderwood Hall; Strand Theatre; Hibernian Hall; Groton Hill; Tsai Performance Center; Shalin Liu Performance Center; Blackman Auditorium
-@bos-revolution | m | Name a person from the American Revolution with a Boston-area connection
+@bos-revolution | m,p | Name a person from the American Revolution with a Boston-area connection
 10: Paul Revere; Samuel Adams=Sam Adams; John Adams; John Hancock; George Washington; Benjamin Franklin=Ben Franklin
 25: Abigail Adams; Crispus Attucks; William Dawes; Joseph Warren=Dr Joseph Warren; James Otis=James Otis Jr
 45: Phillis Wheatley; Henry Knox; Thomas Gage; William Howe; Thomas Hutchinson; Israel Putnam; William Prescott; Mercy Otis Warren; Thomas Preston; Samuel Prescott; John Quincy Adams; Benedict Arnold
 70: Deborah Sampson; Josiah Quincy; Peter Salem; Salem Poor; John Parker; Robert Treat Paine; Artemas Ward; Margaret Gage; John Pitcairn; Francis Smith; Christopher Seider; Robert Newman; Elbridge Gerry; Benjamin Church; Henry Pelham; Hugh Percy; Prince Hall; John Burgoyne; Henry Clinton; Andrew Oliver
-100: Samuel Gray; James Caldwell; Samuel Maverick; Patrick Carr; Isaiah Thomas; Benjamin Edes; Ebenezer Mackintosh; Peter Faneuil; George Robert Twelves Hewes; John Mein; Ebenezer Richardson; Sarah Bradlee Fulton; John Glover; Rachel Revere; John Pulling; Thomas Melvill; Hugh Montgomery; Isaac Davis
-@bos-celebrity | m | Name a celebrity who was born or grew up in the Boston area
+100: Samuel Gray; James Caldwell; Samuel Maverick; Patrick Carr; Isaiah Thomas; Benjamin Edes; Ebenezer Mackintosh; George Robert Twelves Hewes; John Mein; Ebenezer Richardson; Sarah Bradlee Fulton; John Glover; Rachel Revere; John Pulling; Thomas Melvill; Hugh Montgomery; Isaac Davis
+@bos-celebrity | m,p | Name a celebrity who was born or grew up in the Boston area
 10: Mark Wahlberg; Ben Affleck; Matt Damon; Chris Evans; John F Kennedy=JFK; Conan O'Brien
 25: Donnie Wahlberg; John Krasinski; Steve Carell; Casey Affleck; Amy Poehler; Mindy Kaling; Uma Thurman; Leonard Nimoy; Benjamin Franklin=Ben Franklin; Bill Burr; Aly Raisman; BJ Novak; Bobby Brown; Donna Summer
 45: Dane Cook; Jay Leno; Denis Leary; Maria Menounos; Eliza Dushku; Jennifer Coolidge; Barbara Walters; James Spader; Edward Norton=Ed Norton; Edgar Allan Poe; Ralph Waldo Emerson; Sylvia Plath; Louis CK; Michael Bloomberg; Joe Rogan; Ayo Edebiri; Robert F Kennedy=RFK; Ted Kennedy; Rachel Dratch; Nancy Kerrigan; Steven Wright; Lenny Clarke; Julianne Nicholson; Taylor Schilling; Matt LeBlanc
@@ -219,9 +219,9 @@
 @bos-massachusetts-city | m | Name a city or town in Massachusetts other than Boston
 10: Cambridge; Worcester; Salem; Springfield; Somerville; Newton; Quincy; Lowell
 25: Brookline; Plymouth; Framingham; Amherst; Revere; Lexington; Concord; Medford; Malden; Waltham; Wellesley; Brockton; Provincetown; Gloucester; Lynn; New Bedford; Fall River; Falmouth
-45: Natick; Braintree; Needham; Dedham; Milton; Arlington; Belmont; Watertown; Burlington; Andover; North Andover; Haverhill; Lawrence; Marlborough; Hingham; Weymouth; Peabody; Beverly; Marblehead; Foxborough=Foxboro; Northampton; Pittsfield; Nantucket; Barnstable; Attleboro; Taunton; Everett; Chelsea; Woburn; Norwood; Lenox; Sudbury; Wayland; Chelmsford; Newburyport; Rockport; Hyannis; Sandwich; Duxbury; Holyoke; Chicopee; Melrose; Stoneham; Danvers; Saugus; Reading; Winchester; Weston; Canton; Sharon; Franklin; Hopkinton; Ashland; Acton; Westborough; Shrewsbury; Leominster; Fitchburg; Methuen
-70: Swampscott; Winthrop; Hull; Cohasset; Scituate; Marshfield; Rockland; Randolph; Stoughton; Easton; Mansfield; Walpole; Medfield; Dover; Sherborn; Holliston; Milford; Bellingham; Medway; Millis; Maynard; Stow; Harvard; Groton; Littleton; Westford; Billerica; Tewksbury; Wilmington; Dracut; Bedford; Lincoln; Carlisle; Ipswich; Essex; Hamilton; Wenham; Topsfield; Boxford; Georgetown; Rowley; Newbury; Amesbury; Salisbury; Nahant; Lynnfield; Wakefield; Middleton; Abington; Whitman; Hanson; Hanover; Norwell; Pembroke; Kingston; Bridgewater; Middleborough; Raynham; Wareham; Bourne; Mashpee; Yarmouth; Dennis; Harwich; Chatham; Orleans; Brewster; Eastham; Wellfleet; Truro; Edgartown; Oak Bluffs; Tisbury; Westwood; Southborough; Northborough; Grafton; Auburn; Gardner; Greenfield; Deerfield; Great Barrington; Stockbridge; North Adams; Williamstown; Sturbridge; Westfield; Agawam; Ludlow; Webster; Dudley; Southbridge
-100: Aquinnah=Gay Head; Chilmark; West Tisbury; Gosnold; Florida; Peru; Savoy; Monroe; Mount Washington; Tyringham; Otis; Sandisfield; New Marlborough; Alford; Egremont; Hancock; Windsor; Hinsdale; Washington; Becket; Middlefield; Worthington; Chesterfield; Cummington; Plainfield; Goshen; Hawley; Heath; Colrain; Leyden; Rowe; Charlemont; Buckland; Shelburne; Conway; Whately; Hatfield; Hadley; Leverett; Shutesbury; New Salem; Wendell; Orange; Athol; Royalston; Warwick; Petersham; Barre; Hubbardston; Oakham; Ware; Warren; Wales; Holland; Brimfield; Monson; Palmer; Belchertown; Granby; Tolland; Granville; Montgomery; Russell; Blandford; Chester; Huntington; Mendon; Upton; Douglas; Sutton; Uxbridge; Boxborough; Berlin; Bolton; Dunstable; Pepperell; Ashby; Townsend; Plympton; Halifax; Carver; Rochester; Marion; Mattapoisett; Freetown; Berkley; Dighton; Rehoboth; Seekonk; Swansea; Somerset; Westport; Acushnet; Fairhaven; Merrimac; Groveland; West Newbury; Manchester=Manchester by the Sea
+45: Natick; Braintree; Needham; Dedham; Milton; Arlington; Belmont; Watertown; Burlington; Andover; North Andover; Haverhill; Lawrence; Marlborough; Hingham; Weymouth; Peabody; Beverly; Marblehead; Foxborough=Foxboro; Northampton; Pittsfield; Nantucket; Barnstable; Attleboro; Taunton; Everett; Chelsea; Woburn; Norwood; Lenox; Sudbury; Wayland; Chelmsford; Newburyport; Rockport; Sandwich; Duxbury; Holyoke; Chicopee; Melrose; Stoneham; Danvers; Saugus; Reading; Winchester; Weston; Canton; Sharon; Franklin; Hopkinton; Ashland; Acton; Westborough; Shrewsbury; Leominster; Fitchburg; Methuen
+70: Swampscott; Winthrop; Hull; Cohasset; Scituate; Marshfield; Rockland; Randolph; Stoughton; Easton; Mansfield; Walpole; Medfield; Dover; Sherborn; Holliston; Milford; Bellingham; Medway; Millis; Maynard; Stow; Harvard; Groton; Littleton; Westford; Billerica; Tewksbury; Wilmington; Dracut; Bedford; Lincoln; Carlisle; Ipswich; Essex; Hamilton; Wenham; Topsfield; Boxford; Georgetown; Rowley; Newbury; Amesbury; Salisbury; Nahant; Lynnfield; Wakefield; Middleton; Abington; Whitman; Hanson; Hanover; Norwell; Pembroke; Kingston; Bridgewater; Middleborough; Raynham; Wareham; Bourne; Mashpee; Yarmouth; Dennis; Harwich; Chatham; Orleans; Brewster; Eastham; Wellfleet; Truro; Edgartown; Oak Bluffs; Tisbury; Westwood; Southborough; Northborough; Grafton; Auburn; Gardner; Greenfield; Deerfield; Great Barrington; Stockbridge; North Adams; Williamstown; Sturbridge; Westfield; Agawam; Ludlow; Webster; Dudley; Southbridge; Dartmouth; North Attleborough; West Springfield; Hudson; Holden; Norton; South Hadley; East Longmeadow; Northbridge; Easthampton; Longmeadow; North Reading; Clinton; Wilbraham; East Bridgewater; Millbury; Oxford; Charlton; Tyngsborough; Wrentham; Spencer; Lunenburg; Norfolk; Lakeville; Holbrook; Leicester; Winchendon; Plainville; Southwick; Blackstone; Rutland; Montague; Ayer; Lancaster
+100: Aquinnah=Gay Head; Chilmark; West Tisbury; Gosnold; Florida; Peru; Savoy; Monroe; Mount Washington; Tyringham; Otis; Sandisfield; New Marlborough; Alford; Egremont; Hancock; Windsor; Hinsdale; Washington; Becket; Middlefield; Worthington; Chesterfield; Cummington; Plainfield; Goshen; Hawley; Heath; Colrain; Leyden; Rowe; Charlemont; Buckland; Shelburne; Conway; Whately; Hatfield; Hadley; Leverett; Shutesbury; New Salem; Wendell; Orange; Athol; Royalston; Warwick; Petersham; Barre; Hubbardston; Oakham; Ware; Warren; Wales; Holland; Brimfield; Monson; Palmer; Belchertown; Granby; Tolland; Granville; Montgomery; Russell; Blandford; Chester; Huntington; Mendon; Upton; Douglas; Sutton; Uxbridge; Boxborough; Berlin; Bolton; Dunstable; Pepperell; Ashby; Townsend; Plympton; Halifax; Carver; Rochester; Marion; Mattapoisett; Freetown; Berkley; Dighton; Rehoboth; Seekonk; Swansea; Somerset; Westport; Acushnet; Fairhaven; Merrimac; Groveland; West Newbury; Manchester=Manchester by the Sea; Westminster; Adams; Templeton; Sterling; West Boylston; West Bridgewater; Shirley; Dalton; Ashburnham; Southampton; Hopedale; Lee; Paxton; Hampden; Boylston; Avon; North Brookfield; West Brookfield; Sunderland; Princeton; Brookfield; Sheffield; Cheshire; Millville; Lanesborough; Northfield; Hardwick; Williamsburg; East Brookfield; Bernardston; Phillipston; Ashfield; Erving; Clarksburg; Westhampton; Gill; Richmond; West Stockbridge; Pelham; Monterey; New Braintree; New Ashford
 @bos-cape-town | m | Name one of the 15 towns on Cape Cod
 10: Provincetown=Ptown; Falmouth; Barnstable
 25: Chatham; Sandwich; Wellfleet; Dennis
@@ -234,18 +234,18 @@
 45: MCPHS=Mass College of Pharmacy; New England Conservatory=NEC; Bunker Hill Community College=Bunker Hill; Fisher College=Fisher; Roxbury Community College=RCC
 70: Benjamin Franklin Cummings=Ben Franklin=Franklin Cummings Tech; Boston Architectural College=BAC; New England Law
 100: North Bennet Street School; Sattler College=Sattler; Urban College of Boston=Urban College; Saint John's Seminary=St Johns Seminary; New England College of Optometry=NECO; Cambridge College; MGH Institute=Mass General Brigham University of Health Professions
-@bos-metro-college | m | Name a college in Massachusetts that isn't in the city of Boston
+@bos-metro-college | m,v | Name a college in Massachusetts that isn't in the city of Boston
 10: Harvard; MIT; Tufts; Boston College=BC; UMass Amherst=UMass
 25: Brandeis; Wellesley; Bentley; Babson; Amherst College=Amherst; Williams; Smith; WPI=Worcester Polytechnic; Holy Cross; Lesley
-45: Clark; UMass Lowell; UMass Dartmouth; Merrimack; Endicott; Bridgewater State; Salem State; Framingham State; Mount Holyoke; Curry; Stonehill; Assumption; Springfield College; Olin; Westfield State; Hampshire; Lasell; Regis
-70: Gordon; Wheaton; Worcester State; Fitchburg State; Western New England; Dean; Nichols; Elms; MCLA; Massachusetts Maritime Academy=Mass Maritime; American International College=AIC; Eastern Nazarene; Bristol Community College; Quincy College; Bay Path; Anna Maria
-100: Hult; Simon's Rock=Bard College at Simons Rock; Hellenic College Holy Cross=Hellenic; Montserrat; Berkshire Community College; Cape Cod Community College; Quinsigamond; North Shore Community College; Longy=Longy School of Music; Massasoit; MassBay; Greenfield Community College; Holyoke Community College; Laboure; William James College; Middlesex Community College
-@bos-hospital | m | Name a hospital in Boston
+45: Clark; UMass Lowell; UMass Dartmouth; Merrimack; Endicott; Bridgewater State; Salem State; Framingham State; Mount Holyoke; Curry; Stonehill; Assumption; Springfield College; Olin; Westfield State; Lasell; Regis
+70: Gordon; Wheaton; Worcester State; Fitchburg State; Western New England; Dean; Nichols; Elms; MCLA; Massachusetts Maritime Academy=Mass Maritime; American International College=AIC; Bristol Community College; Quincy College; Bay Path
+100: Hult; Hellenic College Holy Cross=Hellenic; Montserrat; Berkshire Community College; Cape Cod Community College; Quinsigamond; North Shore Community College; Longy=Longy School of Music; Massasoit; MassBay; Greenfield Community College; Holyoke Community College; Laboure; William James College; Middlesex Community College
+@bos-hospital | m,v | Name a hospital in Boston
 10: Mass General=MGH=Massachusetts General Hospital; Boston Children's=Boston Childrens Hospital; Brigham and Women's=Brigham=Brigham and Womens
 25: Beth Israel=BIDMC=Beth Israel Deaconess; Tufts Medical Center=Tufts; Boston Medical Center=BMC; Dana-Farber
 45: New England Baptist; Mass Eye and Ear; Shriners=Shriners Hospital; St Elizabeth's=St Elizabeths
 70: Faulkner=Brigham and Women's Faulkner; Spaulding; VA Hospital=VA Boston; Franciscan Children's=Franciscan
-100: Arbour; Lemuel Shattuck=Shattuck; Hebrew Rehabilitation Center=Hebrew Rehab; Carney
+100: Arbour; Lemuel Shattuck=Shattuck; Hebrew Rehabilitation Center=Hebrew Rehab
 @bos-bridge-tunnel | m | Name a bridge or tunnel in the Boston area
 10: Zakim=Zakim Bridge; Tobin=Tobin Bridge; Ted Williams Tunnel=Ted Williams; Mass Ave Bridge=Harvard Bridge=Massachusetts Avenue Bridge
 25: Longfellow=Longfellow Bridge; Sumner Tunnel=Sumner; Callahan Tunnel=Callahan; BU Bridge; O'Neill Tunnel=Tip O'Neill Tunnel=Big Dig
@@ -255,7 +255,7 @@
 @bos-tallest | m | Name a skyscraper or landmark building in Boston
 10: Prudential Tower=Prudential=The Pru; John Hancock Tower=Hancock Tower=200 Clarendon; City Hall=Boston City Hall; Custom House Tower=Custom House
 25: Millennium Tower; Trinity Church; Boston Public Library=BPL; State House; Four Seasons=One Dalton; Faneuil Hall; TD Garden; South Station Tower=South Station
-45: Old John Hancock Building=Berkeley Building; Federal Reserve Bank=Fed; Winthrop Center; International Place=One International Place; One Financial Center; State Street Bank Building=One Lincoln; Symphony Hall; Old State House; Boston Opera House; One Post Office Square; Fenway Park
+45: Old John Hancock Building=Berkeley Building; Federal Reserve Bank=Fed; Winthrop Center; International Place=One International Place; One Financial Center; Symphony Hall; Old State House; Boston Opera House; One Post Office Square; Fenway Park; State Street Bank Building=225 Franklin; One Lincoln=State Street Financial Center
 70: 111 Huntington=R2-D2 building; Hub50House=Hub on Causeway; Exchange Place; 100 Federal=Pregnant Building; Rowes Wharf; 60 State Street; One Boston Place; Avalon North Station; Flour and Grain Exchange; Ames Building; Marriott Long Wharf; Cutler Majestic; Liberty Hotel=Charles Street Jail; Christian Science Center=Mother Church
 100: Batterymarch Building; McCormack Building; 28 State Street; Saltonstall Building; Hurley Building; Lindemann Center; Park Plaza Castle=The Castle; Cyclorama; Ayer Mansion; Exeter Street Theatre; Winthrop Building; Skinny House
 @bos-statue | m | Name a statue or public artwork in the Boston area
@@ -264,7 +264,7 @@
 45: Teammates; Samuel Adams=Sam Adams; Edgar Allan Poe=Poe; Holocaust Memorial=New England Holocaust Memorial; Boston Irish Famine Memorial=Irish Famine Memorial; Cy Young; Doug Flutie; Boston Women's Memorial=Womens Memorial; JFK=John F Kennedy; Kevin White; Tortoise and Hare=Tortoise and the Hare; Marathon memorial=Boston Marathon memorial
 70: Arthur Fiedler=Fiedler head; Leif Erikson=Leif Eriksson; Harriet Tubman=Step on Board; James Michael Curley=Curley; Alexander Hamilton; Boy and Bird; Ether Monument=Good Samaritan; Christopher Columbus; John Endecott; William Lloyd Garrison; Appeal to the Great Spirit; Mary Dyer; Anne Hutchinson; Night and Day=Baby heads=Giant baby heads; Quest Eternal; Phillis Wheatley; Abigail Adams; Lucy Stone; Carl Yastrzemski=Yaz
 100: Samuel Eliot Morison; Domingo Sarmiento; Patrick Collins; Edward Everett Hale; Charles Sumner; Wendell Phillips; Tadeusz Kosciuszko; Maurice Tobin; Eternal Presence; Asarotos; Hopscotch=City Carpet; Donkey; Thomas Cass; David Walsh; Founders Memorial; Brewer Fountain
-@bos-author | m | Name a writer with ties to Boston or Massachusetts
+@bos-author | m,p | Name a writer with ties to Boston or Massachusetts
 10: Edgar Allan Poe; Louisa May Alcott; Ralph Waldo Emerson; Henry David Thoreau; Emily Dickinson; Dr Seuss=Theodor Geisel
 25: Nathaniel Hawthorne; Henry Wadsworth Longfellow=Longfellow; Sylvia Plath; Robert Frost; Dennis Lehane; Jack Kerouac; Margaret Atwood; Robert McCloskey
 45: Herman Melville; Celeste Ng; Phillis Wheatley; EE Cummings; Anne Sexton; Jhumpa Lahiri; John Updike; Anita Diamant; Tom Perrotta; Elizabeth Bishop; David Foster Wallace; Henry James; Eric Carle; Edith Wharton; Atul Gawande; Lois Lowry; Tracy Kidder; Mary Oliver; William Cullen Bryant; Robert B Parker; Jodi Picoult; Kahlil Gibran
@@ -272,9 +272,9 @@
 100: Margaret Fuller; Horatio Alger; Bronson Alcott; James Russell Lowell; William Dean Howells; Stanley Kunitz; John P Marquand; Robert Pinsky; Edwin O'Connor; Dorothy West; Pauline Hopkins; Esther Forbes; Anne Bradstreet; Harriet Prescott Spofford; Sven Birkerts; Lydia Maria Child; Sarah Orne Jewett; Sue Miller; Edward Bellamy; Jack Gantos; HA Rey=Margret Rey; Lucy Larcom; Gish Jen
 @bos-company | m | Name a company or brand founded in Massachusetts
 10: Dunkin=Dunkin Donuts; New Balance; Wayfair; Gillette; Samuel Adams=Sam Adams=Boston Beer Company
-25: Reebok; Staples; Converse; Moderna; Bose; TripAdvisor; Facebook; iRobot; TJ Maxx=TJX; HubSpot; Boston Dynamics; Polaroid
-45: BJ's Wholesale=BJs; Raytheon; DraftKings; Ocean Spray; Yankee Candle; Marshalls; Friendly's=Friendlys; Legal Sea Foods; Smith and Wesson; Liberty Mutual; Biogen; Parker Brothers; Milton Bradley; Fidelity; Stop and Shop; Zipcar; Life is Good; Toast; Dropbox; Whoop; Keurig; Welch's=Welchs; Houghton Mifflin; Market Basket; State Street; Stride Rite; Boston Market=Boston Chicken; b.good=B Good; Au Bon Pain
-70: Akamai; Digital Equipment Corporation=DEC; EMC; Wang Laboratories; Necco; Boston Whaler; Harmonix; Lycos; Gorton's=Gortons; Cabot Corporation; HomeGoods; Hood; King Arthur=King Arthur Flour; Filene's; Jordan Marsh; Titleist=Acushnet; Indian Motorcycle; Bertucci's; Papa Gino's=Papa Ginos; D'Angelo=DAngelo; Honey Dew=Honey Dew Donuts; Bolt Beranek and Newman=BBN; Analog Devices; Genzyme; Vertex; Thermo Electron=Thermo Fisher; Klaviyo; Nantucket Nectars; Carbonite; Kayak; LoJack; Lotus=Lotus Software; CVS; Table Talk Pies=Table Talk; Drift; Rapid7; Tatte; Ames; United Fruit Company=Chiquita; Tupperware; Zildjian; Clover=Clover Food Lab
+25: Staples; Converse; Moderna; Bose; TripAdvisor; Facebook; iRobot; TJ Maxx=TJX; HubSpot; Boston Dynamics; Polaroid
+45: BJ's Wholesale=BJs; Raytheon; DraftKings; Ocean Spray; Yankee Candle; Marshalls; Friendly's=Friendlys; Legal Sea Foods; Smith and Wesson; Liberty Mutual; Parker Brothers; Milton Bradley; Fidelity; Stop and Shop; Zipcar; Life is Good; Toast; Dropbox; Whoop; Keurig; Houghton Mifflin; Market Basket; State Street; Stride Rite; Boston Market=Boston Chicken; b.good=B Good; Au Bon Pain
+70: Akamai; Digital Equipment Corporation=DEC; EMC; Wang Laboratories; Necco; Boston Whaler; Harmonix; Gorton's=Gortons; Cabot Corporation; HomeGoods; Hood; King Arthur=King Arthur Flour; Filene's; Jordan Marsh; Titleist=Acushnet; Indian Motorcycle; Bertucci's; Papa Gino's=Papa Ginos; D'Angelo=DAngelo; Honey Dew=Honey Dew Donuts; Bolt Beranek and Newman=BBN; Analog Devices; Genzyme; Vertex; Thermo Electron=Thermo Fisher; Klaviyo; Nantucket Nectars; Carbonite; Kayak; LoJack; Lotus=Lotus Software; CVS; Table Talk Pies=Table Talk; Drift; Rapid7; Tatte; Ames; United Fruit Company=Chiquita; Tupperware; Zildjian; Clover=Clover Food Lab
 100: Schrafft's=Schraffts; Dennison; Infocom; Looking Glass Studios; Irrational Games; Prime Computer; Data General; Thinking Machines; Simplex; Durgin-Park; Crane=Crane Paper; Fluff=Durkee-Mower; Lionbridge; Alden=Alden Shoes; Bay State Milling; Jordan's Furniture=Jordans; Hebert Candies; Polar Beverages=Polar; Wyman-Gordon; Chase and Sanborn; Building 19; Simpson Spring
 @bos-ma-invention | m | Name something invented or first done in Massachusetts
 10: Basketball; Telephone; Volleyball; World Series=First World Series; Subway=First American subway; Chocolate chip cookie
@@ -289,10 +289,10 @@
 70: Black Mountain; King Pine; Crotched=Crotched Mountain; Butternut; Magic Mountain=Magic; Middlebury Snowbowl; Bousquet; Mohawk Mountain=Mohawk; Tenney; Catamount; Ski Ward; Mount Southington; Bradford=Ski Bradford; Camden Snow Bowl; Otis Ridge; Dartmouth Skiway; McIntyre; Whaleback
 100: Suicide Six=Saskadena Six; Yawgoo Valley=Yawgoo; Powder Ridge; Mount Abram; Big Rock; Lost Valley; Ski Sundown; Titcomb; Big Moose; Black Mountain of Maine; Cochran's=Cochrans; Granite Gorge; Quoggy Jo; Arrowhead; Mount Jefferson; Blandford
 @bos-beach | m | Name a beach in Massachusetts
-10: Revere Beach; Nantasket; Carson Beach; Crane Beach; Cape Cod National Seashore=Nauset Beach
-25: M Street Beach; Good Harbor; Singing Beach; Coast Guard Beach; Wollaston Beach; Race Point; Constitution Beach; Mayflower Beach
+10: Revere Beach; Nantasket; Carson Beach; Crane Beach; Cape Cod National Seashore
+25: M Street Beach; Good Harbor; Singing Beach; Coast Guard Beach; Wollaston Beach; Race Point; Constitution Beach; Mayflower Beach; Nauset Beach=Nauset
 45: Craigville Beach; Wingaersheek; Horseneck; Plum Island; Old Silver Beach; Marconi Beach; Nahant Beach; Malibu Beach; Nobska Beach; Herring Cove; Surfside; Salisbury Beach; Duxbury Beach; South Beach; Lighthouse Beach; Pleasure Bay; Skaket; Katama; Cisco
-70: Devereux Beach; Tenean; Head of the Meadow; Cahoon Hollow; White Horse Beach; Cavendish; Kalmus; Lynch Park; Humarock; Winthrop Beach; Halibut Point; Long Beach; Menemsha; Ballston Beach; White Crest; Newcomb Hollow; Joseph Sylvia State Beach=Jaws Beach; Cold Storage; Longnook; West Dennis; Fisherman's Beach; Peggotty Beach; Corporation Beach
+70: Devereux Beach; Tenean; Head of the Meadow; Cahoon Hollow; White Horse Beach; Kalmus; Lynch Park; Humarock; Winthrop Beach; Halibut Point; Long Beach; Menemsha; Ballston Beach; White Crest; Newcomb Hollow; Joseph Sylvia State Beach=Jaws Beach; Cold Storage; Longnook; West Dennis; Fisherman's Beach; Peggotty Beach; Corporation Beach
 100: Savin Hill Beach; Pavilion Beach; Dionis; Madaket; Lucy Vincent; Philbin; Lobsterville; Dead Neck; Half Moon Beach; Niles Beach; Black Rock Beach; Yirrell Beach; Rexhame; Mink's; Great Island; Chapin Memorial; Bass River; Jetties; Demarest Lloyd; Town Neck; Sagamore Beach; Scusset; Priscilla Beach
 @bos-green-e | m | Name a stop on the E Branch of the Green Line
 10: Northeastern University=Northeastern; Museum of Fine Arts=MFA; Prudential; Copley; Park Street=Park; Heath Street=Heath
@@ -324,7 +324,7 @@
 45: Bare trees; Holiday lights=Lights on the Common; T delays=Late T=Delayed T; Frozen Charles River=Frozen river; Icicles; Sledding=Sleds; Hot chocolate; Hockey=Beanpot; Nor'easter; Black ice; Potholes; Snow emergency=Parking ban; Darkness at 4pm=Early sunset; Frozen ducks=Ducks; Shorts=Guy in shorts; Heaters; First Night=New Year's Eve fireworks; Polar plunge; Snowball fight; Ski racks
 70: Puffer jacket=Puffer; Salt stains; Sad pile of snow in a parking lot=Snow pile; Snow farm; Folding chair=Chair; Traffic cone; Ice scraper; Wreaths; Enchant=Snowport=Holiday market; Frozen harbor; L Street Brownies; Turkey; Window display; Nutcracker=The Nutcracker; Long Underwear; Red Sox Truck Day=Truck Day; Tracks in the snow=Footprints; Steam; Seagulls; Menorah; Cross-country skiers=Skis; Cancelled flights
 100: Yaktrax; Snow curling=Curling; Nova Scotia tree; Roof rake; Hand warmers; Ironing board space saver=Ironing board; Ducklings in scarves; Igloos; Neck gaiter; Heating bill; Ice dam=Ice dams; Shovel theft; Frozen bubbles
-@bos-mayor | m | Name a mayor of Boston, past or present
+@bos-mayor | m,p | Name a mayor of Boston, past or present
 10: Michelle Wu=Wu; Marty Walsh=Walsh; Thomas Menino=Tom Menino=Menino
 25: Kim Janey=Janey; Ray Flynn=Raymond Flynn; James Michael Curley=Curley; Kevin White
 45: John F Fitzgerald=Honey Fitz=John Fitzgerald; Josiah Quincy
@@ -336,16 +336,17 @@
 45: Eunice Kennedy Shriver=Eunice Shriver; Rosemary Kennedy; Maria Shriver; Joe Kennedy III; Ethel Kennedy; Patrick Kennedy; Jack Schlossberg; Carolyn Bessette Kennedy=Carolyn Bessette
 70: Sargent Shriver; Kathleen Kennedy=Kick Kennedy; Jean Kennedy Smith; Patricia Kennedy Lawford=Pat Lawford; Peter Lawford; Kathleen Kennedy Townsend; Kerry Kennedy; Rory Kennedy; Joan Kennedy; Katherine Schwarzenegger; Patrick Schwarzenegger; Cheryl Hines; Andrew Cuomo; Tatiana Schlossberg
 100: Edwin Schlossberg; Mark Shriver; Tim Shriver=Timothy Shriver; Anthony Shriver; Bobby Shriver; Stephen Smith; William Kennedy Smith; Victoria Reggie Kennedy=Vicki Kennedy; Rose Schlossberg; Chris Pratt; Michael Kennedy; David Kennedy; Honey Fitz
-@bos-ma-president | m | Name a US president or first lady born in Massachusetts
-10: John F Kennedy=JFK; John Adams
-25: John Quincy Adams=JQA; Abigail Adams
-70: George HW Bush=George Bush Sr=Bush Sr
-100: Anna Harrison
+@bos-ma-president | m,p | Name a US president or first lady born in Massachusetts
+10: John F Kennedy=JFK
+25: John Adams
+45: John Quincy Adams=JQA
+70: Abigail Adams
+100: George HW Bush=George Bush Sr=Bush Sr
 @bos-wahlberg-damon-affleck | m | Name a movie with Matt Damon, Ben Affleck or Mark Wahlberg in it
 10: Good Will Hunting; The Departed; Ted; The Martian; The Town; Batman v Superman; Argo; Gone Girl
 25: Ocean's Eleven=Oceans 11; Bourne Identity=The Bourne Identity; Armageddon; Transformers Age of Extinction; The Fighter; Boogie Nights; Pearl Harbor; Saving Private Ryan; Interstellar; Daddy's Home; Oppenheimer; Air; The Italian Job; Justice League; The Odyssey
 45: The Talented Mr Ripley; Lone Survivor; The Other Guys; Uncharted; Daredevil; Ford v Ferrari; Patriots Day; Dogma; We Bought a Zoo; The Happening; Chasing Amy; Four Brothers; Shooter; Invincible; The Accountant; Dazed and Confused; Elysium; True Grit; Mallrats; Deepwater Horizon; The Bourne Ultimatum; The Bourne Supremacy; Jason Bourne; Ted 2; Pain and Gain; Gigli; Thor Ragnarok; Shakespeare in Love; Invictus; The Great Wall; The Last Duel; Planet of the Apes; Contagion; Ocean's Twelve; Ocean's Thirteen
-70: Rounders; Hollywoodland; School Ties; The Way Back; Live by Night; The Informant=The Informant!; The Good Shepherd; Syriana; Fear; Three Kings; The Perfect Storm; The Basketball Diaries; I Heart Huckabees; Max Payne; The Lovely Bones; Date Night; Contraband; Downsizing; Stillwater; Green Zone; The Adjustment Bureau; Hereafter; The Rainmaker; Dogma 2=Jay and Silent Bob Strike Back; Paycheck; Jersey Girl; Triple Frontier; Deep Water; Spenser Confidential; Father Stu; The Instigators; Suburbicon; Changing Lanes; Reindeer Games; The Sum of All Fears; The Monuments Men; EuroTrip; 2 Guns=Two Guns; Instant Family; Mile 22; The Gambler
+70: Rounders; Hollywoodland; School Ties; The Way Back; Live by Night; The Informant=The Informant!; The Good Shepherd; Syriana; Fear; Three Kings; The Perfect Storm; The Basketball Diaries; I Heart Huckabees; Max Payne; The Lovely Bones; Date Night; Contraband; Downsizing; Stillwater; Green Zone; The Adjustment Bureau; Hereafter; The Rainmaker; Jay and Silent Bob Strike Back; Paycheck; Jersey Girl; Triple Frontier; Deep Water; Spenser Confidential; Father Stu; The Instigators; Suburbicon; Changing Lanes; Reindeer Games; The Sum of All Fears; The Monuments Men; EuroTrip; 2 Guns=Two Guns; Instant Family; Mile 22; The Gambler
 100: Gerry; Stuck on You; All the Pretty Horses; The Legend of Bagger Vance; Courage Under Fire; Mystic Pizza; Bounce; Boiler Room; Forces of Nature; 200 Cigarettes; Phantoms; Going All the Way; Surviving Christmas; Renaissance Man; The Big Hit; The Corruptor; The Yards; Rock Star; The Truth About Charlie; We Own the Night; To the Wonder; Runner Runner; Extract; The Company Men; The Tender Bar; Margaret; Behind the Candelabra; The Zero Theorem; Joe Bell; Infinite; Hypnotic; The Brothers Grimm; Traveller
 @bos-emerald-necklace | m | Name one of the parks or parkways in the Emerald Necklace
 10: Boston Common; Public Garden; Jamaica Pond=Jamaica Pond Park

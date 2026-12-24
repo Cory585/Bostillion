@@ -1,12 +1,13 @@
 [
  {
   "id": "bos-neighborhood",
-  "text": "Name an official Boston neighborhood",
+  "text": "Name a Boston neighborhood",
   "category": "boston",
   "status": "draft",
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Back Bay",
@@ -36,6 +37,13 @@
    {
     "answer": "Beacon Hill",
     "aliases": [],
+    "points": 10
+   },
+   {
+    "answer": "Seaport",
+    "aliases": [
+     "Seaport District"
+    ],
     "points": 10
    },
    {
@@ -150,6 +158,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Ruggles",
@@ -271,6 +280,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Harvard",
@@ -402,6 +412,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Airport",
@@ -475,6 +486,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Fenway",
@@ -553,6 +565,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Harvard",
@@ -666,6 +679,11 @@
     "points": 70
    },
    {
+    "answer": "Lechmere",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Packard's Corner",
     "aliases": [
      "Packards Corner"
@@ -697,6 +715,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Aquarium",
@@ -753,6 +772,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Paul Revere House",
@@ -868,6 +888,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Quack",
@@ -919,6 +940,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Arlington",
@@ -970,6 +992,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boston",
@@ -1021,6 +1044,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Celtics",
@@ -1114,6 +1138,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Jayson Tatum",
@@ -1613,6 +1638,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "David Ortiz",
@@ -2168,11 +2194,6 @@
     "points": 100
    },
    {
-    "answer": "Hoyt Wilhelm",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Gabe Kapler",
     "aliases": [],
     "points": 100
@@ -2232,6 +2253,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Patrice Bergeron",
@@ -2640,6 +2662,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Tom Brady",
@@ -3188,6 +3211,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "2024",
@@ -3289,6 +3313,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "2004",
@@ -3345,6 +3370,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Iced coffee",
@@ -3700,6 +3726,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Clam chowder",
@@ -3895,13 +3922,6 @@
     "points": 70
    },
    {
-    "answer": "Chop suey sandwich",
-    "aliases": [
-     "American chop suey"
-    ],
-    "points": 70
-   },
-   {
     "answer": "Marshmallow fluff",
     "aliases": [
      "Fluff"
@@ -3941,6 +3961,11 @@
     "points": 70
    },
    {
+    "answer": "American chop suey",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Joe Froggers",
     "aliases": [
      "Joe Frogger"
@@ -3975,13 +4000,6 @@
     "points": 100
    },
    {
-    "answer": "Grape-Nut ice cream",
-    "aliases": [
-     "Grapenut pudding"
-    ],
-    "points": 100
-   },
-   {
     "answer": "Salt water taffy",
     "aliases": [],
     "points": 100
@@ -4012,6 +4030,23 @@
     "answer": "Bluefish pate",
     "aliases": [],
     "points": 100
+   },
+   {
+    "answer": "Chop suey sandwich",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Grape-Nut ice cream",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Grapenut pudding",
+    "aliases": [
+     "Grape-Nut custard"
+    ],
+    "points": 100
    }
   ]
  },
@@ -4023,6 +4058,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Good Will Hunting",
@@ -4127,13 +4163,6 @@
     "points": 45
    },
    {
-    "answer": "Ghostbusters",
-    "aliases": [
-     "Ghostbusters 2016"
-    ],
-    "points": 45
-   },
-   {
     "answer": "The Equalizer",
     "aliases": [],
     "points": 45
@@ -4216,13 +4245,6 @@
    {
     "answer": "School Ties",
     "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Paul Blart Mall Cop",
-    "aliases": [
-     "Mall Cop"
-    ],
     "points": 70
    },
    {
@@ -4419,6 +4441,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Cheers",
@@ -4510,11 +4533,6 @@
     "aliases": [
      "Handmaids Tale"
     ],
-    "points": 45
-   },
-   {
-    "answer": "Wings",
-    "aliases": [],
     "points": 45
    },
    {
@@ -4618,11 +4636,6 @@
     "answer": "The Law and Harry McGraw",
     "aliases": [],
     "points": 100
-   },
-   {
-    "answer": "The Tortellis",
-    "aliases": [],
-    "points": 100
    }
   ]
  },
@@ -4634,6 +4647,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Aerosmith",
@@ -4689,11 +4703,6 @@
    },
    {
     "answer": "Bobby Brown",
-    "aliases": [],
-    "points": 25
-   },
-   {
-    "answer": "Noah Kahan",
     "aliases": [],
     "points": 25
    },
@@ -4990,16 +4999,6 @@
     "points": 70
    },
    {
-    "answer": "The Remains",
-    "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Barry and the Remains",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Human Sexual Response",
     "aliases": [],
     "points": 100
@@ -5139,6 +5138,13 @@
     "answer": "The Shods",
     "aliases": [],
     "points": 100
+   },
+   {
+    "answer": "The Remains",
+    "aliases": [
+     "Barry and the Remains"
+    ],
+    "points": 100
    }
   ]
  },
@@ -5150,6 +5156,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Georges Island",
@@ -5333,6 +5340,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Cambridge",
@@ -5419,6 +5427,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Charles River",
@@ -5617,6 +5626,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boston Common",
@@ -5752,11 +5762,6 @@
     "aliases": [
      "The Prado"
     ],
-    "points": 70
-   },
-   {
-    "answer": "Larz Anderson Park",
-    "aliases": [],
     "points": 70
    },
    {
@@ -5914,6 +5919,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Museum of Fine Arts",
@@ -6178,11 +6184,6 @@
     "answer": "Concord Museum",
     "aliases": [],
     "points": 100
-   },
-   {
-    "answer": "Dorchester Shirley Museum",
-    "aliases": [],
-    "points": 100
    }
   ]
  },
@@ -6194,6 +6195,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Wicked",
@@ -6591,6 +6593,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Car",
@@ -7049,6 +7052,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Walk the Freedom Trail",
@@ -7386,6 +7390,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "A cop",
@@ -7695,6 +7700,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Truck",
@@ -8018,6 +8024,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Green Monster",
@@ -8388,6 +8395,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "TD Garden",
@@ -8731,6 +8739,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Paul Revere",
@@ -8991,11 +9000,6 @@
     "points": 100
    },
    {
-    "answer": "Peter Faneuil",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "George Robert Twelves Hewes",
     "aliases": [],
     "points": 100
@@ -9055,6 +9059,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Mark Wahlberg",
@@ -9484,6 +9489,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Cambridge",
@@ -9794,11 +9800,6 @@
    },
    {
     "answer": "Rockport",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Hyannis",
     "aliases": [],
     "points": 45
    },
@@ -10373,6 +10374,176 @@
     "points": 70
    },
    {
+    "answer": "Dartmouth",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "North Attleborough",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "West Springfield",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Hudson",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Holden",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Norton",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "South Hadley",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "East Longmeadow",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Northbridge",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Easthampton",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Longmeadow",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "North Reading",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Clinton",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Wilbraham",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "East Bridgewater",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Millbury",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Oxford",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Charlton",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Tyngsborough",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Wrentham",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Spencer",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Lunenburg",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Norfolk",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Lakeville",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Holbrook",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Leicester",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Winchendon",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Plainville",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Southwick",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Blackstone",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Rutland",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Montague",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Ayer",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "answer": "Lancaster",
+    "aliases": [],
+    "points": 70
+   },
+   {
     "answer": "Aquinnah",
     "aliases": [
      "Gay Head"
@@ -10865,6 +11036,216 @@
      "Manchester by the Sea"
     ],
     "points": 100
+   },
+   {
+    "answer": "Westminster",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Adams",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Templeton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Sterling",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "West Boylston",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "West Bridgewater",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Shirley",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Dalton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Ashburnham",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Southampton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Hopedale",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Lee",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Paxton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Hampden",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Boylston",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Avon",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "North Brookfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "West Brookfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Sunderland",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Princeton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Brookfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Sheffield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Cheshire",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Millville",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Lanesborough",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Northfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Hardwick",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Williamsburg",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "East Brookfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Bernardston",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Phillipston",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Ashfield",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Erving",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Clarksburg",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Westhampton",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Gill",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Richmond",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "West Stockbridge",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Pelham",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Monterey",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "New Braintree",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "New Ashford",
+    "aliases": [],
+    "points": 100
    }
   ]
  },
@@ -10876,6 +11257,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Provincetown",
@@ -10964,6 +11346,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boston University",
@@ -11130,8 +11513,9 @@
   "category": "boston",
   "status": "draft",
   "basis": "memory",
-  "volatile": false,
+  "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Harvard",
@@ -11292,11 +11676,6 @@
     "points": 45
    },
    {
-    "answer": "Hampshire",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Lasell",
     "aliases": [],
     "points": 45
@@ -11366,11 +11745,6 @@
     "points": 70
    },
    {
-    "answer": "Eastern Nazarene",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Bristol Community College",
     "aliases": [],
     "points": 70
@@ -11386,20 +11760,8 @@
     "points": 70
    },
    {
-    "answer": "Anna Maria",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Hult",
     "aliases": [],
-    "points": 100
-   },
-   {
-    "answer": "Simon's Rock",
-    "aliases": [
-     "Bard College at Simons Rock"
-    ],
     "points": 100
    },
    {
@@ -11484,8 +11846,9 @@
   "category": "boston",
   "status": "draft",
   "basis": "memory",
-  "volatile": false,
+  "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Mass General",
@@ -11605,11 +11968,6 @@
      "Hebrew Rehab"
     ],
     "points": 100
-   },
-   {
-    "answer": "Carney",
-    "aliases": [],
-    "points": 100
    }
   ]
  },
@@ -11621,6 +11979,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Zakim",
@@ -11873,6 +12232,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Prudential Tower",
@@ -11982,13 +12342,6 @@
     "points": 45
    },
    {
-    "answer": "State Street Bank Building",
-    "aliases": [
-     "One Lincoln"
-    ],
-    "points": 45
-   },
-   {
     "answer": "Symphony Hall",
     "aliases": [],
     "points": 45
@@ -12011,6 +12364,20 @@
    {
     "answer": "Fenway Park",
     "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "State Street Bank Building",
+    "aliases": [
+     "225 Franklin"
+    ],
+    "points": 45
+   },
+   {
+    "answer": "One Lincoln",
+    "aliases": [
+     "State Street Financial Center"
+    ],
     "points": 45
    },
    {
@@ -12165,6 +12532,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Make Way for Ducklings",
@@ -12512,6 +12880,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Edgar Allan Poe",
@@ -12973,6 +13342,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Dunkin",
@@ -13003,11 +13373,6 @@
      "Boston Beer Company"
     ],
     "points": 10
-   },
-   {
-    "answer": "Reebok",
-    "aliases": [],
-    "points": 25
    },
    {
     "answer": "Staples",
@@ -13121,11 +13486,6 @@
     "points": 45
    },
    {
-    "answer": "Biogen",
-    "aliases": [],
-    "points": 45
-   },
-   {
     "answer": "Parker Brothers",
     "aliases": [],
     "points": 45
@@ -13173,13 +13533,6 @@
    {
     "answer": "Keurig",
     "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "Welch's",
-    "aliases": [
-     "Welchs"
-    ],
     "points": 45
    },
    {
@@ -13255,11 +13608,6 @@
    },
    {
     "answer": "Harmonix",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Lycos",
     "aliases": [],
     "points": 70
    },
@@ -13589,6 +13937,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Basketball",
@@ -13908,6 +14257,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Killington",
@@ -14277,6 +14627,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Revere Beach",
@@ -14300,9 +14651,7 @@
    },
    {
     "answer": "Cape Cod National Seashore",
-    "aliases": [
-     "Nauset Beach"
-    ],
+    "aliases": [],
     "points": 10
    },
    {
@@ -14343,6 +14692,13 @@
    {
     "answer": "Mayflower Beach",
     "aliases": [],
+    "points": 25
+   },
+   {
+    "answer": "Nauset Beach",
+    "aliases": [
+     "Nauset"
+    ],
     "points": 25
    },
    {
@@ -14462,11 +14818,6 @@
    },
    {
     "answer": "White Horse Beach",
-    "aliases": [],
-    "points": 70
-   },
-   {
-    "answer": "Cavendish",
     "aliases": [],
     "points": 70
    },
@@ -14682,6 +15033,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Northeastern University",
@@ -14839,6 +15191,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Mass Pike",
@@ -15164,6 +15517,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Harvard Square",
@@ -15472,6 +15826,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Clams",
@@ -15691,6 +16046,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Snow",
@@ -16127,6 +16483,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Michelle Wu",
@@ -16249,6 +16606,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "John F Kennedy",
@@ -16514,6 +16872,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "John F Kennedy",
@@ -16525,19 +16884,19 @@
    {
     "answer": "John Adams",
     "aliases": [],
-    "points": 10
+    "points": 25
    },
    {
     "answer": "John Quincy Adams",
     "aliases": [
      "JQA"
     ],
-    "points": 25
+    "points": 45
    },
    {
     "answer": "Abigail Adams",
     "aliases": [],
-    "points": 25
+    "points": 70
    },
    {
     "answer": "George HW Bush",
@@ -16545,11 +16904,6 @@
      "George Bush Sr",
      "Bush Sr"
     ],
-    "points": 70
-   },
-   {
-    "answer": "Anna Harrison",
-    "aliases": [],
     "points": 100
    }
   ]
@@ -16562,6 +16916,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Good Will Hunting",
@@ -16975,10 +17330,8 @@
     "points": 70
    },
    {
-    "answer": "Dogma 2",
-    "aliases": [
-     "Jay and Silent Bob Strike Back"
-    ],
+    "answer": "Jay and Silent Bob Strike Back",
+    "aliases": [],
     "points": 70
    },
    {
@@ -17243,6 +17596,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boston Common",
@@ -17322,6 +17676,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "International Village",
@@ -17365,13 +17720,6 @@
    {
     "answer": "Smith",
     "aliases": [],
-    "points": 25
-   },
-   {
-    "answer": "White Hall",
-    "aliases": [
-     "White"
-    ],
     "points": 25
    },
    {
@@ -17552,6 +17900,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Snell",
@@ -17565,11 +17914,6 @@
    },
    {
     "answer": "Marino",
-    "aliases": [],
-    "points": 10
-   },
-   {
-    "answer": "Matthews",
     "aliases": [],
     "points": 10
    },
@@ -17645,11 +17989,6 @@
    },
    {
     "answer": "West",
-    "aliases": [],
-    "points": 45
-   },
-   {
-    "answer": "White",
     "aliases": [],
     "points": 45
    },
@@ -17783,6 +18122,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Snell Library",
@@ -18041,6 +18381,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Dunkin",
@@ -18167,6 +18508,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "London",
@@ -18252,6 +18594,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Khoury",
@@ -18341,6 +18684,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Joseph Aoun",
@@ -18404,6 +18748,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Ice hockey",
@@ -18483,6 +18828,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Wendy Williams",
@@ -18549,6 +18895,13 @@
    {
     "answer": "Carlos Pena",
     "aliases": [],
+    "points": 45
+   },
+   {
+    "answer": "JJ Barea",
+    "aliases": [
+     "Jose Juan Barea"
+    ],
     "points": 45
    },
    {
@@ -18684,6 +19037,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Reggie Lewis",
@@ -18796,6 +19150,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Shawn Fanning",
@@ -18864,6 +19219,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": true,
   "answers": [
    {
     "answer": "Michael Dukakis",
@@ -18999,6 +19355,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Sigma Chi",
@@ -19100,6 +19457,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Kappa Kappa Gamma",
@@ -19195,6 +19553,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Lambda Phi Epsilon",
@@ -19266,6 +19625,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Alpha",
@@ -19372,6 +19732,7 @@
   "basis": "research",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Nor'easters",
@@ -19415,6 +19776,7 @@
   "basis": "research",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Underwear Run",
@@ -19513,6 +19875,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Computer science",
@@ -19829,6 +20192,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "CS",
@@ -20125,6 +20489,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boston University",
@@ -20215,6 +20580,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Huntington Avenue",
@@ -20372,6 +20738,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Ruggles",
@@ -20401,6 +20768,16 @@
    },
    {
     "answer": "Symphony",
+    "aliases": [],
+    "points": 25
+   },
+   {
+    "answer": "Copley",
+    "aliases": [],
+    "points": 25
+   },
+   {
+    "answer": "Kenmore",
     "aliases": [],
     "points": 25
    },
@@ -20444,11 +20821,6 @@
     "points": 70
    },
    {
-    "answer": "Longwood",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Nubian",
     "aliases": [],
     "points": 100
@@ -20457,6 +20829,13 @@
     "answer": "Fenwood Road",
     "aliases": [
      "Fenwood"
+    ],
+    "points": 100
+   },
+   {
+    "answer": "Blandford Street",
+    "aliases": [
+     "Blandford"
     ],
     "points": 100
    }
@@ -20470,6 +20849,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Dunkin",
@@ -20680,6 +21060,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Wayfair",
@@ -21118,6 +21499,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Strengths",
@@ -21347,6 +21729,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Bed",
@@ -21640,6 +22023,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Overslept",
@@ -21857,6 +22241,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Laptop",
@@ -22122,6 +22507,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Snell Library",
@@ -22351,6 +22737,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Treadmill",
@@ -22612,6 +22999,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Co-op",
@@ -22875,6 +23263,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Tuition",
@@ -23147,6 +23536,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Dining hall",
@@ -23329,6 +23719,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Curry Student Center",
@@ -23387,56 +23778,21 @@
     "points": 45
    },
    {
-    "answer": "Forsyth Building",
-    "aliases": [
-     "Forsyth"
-    ],
-    "points": 45
-   },
-   {
-    "answer": "Robinson Hall",
-    "aliases": [
-     "Robinson"
-    ],
-    "points": 70
-   },
-   {
     "answer": "Snell Engineering",
     "aliases": [],
     "points": 70
    },
    {
+    "answer": "Forsyth Building",
+    "aliases": [
+     "Forsyth"
+    ],
+    "points": 100
+   },
+   {
     "answer": "Cabot Center",
     "aliases": [
      "Cabot"
-    ],
-    "points": 70
-   },
-   {
-    "answer": "Lake Hall",
-    "aliases": [
-     "Lake"
-    ],
-    "points": 100
-   },
-   {
-    "answer": "Meserve Hall",
-    "aliases": [
-     "Meserve"
-    ],
-    "points": 100
-   },
-   {
-    "answer": "Holmes Hall",
-    "aliases": [
-     "Holmes"
-    ],
-    "points": 100
-   },
-   {
-    "answer": "Nightingale Hall",
-    "aliases": [
-     "Nightingale"
     ],
     "points": 100
    }
@@ -23450,6 +23806,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "New York City",
@@ -23895,6 +24252,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Python",
@@ -24162,6 +24520,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Procrastination",
@@ -24375,6 +24734,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Calculus",
@@ -24653,6 +25013,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Party",
@@ -24958,6 +25319,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Pizza",
@@ -25327,6 +25689,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Train",
@@ -25628,6 +25991,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Dishes",
@@ -25933,6 +26297,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Call me",
@@ -26188,6 +26553,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Puck",
@@ -26507,6 +26873,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Chess",
@@ -27007,6 +27374,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "England",
@@ -27059,6 +27427,13 @@
     "points": 45
    },
    {
+    "answer": "Northern Ireland",
+    "aliases": [
+     "Belfast"
+    ],
+    "points": 45
+   },
+   {
     "answer": "Australia",
     "aliases": [],
     "points": 70
@@ -27103,6 +27478,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Italy",
@@ -27518,6 +27894,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Best",
@@ -27770,6 +28147,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Excited",
@@ -28173,6 +28551,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Typing",
@@ -28494,6 +28873,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Dance",
@@ -28760,6 +29140,7 @@
   "basis": "memory",
   "volatile": true,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Northeastern",
@@ -28844,6 +29225,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Making friends",
@@ -29158,6 +29540,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Pizza",
@@ -29563,6 +29946,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Money",
@@ -29969,6 +30353,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Mechanical",
@@ -30408,6 +30793,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Mice",
@@ -30810,6 +31196,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Washer",
@@ -31171,6 +31558,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Sleep",
@@ -31547,6 +31935,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Golden retriever",
@@ -32097,6 +32486,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Vanilla",
@@ -32540,6 +32930,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Swimming",
@@ -33032,6 +33423,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Rudolph",
@@ -33090,6 +33482,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Hydrogen",
@@ -33691,6 +34084,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Boardwalk",
@@ -33852,6 +34246,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Romeo and Juliet",
@@ -34047,6 +34442,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Checkmate",
@@ -34382,6 +34778,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Spaghetti",
@@ -34638,11 +35035,6 @@
     "points": 100
    },
    {
-    "answer": "Croxetti",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Cascatelli",
     "aliases": [],
     "points": 100
@@ -34678,8 +35070,10 @@
     "points": 100
    },
    {
-    "answer": "Corzetti",
-    "aliases": [],
+    "answer": "Croxetti",
+    "aliases": [
+     "Corzetti"
+    ],
     "points": 100
    }
   ]
@@ -34692,6 +35086,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "1989",
@@ -34770,6 +35165,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Monopoly",
@@ -35398,6 +35794,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Million",
@@ -35564,6 +35961,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "The Moon",
@@ -35868,6 +36266,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "White",
@@ -36421,6 +36820,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Scar",
@@ -36830,11 +37230,6 @@
     "points": 70
    },
    {
-    "answer": "Madame Bouche",
-    "aliases": [],
-    "points": 70
-   },
-   {
     "answer": "Sheriff of Nottingham",
     "aliases": [],
     "points": 70
@@ -36843,13 +37238,6 @@
     "answer": "Ercole",
     "aliases": [
      "Ercole Visconti"
-    ],
-    "points": 70
-   },
-   {
-    "answer": "Bubbha the T Rex",
-    "aliases": [
-     "Thunderclap"
     ],
     "points": 70
    },
@@ -36941,6 +37329,16 @@
     "answer": "Sir Hiss",
     "aliases": [],
     "points": 100
+   },
+   {
+    "answer": "Thunderclap",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "answer": "Bubbha",
+    "aliases": [],
+    "points": 100
    }
   ]
  },
@@ -36952,6 +37350,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Poker",
@@ -37456,11 +37855,6 @@
     "points": 100
    },
    {
-    "answer": "Napoleon",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Tarock",
     "aliases": [],
     "points": 100
@@ -37516,11 +37910,6 @@
     "points": 100
    },
    {
-    "answer": "Nap",
-    "aliases": [],
-    "points": 100
-   },
-   {
     "answer": "Muggins",
     "aliases": [],
     "points": 100
@@ -37549,6 +37938,13 @@
     "answer": "Buraco",
     "aliases": [],
     "points": 100
+   },
+   {
+    "answer": "Napoleon",
+    "aliases": [
+     "Nap"
+    ],
+    "points": 100
    }
   ]
  },
@@ -37560,6 +37956,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Car",
@@ -38054,6 +38451,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "Los Angeles",
@@ -38223,6 +38621,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": true,
+  "people": false,
   "answers": [
    {
     "answer": "Eggs",
@@ -38793,6 +39192,7 @@
   "basis": "memory",
   "volatile": false,
   "openEnded": false,
+  "people": false,
   "answers": [
    {
     "answer": "California",

@@ -1,0 +1,73 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { match, distance, knownNames } = require('../web/js/match.js');
+const prompts = require('../content/prompts.json');
+
+const known = knownNames(prompts);
+const byId = new Map(prompts.map((p) => [p.id, p]));
+const prompt = (...answers) => ({ answers: answers.map(([answer, points, ...aliases]) => ({ answer, points, aliases })) });
+const say = (input, p) => { const m = match(input, p, known); return m.type === 'hit' ? m.answer.answer : m.type; };
+const inBank = (input, id) => say(input, byId.get(id));
+
+test('ignores case, punctuation, accents, articles and spacing', () => {
+  const p = prompt(['Museum of Fine Arts', 10, 'MFA'], ["Chicken Lou's", 100], ['Bouvé', 45], ['The Departed', 10], ['C++', 10, 'CPP'], ['C', 10], ['White Hall', 25]);
+  assert.equal(say('  mfa ', p), 'Museum of Fine Arts');
+  assert.equal(say('chicken lous', p), "Chicken Lou's");
+  assert.equal(say('bouve', p), 'Bouvé');
+  assert.equal(say('departed', p), 'The Departed');
+  assert.equal(say('c++', p), 'C++');
+  assert.equal(say('c', p), 'C');
+  assert.equal(say('whitehall', p), 'White Hall');
+});
+test('accepts plurals and small typos', () => {
+  const p = prompt(['Pigeon', 70], ['Dorchester', 25], ['Bus', 10], ['CS', 10]);
+  assert.equal(say('pigeons', p), 'Pigeon');
+  assert.equal(say('dorchestre', p), 'Dorchester');
+  assert.equal(say('dorchster', p), 'Dorchester');
+  assert.equal(say('bu', p), 'miss');
+  assert.equal(say('css', p), 'miss');
+});
+test('a different real name is not a typo', () => {
+  assert.equal(inBank('Boston', 'bos-massachusetts-city'), 'miss');
+  assert.equal(inBank('Wilmington', 'bos-orange-line'), 'miss');
+  assert.equal(inBank('George W Bush', 'bos-ma-president'), 'miss');
+  assert.equal(inBank('Ray Allen', 'bos-patriot'), 'miss');
+  assert.equal(inBank('Alpha Phi', 'neu-panhellenic'), 'miss');
+  assert.equal(inBank('Phi Kappa Psi', 'neu-ifc'), 'miss');
+  assert.equal(inBank('Joe Kennedy II', 'bos-kennedy'), 'miss');
+});
+test('numbers must be right, but their spacing need not be', () => {
+  assert.equal(inBank('1985', 'bos-celtics-title'), 'miss');
+  assert.equal(inBank('1984', 'bos-celtics-title'), '1984');
+  assert.equal(inBank('I93', 'bos-highway'), 'I-93');
+  assert.equal(inBank('Rt 9', 'bos-highway'), 'Route 9');
+  assert.equal(inBank('153 Hemingway', 'neu-residence-hall'), '153 Hemenway');
+  assert.equal(inBank('154 Hemenway', 'neu-residence-hall'), 'miss');
+});
+test('last names count for people, and only for people', () => {
+  assert.equal(inBank('Brady', 'bos-patriot'), 'Tom Brady');
+  assert.equal(inBank('bergeron', 'bos-bruin'), 'Patrice Bergeron');
+  assert.equal(inBank('Garnet', 'bos-celtic'), 'Kevin Garnett');
+  assert.equal(match('Adams', byId.get('bos-revolution'), known).type, 'ambiguous');
+  assert.equal(inBank('Island', 'bos-harbor-island'), 'miss');
+});
+test('place words can be added to a stop', () => assert.equal(inBank('Davis Square', 'bos-red-line'), 'Davis'));
+test('asks instead of guessing when a typo fits two answers', () => {
+  assert.equal(match('stetson wast', prompt(['Stetson East', 10], ['Stetson West', 25])).type, 'ambiguous');
+  assert.equal(match('dorchesten', prompt(['Dorchester', 25], ['Dorchestel', 100])).type, 'ambiguous');
+  assert.equal(match('parkt', prompt(['Park', 10], ['Parka', 100])).type, 'ambiguous');
+});
+test('never accepts a typo of a very short answer, or a wrong first letter', () => {
+  assert.equal(say('mick', prompt(['Mack', 25])), 'miss');
+  assert.equal(say('borchester', prompt(['Dorchester', 25])), 'miss');
+  assert.equal(say('dxrchxstxr', prompt(['Dorchester', 25])), 'miss');
+});
+test('rejects blanks and nonsense', () => {
+  for (const s of ['', '   ', '!!!', 'zzqx', '波士顿']) assert.equal(say(s, prompt(['Boston', 10])), 'miss');
+});
+test('distance counts a swap as one', () => assert.equal(distance('teh', 'the'), 1));
+test('every answer and alias in the bank matches its own entry', () => {
+  for (const p of prompts) for (const a of p.answers) for (const n of [a.answer, ...a.aliases]) {
+    assert.equal(say(n, p), a.answer, `${p.id}: ${n}`);
+  }
+});

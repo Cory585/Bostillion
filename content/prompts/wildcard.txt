@@ -50,7 +50,7 @@
 25: Angel hair=Capellini; Rotini; Ziti; Orzo; Shells=Conchiglie; Tortellini; Fusilli; Gnocchi
 45: Bucatini; Orecchiette; Pappardelle; Cavatappi; Tagliatelle; Cannelloni; Manicotti; Ditalini; Vermicelli; Gemelli; Campanelle; Wagon wheels=Rotelle
 70: Radiatore; Cavatelli; Mafaldine=Mafalda; Paccheri; Casarecce; Acini di pepe; Pastina=Stelline; Tortelloni; Agnolotti; Alphabet; Mezze maniche; Fregola
-100: Strozzapreti; Garganelli; Trofie; Pici; Trottole; Busiate; Lumache; Croxetti; Cascatelli; Bigoli; Calamarata; Malloreddus; Testaroli; Vesuvio; Anelli; Corzetti
+100: Strozzapreti; Garganelli; Trofie; Pici; Trottole; Busiate; Lumache; Cascatelli; Bigoli; Calamarata; Malloreddus; Testaroli; Vesuvio; Anelli; Croxetti=Corzetti
 @wild-taylor | m | Name a studio album by Taylor Swift
 10: 1989; Folklore; Reputation; Midnights; Lover; Red
 25: Fearless; Evermore; The Tortured Poets Department=TTPD=Tortured Poets Department
@@ -84,14 +84,14 @@
 10: Scar; Ursula; Maleficent; Jafar; Cruella de Vil=Cruella; Captain Hook=Hook; Evil Queen; Gaston; Hades
 25: Lady Tremaine=Wicked Stepmother=Evil stepmother; Lotso; Syndrome; Queen of Hearts; Mother Gothel; Yzma; Hans=Prince Hans; Dr Facilier=Doctor Facilier; Shere Khan; Sid
 45: Randall=Randall Boggs; Claude Frollo=Frollo; Governor Ratcliffe=Ratcliffe; Oogie Boogie; Kaa; Shan Yu; Hopper; Ernesto de la Cruz; Te Ka; Tamatoa; Chick Hicks; Stinky Pete=Stinky Pete the Prospector; Bellwether; Charles Muntz; King Candy=Turbo; Anton Ego; Auto; Emperor Zurg=Zurg; Big Bad Wolf; Mr Waternoose=Waternoose; Ratigan=Professor Ratigan; Prince John; Clayton; Yokai; Darla; Screenslaver=Evelyn Deavor; Chef Skinner; Al=Al McWhiggin; Lucifer
-70: Madam Mim; Horned King; Edgar; Medusa=Madame Medusa; McLeach=Percival McLeach; Sykes; Stromboli; Monstro; The Coachman; Bowler Hat Guy; Namaari; Long John Silver; Flotsam=Jetsam; Commander Rourke=Rourke; King Magnifico=Magnifico; Alameda Slim; Foulfellow=Honest John; Miles Axlerod; Gantu; Iago; The Ringmaster; The Underminer; Mor'du=Mordu; Anastasia=Drizella; Madame Bouche; Sheriff of Nottingham; Ercole=Ercole Visconti; Bubbha the T Rex=Thunderclap
-100: Dr Finkelstein; Amos Slade; Gideon; Ronno; Pete; Willie the Giant; Brom Bones; Zira; Bradley Uppercrust III; Si=Am; Queen Narissa=Narissa; Judge Doom; Winifred Sanderson; Maestro Forte; Scroop; Mr Snoops; Sir Hiss
+70: Madam Mim; Horned King; Edgar; Medusa=Madame Medusa; McLeach=Percival McLeach; Sykes; Stromboli; Monstro; The Coachman; Bowler Hat Guy; Namaari; Long John Silver; Flotsam=Jetsam; Commander Rourke=Rourke; King Magnifico=Magnifico; Alameda Slim; Foulfellow=Honest John; Miles Axlerod; Gantu; Iago; The Ringmaster; The Underminer; Mor'du=Mordu; Anastasia=Drizella; Sheriff of Nottingham; Ercole=Ercole Visconti
+100: Dr Finkelstein; Amos Slade; Gideon; Ronno; Pete; Willie the Giant; Brom Bones; Zira; Bradley Uppercrust III; Si=Am; Queen Narissa=Narissa; Judge Doom; Winifred Sanderson; Maestro Forte; Scroop; Mr Snoops; Sir Hiss; Thunderclap; Bubbha
 @wild-card-game | m | Name a card game
 10: Poker; Uno; Go Fish; War; Solitaire; Blackjack; Crazy Eights; Old Maid; Rummy=Gin rummy
 25: Spades; Hearts; Bridge; Slapjack; Speed; BS=Bullshit=Cheat; Spoons; Texas Hold Em=Texas hold'em; Euchre; Cribbage; Egyptian Rat Screw=ERS; Pokemon=Pokemon TCG; Magic the Gathering=Magic; Yu-Gi-Oh; Skip-Bo; Phase 10
 45: Pinochle; Canasta; President; Big Two; Exploding Kittens; Cards Against Humanity; Apples to Apples; Baccarat; Set; Spit; Nerts; Kings; Kemps; Hanafuda; Monopoly Deal; Whist; Hand and Foot; Snap; FreeCell; Spider solitaire; Klondike; Memory=Concentration; Tarot; Ride the Bus; Rummy 500; Sheepshead; Omaha
 70: Durak; Hanabi; Oh Hell; Mao; Skat; Briscola; Scopa; Belote; Red Dog; Pai Gow; Bohnanza; Flip 7; Dutch Blitz; Schnapsen; Tichu; Golf; Teen Patti; Dou Dizhu; Lost Cities; Love Letter; Sushi Go; Mille Bornes; Pitch; Scat=31; Palace; Fan Tan; Pyramid; Chinese Poker; Rook; Tien Len; The Crew; Five Hundred; Jaipur; Star Wars Unlimited; Lorcana; Flesh and Blood; Tonk
-100: Piquet; Faro; Ombre; Bezique; Tressette; Truco; Karuta; Barbu; Napoleon; Tarock; Clabber; Speculation; Bourre; Ecarte; Noddy; Beggar My Neighbour; Klaverjassen; Loo; Primero; Conquian; Nap; Muggins; Cuttle; Skitgubbe; Mus; Cassino; Buraco
+100: Piquet; Faro; Ombre; Bezique; Tressette; Truco; Karuta; Barbu; Tarock; Clabber; Speculation; Bourre; Ecarte; Noddy; Beggar My Neighbour; Klaverjassen; Loo; Primero; Conquian; Muggins; Cuttle; Skitgubbe; Mus; Cassino; Buraco; Napoleon=Nap
 @wild-things-with-wheels | m,o | Name something with wheels
 10: Car; Bike=Bicycle; Skateboard; Truck; Bus; Shopping cart; Wagon; Scooter; Motorcycle; Suitcase=Luggage; Train
 25: Roller skates; Wheelchair; Tractor; Stroller; Office chair=Desk chair; Trailer; Plane=Airplane; Van; Tricycle; Unicycle; Rollerblades; Go-kart

@@ -93,3 +93,12 @@ export function match(input, prompt, known = new Set()) {
   if (!close.some((n) => squash(n.key).length > 4)) return { type: 'miss' };
   return result(close.map((n) => n.answer));
 }
+
+// What an answer left in the box is worth when time runs out: the answer it matches, or null.
+// If it could mean several, there is no time left to ask, so it counts as the lowest.
+export function atBuzzer(input, prompt, known) {
+  const found = match(input, prompt, known);
+  if (found.type === 'hit') return found.answer;
+  if (found.type === 'ambiguous') return found.options.reduce((low, a) => (a.points < low.points ? a : low));
+  return null;
+}

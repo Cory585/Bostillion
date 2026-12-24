@@ -1,6 +1,8 @@
-import { match, knownNames } from './match.js';
-import { SECONDS, READ_SECONDS, TIERS, tierFor, rankFor, shareText } from './rules.js';
-import { createScene } from './scene.js';
+import { match, atBuzzer, knownNames } from './match.js';
+import { SECONDS, READ_SECONDS, TIERS, RANKS, EXAMPLE, tierFor, rankIndex, shareText, standing } from './rules.js';
+import { createScene, STOPS } from './scene.js';
+import { pack, unpack } from './progress.js';
+import { drawTrip } from './map.js';
 import { sounds, wake, isMuted, toggleMute } from './sound.js';
 import { load, save } from './storage.js';
 
@@ -19,6 +21,9 @@ let phase = 'home';   // home, read, answer, moving, reveal, recap
 let deadline = 0;
 let lastSecond = 0;
 let revealedAt = 0;
+let untimed = false;  // fixed when a game starts, so a refresh can't switch the clock off
+let session = 0;      // goes up when a game starts or is left, which abandons anything still animating
+let waiting = null;   // a saved game to pick up from the home screen
 
 const total = () => results.reduce((n, r) => n + r.points, 0);
 const show = (id, on) => { $(id).hidden = !on; };
@@ -32,11 +37,36 @@ function fit() {
   app.style.top = `${v ? v.offsetTop : 0}px`;
   app.classList.toggle('short', h < 520);
   app.classList.toggle('tiny', h < 340);
+  app.classList.toggle('wide', h < 520 && innerWidth >= 640);
+  frame();
 }
+
+// Tell the scene how much of the top and bottom the page covers, so it plays out in between.
+let framed = '';
+function frame() {
+  const box = app.getBoundingClientRect();
+  // Offsets ignore the slide-in animations, so this is where things will come to rest.
+  const edge = (id, side) => {
+    let y = side === 'bottom' ? $(id).offsetHeight : 0;
+    if (!$(id).offsetHeight) return null;
+    for (let e = $(id); e && e !== app; e = e.offsetParent) y += e.offsetTop;
+    return y;
+  };
+  let top; let foot;
+  if (phase === 'home') { top = edge('hometop', 'bottom'); foot = edge('homefoot', 'top'); }
+  else if (phase === 'read' || phase === 'answer') { top = edge('sign', 'bottom'); foot = edge('dock', 'top'); }
+  else if (phase === 'moving' || phase === 'reveal') { top = edge('reveal', 'bottom'); foot = box.height - (app.classList.contains('short') ? 78 : 98); }
+  else return;
+  const next = { top: Math.max(0, Math.round(top ?? 0)), bottom: Math.max(0, Math.round(box.height - (foot ?? box.height))) };
+  if (framed === `${next.top} ${next.bottom}`) return;
+  framed = `${next.top} ${next.bottom}`;
+  scene.frame(next);
+}
+const watch = new ResizeObserver(frame);
+for (const id of ['hometop', 'homefoot', 'sign', 'dock', 'reveal']) watch.observe($(id));
 window.visualViewport?.addEventListener('resize', fit);
 window.visualViewport?.addEventListener('scroll', fit);
 addEventListener('resize', fit);
-fit();
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -47,7 +77,6 @@ function hint(...nodes) { $('hint').replaceChildren(...nodes); }
 // Without the clock there has to be another way past a prompt you can't answer.
 const skip = () => el('button', { type: 'button', textContent: 'Skip this one', onclick: () => phase === 'answer' && settle(null) });
 function drawMute() {
-  $('mute').textContent = isMuted() ? '🔇' : '🔊';
   $('mute').setAttribute('aria-pressed', isMuted());
 }
 function drawPips() {
@@ -61,16 +90,58 @@ function drawPips() {
 function begin(no) {
   gameNo = no % games.length;
   game = games[gameNo];
-  index = 0; results = []; rejects = [];
-  $('distance').textContent = '0';
-  scene.reset();
+  results = []; rejects = []; untimed = $('noclock').checked;
+  enter();
+  ask();
+}
+function enter() {
+  session += 1;
+  waiting = null;
+  index = results.length;
+  $('distance').textContent = total();
+  scene.reset(total());
   show('recap', false);
   app.dataset.screen = 'play';
-  ask();
+}
+// Carry on with a saved game. A prompt that was on screen keeps the time it has left,
+// counted as if the page had never closed.
+function resume(saved) {
+  ({ gameNo, game, results, rejects, untimed } = saved);
+  enter();
+  if (index >= game.length) { recap(); return; }
+  ask(saved.left === null ? undefined : Math.max(0, saved.left - (Date.now() - saved.at)));
+}
+const keep = (endsAt = null) => save('bos-game', pack({ gameNo, game, results, rejects, untimed, endsAt }));
+
+function goHome() {
+  session += 1;
+  phase = 'home';
+  waiting = null;
+  save('bos-game', '');
+  for (const id of ['sign', 'dock', 'reveal', 'next', 'recap']) show(id, false);
+  app.dataset.screen = 'home';
+  scene.idle();
+  drawHome();
+  frame();
+  $('start').focus({ preventScroll: true });
+}
+function drawHome() {
+  $('noclock').checked = untimed;
+  show('clockchoice', !waiting);
+  show('saved', Boolean(waiting));
+  $('start').textContent = waiting ? `Resume at prompt ${waiting.results.length + 1}` : 'Hit the slide';
+  if (waiting) {
+    const sum = waiting.results.reduce((n, r) => n + r.points, 0);
+    const away = waiting.left === null ? 'Pick up where you left off.'
+      : waiting.left ? 'The clock is still running.' : 'Time ran out on this prompt.';
+    $('saved').textContent = `${sum} smoots so far. ${away}`;
+  }
 }
 
 // Called straight from a tap so phones will open the keyboard.
-function ask() {
+// left: milliseconds until time is up, reading time included.
+let endsAt = null;
+function ask(left = (READ_SECONDS + SECONDS) * 1000) {
   phase = 'read';
   show('reveal', false); show('next', false);
   $('count').textContent = `Prompt ${index + 1} of 7`;
@@ -82,10 +153,13 @@ function ask() {
   $('fuse').style.transform = 'scaleX(1)';
   $('signal').className = 'signal wait';
   $('signal').textContent = READ_SECONDS;
-  deadline = performance.now() + READ_SECONDS * 1000;
+  deadline = performance.now() + left - SECONDS * 1000;   // when reading ends; already past on a late return
   lastSecond = READ_SECONDS;
+  endsAt = untimed ? null : Date.now() + left;
+  keep(endsAt);
   drawPips();
   scene.ready();
+  frame();
 }
 
 function clock(now) {
@@ -95,16 +169,16 @@ function clock(now) {
   if (phase === 'read') {
     if (left > 0) { $('signal').textContent = Math.ceil(left); return; }
     phase = 'answer';
-    deadline = now + SECONDS * 1000;
+    deadline = deadline + SECONDS * 1000;
     lastSecond = SECONDS + 1;
     $('signal').className = 'signal';
     hint();
     sounds.go();
-    if ($('noclock').checked) { $('signal').textContent = '∞'; hint(skip()); }
+    if (untimed) { $('signal').textContent = '∞'; hint(skip()); }
     return;
   }
-  if ($('noclock').checked) return;
-  if (left <= 0) { settle(null); return; }
+  if (untimed) return;
+  if (left <= 0) { settle(atBuzzer($('guess').value, game[index], known), true); return; }
   $('fuse').style.transform = `scaleX(${left / SECONDS})`;
   const second = Math.ceil(left);
   if (second !== lastSecond) {
@@ -128,8 +202,8 @@ $('dock').addEventListener('submit', (e) => {
     return;
   }
   const again = rejects.some((r) => r.prompt === game[index].text && r.guess.toLowerCase() === text.toLowerCase());
-  if (!again) rejects.push({ prompt: game[index].text, guess: text });
-  hint(el('span', { textContent: `“${text}” isn't on the list. Try another.` }), ...($('noclock').checked ? [skip()] : []));
+  if (!again) { rejects.push({ prompt: game[index].text, guess: text }); keep(endsAt); }
+  hint(el('span', { textContent: `“${text}” isn't on the list. Try another.` }), ...(untimed ? [skip()] : []));
   $('guess').select();
   sounds.nope();
   $('dock').classList.remove('shake');
@@ -137,37 +211,59 @@ $('dock').addEventListener('submit', (e) => {
   $('dock').classList.add('shake');
 });
 
-async function settle(answer) {
+async function settle(answer, buzzer = false) {
   phase = 'moving';
+  const mine = session;
   const points = answer ? answer.points : 0;
   const before = total();
+  const tier = tierFor(points);
   results.push({ prompt: game[index], answer: answer?.answer ?? null, points });
+  keep();
   $('guess').blur();
   show('sign', false); show('dock', false);
-  if (points) {
-    let passed = 0;
-    await scene.launch(points, {
-      onSlide: sounds.slide,
-      onBounce: (i) => { passed = TIERS[i + 1].points; sounds.bounce(i); $('distance').textContent = before + passed; },
-      onLand: () => (points === 100 ? sounds.legend() : sounds.land()),
-    });
-  } else {
-    await scene.storrow(sounds.crash);
-  }
-  const tier = tierFor(points);
-  $('distance').textContent = total();
+  // Lay the verdict out first, unseen, so the scene can leave room for it.
   $('reveal').style.setProperty('--tier', tier.color);
   $('tier').textContent = tier.name;
-  $('said').textContent = answer ? `${answer.answer}: +${points}` : `${$('noclock').checked ? 'Skipped' : 'Out of time'}: +0`;
+  $('said').textContent = answer ? `${buzzer ? 'At the buzzer! ' : ''}${answer.answer}: +${points}` : `${untimed ? 'Skipped' : 'Out of time'}: +0`;
   $('line').textContent = tier.line;
-  phase = 'reveal';
+  $('where').textContent = standing(points, game[index].answers);
+  drawSpread(points, game[index].answers);
+  $('reveal').classList.add('unseen');
   show('reveal', true);
+  frame();
+  if (points) {
+    await scene.launch(points, {
+      onSlide: sounds.slide,
+      onBounce: (i) => {
+        if (mine !== session) return;
+        sounds.bounce(i);
+        $('distance').textContent = before + TIERS[i + 1].points;
+      },
+      onLand: () => mine === session && (points === 100 ? sounds.legend() : sounds.land()),
+    });
+  } else {
+    await scene.storrow(() => mine === session && sounds.crash());
+  }
+  if (mine !== session) return;
+  $('distance').textContent = total();
+  phase = 'reveal';
+  $('reveal').classList.remove('unseen');
   drawPips();
   $('next').textContent = index === 6 ? 'See how far you got' : 'Keep going';
   await pause(150);
+  if (mine !== session) return;
   revealedAt = performance.now();
   show('next', true);
-  $('next').focus({ preventScroll: true });
+  if (!$('leave').open) $('next').focus({ preventScroll: true });
+}
+// One block per tier, as wide as its share of the answers, common on the left.
+function drawSpread(points, answers) {
+  $('spread').replaceChildren(...TIERS.slice(1).map((t) => {
+    const n = answers.filter((a) => a.points === t.points).length;
+    const block = el('i', { className: t.points === points ? 'mine' : '', hidden: !n });
+    block.style.cssText = `flex-grow: ${n}; background: ${t.color}`;
+    return block;
+  }));
 }
 
 $('next').addEventListener('click', () => {
@@ -181,10 +277,14 @@ function recap() {
   phase = 'recap';
   saveNext();
   app.dataset.screen = 'recap';
-  show('reveal', false); show('next', false);
+  show('sign', false); show('dock', false); show('reveal', false); show('next', false);
   const sum = total();
-  $('gameno').textContent = `Test game ${gameNo + 1} of ${games.length}`;
-  $('rank').textContent = rankFor(sum);
+  const rank = rankIndex(sum);
+  $('hero').dataset.rank = rank;
+  $('gameno').textContent = `Test game ${gameNo + 1} of ${games.length}${untimed ? ', no clock' : ''}`;
+  $('rank').textContent = RANKS[rank].name;
+  $('rankline').textContent = RANKS[rank].line;
+  drawConfetti(rank === RANKS.length - 1);
   $('copied').textContent = '';
   $('listcopied').textContent = '';
   $('log').replaceChildren(...results.map(logRow));
@@ -193,9 +293,22 @@ function recap() {
   show('appeals', rejects.length > 0);
   show('recap', true);
   $('recap').scrollTop = 0;
+  drawTrip($('map'), results.map((r) => r.points), STOPS, true);
   $('recap').focus({ preventScroll: true });
   sounds.finish();
   countUp(sum);
+}
+
+new ResizeObserver(() => { if (phase === 'recap') drawTrip($('map'), results.map((r) => r.points), STOPS, false); }).observe($('map'));
+
+// Paper that has already landed; the animation only drops it into place.
+function drawConfetti(on) {
+  const colors = TIERS.slice(1).map((t) => t.color);
+  $('confetti').replaceChildren(...Array.from({ length: on ? 44 : 0 }, (_, i) => {
+    const bit = el('i');
+    bit.style.cssText = `left: ${(i * 75.49) % 100}%; top: ${(i * 56.98) % 96}%; background: ${colors[i % 5]}; rotate: ${(i * 47) % 180}deg; animation-delay: ${(i * 61) % 700}ms`;
+    return bit;
+  }));
 }
 
 function countUp(sum) {
@@ -209,19 +322,29 @@ function countUp(sum) {
   requestAnimationFrame(step);
 }
 
+const badge = (points) => {
+  const node = el('span', { className: 'badge', textContent: points });
+  node.style.setProperty('--tier', tierFor(points).color);
+  return node;
+};
 function logRow(r) {
-  const tier = tierFor(r.points);
-  const chip = el('span', { className: 'chip', textContent: `${tier.name} ${r.points}` });
-  chip.style.setProperty('--tier', tier.color);
-  const list = el('dl');
+  const groups = el('div', { className: 'groups' });
   for (const t of [...TIERS].reverse()) {
-    const names = r.prompt.answers.filter((a) => a.points === t.points).map((a) => a.answer);
-    if (names.length) list.append(el('div', {}, el('dt', { textContent: `${t.name}, ${t.points}` }), el('dd', { textContent: names.join(', ') })));
+    const names = r.prompt.answers.filter((a) => a.points === t.points).map((a) => a.answer)
+      .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+    if (!names.length) continue;
+    groups.append(
+      el('h4', {}, badge(t.points), el('span', { textContent: t.name }), el('small', { textContent: `${names.length} answer${names.length === 1 ? '' : 's'}` })),
+      el('ul', {}, ...names.map((name) => (name === r.answer
+        ? el('li', { className: 'mine' }, el('b', { textContent: name }), el('em', { textContent: 'You' }))
+        : el('li', { textContent: name })))));
   }
-  return el('li', {}, el('details', {}, el('summary', {},
-    el('span', { textContent: r.prompt.text }), chip,
-    el('b', { textContent: r.answer ?? 'No answer' }),
-    el('small', { textContent: `See all ${r.prompt.answers.length} answers` })), list));
+  return el('li', {}, el('details', {}, el('summary', {}, badge(r.points),
+    el('span', { className: 'what' },
+      el('span', { textContent: r.prompt.text }),
+      el('b', { textContent: r.answer ?? 'No answer' }),
+      el('small', { textContent: tierFor(r.points).name })),
+    el('span', { className: 'more', textContent: `See all ${r.prompt.answers.length} answers` })), groups));
 }
 
 async function copy(text, done, status) {
@@ -232,7 +355,7 @@ async function copy(text, done, status) {
     $(status).textContent = `Copying is blocked here. Copy this instead: ${text}`;
   }
 }
-$('share').addEventListener('click', () => copy(shareText(gameNo + 1, results) + ($('noclock').checked ? ' (no clock)' : ''), 'Result copied.', 'copied'));
+$('share').addEventListener('click', () => copy(shareText(gameNo + 1, results) + (untimed ? ' (no clock)' : ''), 'Result copied.', 'copied'));
 $('copyrejects').addEventListener('click', () => {
   const ticked = [...$('rejected').querySelectorAll('input')].map((box, i) => box.checked && rejects[i]).filter(Boolean);
   if (!ticked.length) { $('listcopied').textContent = 'Tick at least one guess first.'; return; }
@@ -240,7 +363,27 @@ $('copyrejects').addEventListener('click', () => {
 });
 $('again').addEventListener('click', () => { wake(); begin(gameNo + 1); });
 $('mute').addEventListener('click', () => { toggleMute(); wake(); drawMute(); });
-$('start').addEventListener('click', () => { if (!games) { fetchGames(); return; } wake(); begin(startAt()); });
+$('start').addEventListener('click', () => { if (!games) { fetchGames(); return; } wake(); if (waiting) resume(waiting); else begin(startAt()); });
+$('gohome').addEventListener('click', goHome);
+
+// Leaving a game. The clock keeps running while the question is up, or it would be a free pause.
+function askToQuit() {
+  if (app.dataset.screen !== 'play' || $('leave').open) return;
+  const sum = total();
+  const timed = !untimed && (phase === 'read' || phase === 'answer');
+  $('leavetext').textContent = `${sum ? `You'll lose your ${sum} smoots` : "You'll lose this game"} and go back to the start.${timed ? ' The clock is still running.' : ''}`;
+  $('leave').showModal();
+}
+$('quit').addEventListener('click', askToQuit);
+$('stay').addEventListener('click', () => $('leave').close());
+$('quityes').addEventListener('click', () => { $('leave').close(); goHome(); });
+$('leave').addEventListener('close', () => {
+  const back = { home: 'start', read: 'guess', answer: 'guess', reveal: 'next' }[phase];
+  if (back) $(back).focus({ preventScroll: true });
+});
+addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !e.defaultPrevented && !$('leave').open) { e.preventDefault(); askToQuit(); }
+});
 
 const saveNext = () => save('bos-next', String((gameNo + 1) % games.length));
 // ?game=3 opens a particular game; otherwise carry on from the last one played.
@@ -261,11 +404,30 @@ async function fetchGames() {
     const loaded = await res.json();
     known = knownNames(loaded.flat());
     games = loaded;
-    $('start').textContent = 'Hit the slide';
+    findSaved();
   } catch {
     $('start').textContent = 'Try again';
     $('loadfail').textContent = "The questions didn't load. Check your connection.";
   }
   $('start').disabled = false;
 }
+// Back from a refresh: a finished game shows its result again, an unfinished one offers to resume.
+// A ?game= link to some other game wins over the saved one.
+function findSaved() {
+  const saved = unpack(load('bos-game'), games, Date.now());
+  if (saved && new URLSearchParams(location.search).has('game') && startAt() !== saved.gameNo) { drawHome(); return; }
+  if (saved && saved.results.length === saved.game.length) { resume({ ...saved, at: Date.now() }); return; }
+  if (saved && (saved.results.length || saved.left !== null || saved.untimed)) {
+    waiting = { ...saved, at: Date.now() };
+    untimed = saved.untimed;
+  }
+  drawHome();
+}
+$('example').append(...EXAMPLE.answers.map(([name, points]) => {
+  const tier = tierFor(points);
+  const sign = el('span', { className: 'post' }, el('b', { textContent: points }), el('span', { textContent: tier.name }));
+  sign.style.setProperty('--tier', tier.color);
+  return el('li', {}, el('span', { className: 'eg', textContent: name }), sign);
+}));
 fetchGames();
+fit();

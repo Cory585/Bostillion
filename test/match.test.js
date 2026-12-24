@@ -83,7 +83,7 @@ test('an answer left in the box counts when time runs out', () => {
 test('autofill finishes an answer that is mostly typed', () => {
   const p = prompt(['Fenway Park', 10], ['Museum of Fine Arts', 25, 'MFA'], ['Dorchester', 25], ['North End', 45], ['1957', 70], ['The Departed', 10], ['Deer Island', 70], ['Long Island', 25]);
   const fill = (input, q = p) => complete(input, q, known);
-  assert.deepEqual(fill('fenway p'), ['Fenway Park']);
+  assert.deepEqual(fill('fenway pa'), ['Fenway Park']);
   assert.deepEqual(fill('Museum of Fine'), ['Museum of Fine Arts']);
   assert.deepEqual(fill('dorchst'), ['Dorchester']);   // a small typo
   assert.deepEqual(fill('depart'), ['The Departed']);
@@ -103,6 +103,19 @@ test('autofill finishes an answer that is mostly typed', () => {
   const roberts = { ...prompt(['Robert Frost', 25], ['Robert Lowell', 70], ['Robert Pinsky', 100]), people: true };
   assert.deepEqual(fill('robert m', roberts), []);      // would list the other Roberts
   assert.deepEqual(fill('robret fro', roberts), ['Robert Frost']);
+});
+test('autofill does not give away other answers', () => {
+  const fill = (input, id) => complete(input, byId.get(id), known);
+  assert.deepEqual(fill('robert c', 'neu-psych-person'), []);          // one letter of the last name
+  assert.deepEqual(fill('mount e', 'bos-ne-mountain'), []);
+  assert.deepEqual(fill('mount', 'bos-massachusetts-city'), []);       // could still be a Mount something
+  assert.deepEqual(fill('westb', 'bos-massachusetts-city'), []);
+  assert.deepEqual(fill('street', 'bos-orange-line'), []);
+  assert.deepEqual(fill('island', 'bos-blue-line'), []);
+  assert.deepEqual(fill('villag', 'bos-neighborhood'), []);
+  assert.deepEqual(fill('john s', 'bos-red-sox'), []);                 // not Johnson
+  assert.deepEqual(complete('parks', prompt(['Park', 10], ['Parka', 100]), known), []);
+  assert.deepEqual(complete('jill a', { ...prompt(['Bill Ackman', 70]), people: true }, known), []);
 });
 test('autofill never helps with under 3 letters or less than half an answer, and what it fills in counts', () => {
   const size = (s) => normalize(s).replace(/^(the|a|an|my|some) /, '').replace(/ /g, '').length;

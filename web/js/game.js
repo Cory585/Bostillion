@@ -213,14 +213,17 @@ let chosen = 0;
 function choose(i) {
   const buttons = [...$('fills').children];
   chosen = buttons.length ? (i + buttons.length) % buttons.length : 0;
-  buttons.forEach((b, n) => b.classList.toggle('chosen', n === chosen));
+  buttons.forEach((b, n) => { b.classList.toggle('chosen', n === chosen); b.setAttribute('aria-selected', n === chosen); });
+  $('guess').setAttribute('aria-expanded', buttons.length > 0);
+  if (buttons.length) $('guess').setAttribute('aria-activedescendant', buttons[chosen].id);
+  else $('guess').removeAttribute('aria-activedescendant');
 }
 function offer() {
   const names = phase === 'read' || phase === 'answer' ? complete($('guess').value, game[index], known) : [];
   if (names.length && !untimed) hint();   // the last message makes way
-  $('fills').replaceChildren(...names.map((name) => {
-    const button = el('button', { type: 'button', textContent: name, onclick: () => fillIn(name) });
-    button.setAttribute('aria-label', `Fill in ${name}`);
+  $('fills').replaceChildren(...names.map((name, i) => {
+    const button = el('button', { type: 'button', id: `fill-${i}`, tabIndex: -1, textContent: name, onclick: () => fillIn(name) });
+    button.setAttribute('role', 'option');
     return button;
   }));
   choose(0);

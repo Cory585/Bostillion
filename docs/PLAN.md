@@ -58,7 +58,7 @@ Maximum 700. On the results screen every answer sends the cop out of the slide a
 
 Code is the smaller half. Seven prompts a day is 49 a week.
 
-- **Drafted: 140 prompts (20 days)** in `content/prompts/`: 60 Northeastern, 60 Boston, 20 wildcard. All are drafts. 19 lean on RESEARCH.md; the rest are from memory and need sources.
+- **Drafted: 280 prompts (40 days)** in `content/prompts/`: 120 Northeastern, 120 Boston, 40 wildcard. All are drafts. 61 are backed by RESEARCH.md or a source checked while writing; the rest are from memory and need sources.
 - **Launch gate: 210 checked prompts (30 days)**, then a standing buffer of at least 14 days.
 - Rosters run out quickly (there are only so many dorms), so stretch them with constraints: "a residence hall named after a street", "a T stop named after a person".
 

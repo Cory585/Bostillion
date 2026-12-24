@@ -14,6 +14,7 @@ const LANDMARKS = [
   [440, 'Huntington Ave', campus], [520, 'Fenway', ballpark], [604, 'Mission Hill', tripleDeckers],
   [690, 'Zakim Bridge', zakim],
 ];
+export const STOPS = LANDMARKS.map(([at, name]) => ({ at, name }));
 const SKIES = [
   [0, '#7cc4e8', '#fdf0cf'], [250, '#5aa9e0', '#ffe3b0'], [430, '#e8735a', '#ffd08a'],
   [560, '#3d3a78', '#e58a7a'], [700, '#141a3c', '#39407c'],
@@ -290,6 +291,10 @@ export function createScene(canvas) {
   requestAnimationFrame(frame);
 
   return {
+    // Pixels the page covers at the top and bottom, so the action stays in the clear space between.
+    frame({ top: _top = 0, bottom: _bottom = 0 } = {}) {},
+    // Back to the title screen view.
+    idle() { this.reset(); home = true; resize(); },
     reset() { round += 1; action?.finish(); perched = true; home = false; resize(); base = 0; signBase = 0; cam = -4; ramp = 1; signs = 0; lit = 0; truck = null; glow = 0; bits.length = 0; cop.spin = 0; top(); },
     // Raise the slide where the officer stands and hop up to the top.
     ready() {

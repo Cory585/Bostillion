@@ -7,7 +7,7 @@ export const TIERS = [
   { points: 25, name: 'Dunks Regular', emoji: '🍩', color: '#ef7d4f', line: 'Dependable. Everybody orders it.' },
   { points: 45, name: 'Sixth Man', emoji: '🏀', color: '#3fae6b', line: 'Real minutes off the bench.' },
   { points: 70, name: 'Off the Monster', emoji: '⚾', color: '#4d9de0', line: 'Loud. Almost out of the park.' },
-  { points: 100, name: 'Cop Slide', emoji: '🚨', color: '#e4405f', line: 'Top speed. No brakes. Legend.' },
+  { points: 100, name: 'Cop Slide', emoji: '🚨', color: '#ff5d78', line: 'Top speed. No brakes. Legend.' },
 ];
 export const tierFor = (points) => TIERS.find((t) => t.points === points);
 

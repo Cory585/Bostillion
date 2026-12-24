@@ -6,7 +6,7 @@ A daily rare-answer trivia game for Northeastern students and Boston. Seven prom
 
 Rare-answer trivia is an open genre (Krillion, Cornillion for Cornell, Krillumbia for Columbia). We use the genre's format, with our own name, art, copy, tiers, code and question bank. No krill, ocean, depth meter, or Krillion tier names.
 
-**Theme: Boston, top to bottom.** Every tier and mode is named after something locals recognize. The best answer of all is the Cop Slide, after the City Hall Plaza playground slide a police officer famously flew out of. The mascot is an original wild turkey, Boston's real sidewalk menace.
+**Theme: Boston, top to bottom.** Every tier and mode is named after something locals recognize. The best answer of all is the Cop Slide, after the City Hall Plaza playground slide a police officer famously flew out of. The character is a generic cartoon cop, never a likeness of the real officer.
 
 | Tier | Points | Why |
 |---|---|---|
@@ -26,7 +26,7 @@ Rare-answer trivia is an open genre (Krillion, Cornillion for Cornell, Krillumbi
 | Weekly group boards | The Standings |
 | Party mode | Triple Decker |
 
-Maximum 700. On the results screen the turkey goes down a slide past your seven answers; a Cop Slide answer launches it out the bottom.
+Maximum 700. On the results screen every answer sends the cop out of the slide and bouncing past one road sign per tier, one smoot (5 ft 7 in) per point. A Cop Slide answer clears them all.
 
 **Names and marks:** team names and landmarks are fine as facts in prompts and answers. Use no team logos, uniforms, MBTA map art or Dunkin' branding. "Duck Boat", "Dunks" and "Monster" nod to real businesses, so get them checked before charging money or selling merch.
 
@@ -131,7 +131,7 @@ Each phase ends with something usable.
 |---|---|---|
 | 0. Prove it's fun | 14 prompts, bare page, matcher, scoring | 10 students play; most want tomorrow's; rejected-valid-answer rate measured |
 | 1. The Daily Slide | Server clock, database, daily reset, recap, share, content validator, admin queue | A full week runs unattended with test users |
-| 2. Look and feel | Turkey, the slide, motion, sound, accessibility | Works on a small iPhone and Android; accessibility pass |
+| 2. Look and feel | The cop, the slide, motion, sound, accessibility | Works on a small iPhone and Android; accessibility pass |
 | 3. Beta | Appeals, stats, streaks, analytics, privacy page | 50+ testers; under 5% of guesses wrongly rejected; 210 prompts ready |
 | 4. Launch + rivalries | Groups, weekly boards, optional sign-in | Load test passes; permission question settled |
 | 5. Expand | Archive, party mode, other Boston schools | Chosen from actual usage |

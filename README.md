@@ -1,27 +1,64 @@
 # Bostillion
 
-Rare-answer trivia for Northeastern students and Boston. Seven prompts, 25 seconds each. The more obscure your answer, the farther the cop flies out of the slide.
+A daily trivia game for Northeastern students and Boston, where the rarest right answer wins.
 
-**Play:** https://cory585.github.io/Bostillion/. There is a new game every day at midnight in Boston, the same for everyone.
+**[Play today's game](https://cory585.github.io/Bostillion/)**
 
-## Run it
+## How to play
 
-Needs Node 22.12 or newer. There is nothing to install.
+You get seven prompts, such as "Name an Orange Line stop", and 25 seconds for each. Wrong guesses are free. The rarer your answer, the farther the cop flies out of the slide:
+
+| Points | Tier | |
+|---|---|---|
+| 100 | Cop Slide | 🚨 |
+| 70 | Off the Monster | ⚾ |
+| 45 | Sixth Man | 🏀 |
+| 25 | Dunks Regular | 🍩 |
+| 10 | Duck Boat | 🦆 |
+| 0 | Storrowed (no right answer in time) | 🚚 |
+
+Everyone gets the same game, and a new one starts at midnight in Boston.
+
+## Run it locally
+
+You need Node 22.12 or newer. There is nothing to install.
 
 ```
-npm start        # then open http://localhost:4173
+npm start    # then open http://localhost:4173
 npm test
-npm run build    # after editing content/prompts/*.txt
 ```
 
-`http://localhost:4173/?game=5` opens a particular game as practice. On the public site this only works for games that have already come up.
+Add `?game=5` to the address to play a particular game as practice. The public site only allows games that have already come up.
 
-## Daily games
+## Add or fix prompts
 
-`content/games.json` lists the prompts for each day, starting from `FIRST_DAY` in `web/js/daily.js`. After the last game it starts again from the first. New prompts become new games at the end, so adding them never changes a day that is already scheduled. Each game needs 3 Northeastern, 3 Boston and 1 wildcard prompt.
+Prompts are in `content/prompts/`, one file per category:
 
-Pushing to `main` runs the tests and then publishes `web/` to GitHub Pages.
+```
+@bos-cup-year | m | Name a year the Bruins won the Stanley Cup
+10: 2011
+25: 1972
+```
 
-The game runs entirely in the browser, so today's answers and future games are visible to anyone who looks. The full plan is in [docs/PLAN.md](docs/PLAN.md).
+- The first line is an id, flags and the question. The flags are explained at the top of `northeastern.txt`.
+- Each line after that is a point value and its answers, separated by `;`. Use `=` for other spellings: `Dunkin=Dunkin Donuts=Dunks`.
 
-Not affiliated with Northeastern University.
+Then run `npm run build` and `npm test`, and commit the generated files too.
+
+Every 3 Northeastern, 3 Boston and 1 wildcard prompts make one more day. New days go at the end, so the existing schedule doesn't change. After the last game, the schedule starts over.
+
+## Project layout
+
+| Path | What's there |
+|---|---|
+| `web/` | The game: plain HTML, CSS and JavaScript |
+| `content/` | Prompts, and the schedule in `games.json` |
+| `scripts/` | Prompt checker, build and local server |
+| `test/` | Tests |
+| `docs/` | [Plan](docs/PLAN.md), [research](docs/RESEARCH.md) and [design notes](docs/UI-NOTES.md) |
+
+Pushing to `main` runs the tests, then publishes `web/` to GitHub Pages. There is no server, so answers and upcoming games are visible to anyone who looks through the files.
+
+---
+
+Not affiliated with Northeastern University. Fonts are under the SIL Open Font License; see `web/fonts/`.

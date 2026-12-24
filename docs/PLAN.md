@@ -39,7 +39,7 @@ Maximum 700. On the results screen every answer sends the cop out of the slide a
 
 - One Daily Slide for everyone, resetting at midnight America/New_York.
 - Daily mix: 3 Northeastern, 3 Boston, 1 wildcard. Order runs easy to hard, and at least 4 prompts must be playable by a first-year or a BU student.
-- An unrecognized answer can be retried until time runs out. The first recognized answer locks in.
+- An unrecognized answer can be retried until time runs out. The first recognized answer locks in. If time runs out with a right answer typed but not sent, it counts; if it could mean several answers, it scores as the lowest.
 - Matching: normalize case, punctuation and accents; then exact alias; then a tight typo tolerance. If a typo is close to two answers, ask "did you mean?" and never silently pick the rarer one.
 - **Scoring is fixed before the day starts**, so 8 a.m. and 11 p.m. players get the same points. An editor sets the tier, helped by a familiarity signal (e.g. Wikipedia pageviews).
 - Live player counts appear only in the recap ("4% said this") and are used to retune tiers before a prompt is reused.

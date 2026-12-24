@@ -1,4 +1,4 @@
-import { match, knownNames } from './match.js';
+import { match, atBuzzer, knownNames } from './match.js';
 import { SECONDS, READ_SECONDS, TIERS, RANKS, EXAMPLE, tierFor, rankIndex, shareText, standing } from './rules.js';
 import { createScene, STOPS } from './scene.js';
 import { pack, unpack } from './progress.js';
@@ -178,7 +178,7 @@ function clock(now) {
     return;
   }
   if (untimed) return;
-  if (left <= 0) { settle(null); return; }
+  if (left <= 0) { settle(atBuzzer($('guess').value, game[index], known), true); return; }
   $('fuse').style.transform = `scaleX(${left / SECONDS})`;
   const second = Math.ceil(left);
   if (second !== lastSecond) {
@@ -211,7 +211,7 @@ $('dock').addEventListener('submit', (e) => {
   $('dock').classList.add('shake');
 });
 
-async function settle(answer) {
+async function settle(answer, buzzer = false) {
   phase = 'moving';
   const mine = session;
   const points = answer ? answer.points : 0;
@@ -224,7 +224,7 @@ async function settle(answer) {
   // Lay the verdict out first, unseen, so the scene can leave room for it.
   $('reveal').style.setProperty('--tier', tier.color);
   $('tier').textContent = tier.name;
-  $('said').textContent = answer ? `${answer.answer}: +${points}` : `${untimed ? 'Skipped' : 'Out of time'}: +0`;
+  $('said').textContent = answer ? `${buzzer ? 'At the buzzer! ' : ''}${answer.answer}: +${points}` : `${untimed ? 'Skipped' : 'Out of time'}: +0`;
   $('line').textContent = tier.line;
   $('where').textContent = standing(points, game[index].answers);
   drawSpread(points, game[index].answers);

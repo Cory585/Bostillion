@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { match, distance, knownNames } = require('../web/js/match.js');
+const { match, atBuzzer, distance, knownNames } = require('../web/js/match.js');
 const prompts = require('../content/prompts.json');
 
 const known = knownNames(prompts);
@@ -70,4 +70,13 @@ test('every answer and alias in the bank matches its own entry', () => {
   for (const p of prompts) for (const a of p.answers) for (const n of [a.answer, ...a.aliases]) {
     assert.equal(say(n, p), a.answer, `${p.id}: ${n}`);
   }
+});
+test('an answer left in the box counts when time runs out', () => {
+  const p = { ...prompt(['John Adams', 25], ['Sam Adams', 10], ['Harvard', 10], ['Fenway Park', 70]), people: true };
+  const left = (input) => atBuzzer(input, p, known)?.answer ?? null;
+  assert.equal(left('fenway park '), 'Fenway Park');
+  assert.equal(left('adams'), 'Sam Adams');   // could be either, so the lowest
+  assert.equal(left('fenw'), null);           // half an answer
+  assert.equal(left('zzqx'), null);
+  assert.equal(left('  '), null);
 });

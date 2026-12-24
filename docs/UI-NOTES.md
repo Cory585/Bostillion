@@ -19,6 +19,7 @@ Ours adds an untimed option, reduced-motion support, and a list of rejected gues
 ## Leaving and coming back
 
 - Progress is saved on the device after every answer, wrong guess and new prompt. A refresh offers to resume at the next unanswered prompt; on the results screen it shows the results again.
+- **A right answer left in the box counts.** When time runs out, whatever is typed is checked once. A match scores as usual and the reveal says "At the buzzer!"; if it could mean several answers, the lowest counts. A refresh clears the box.
 - **The clock never stops for a refresh.** The time a prompt runs out is saved when it appears (3 seconds to read, then 25). Come back sooner and you get what is left; come back later and that prompt is Storrowed. Leaving the page is treated the same as looking away from it.
 - "Play without the clock" is fixed when a game starts, so refreshing can't switch the clock off.
 - Quitting asks first, because it throws the game away. The clock keeps running behind the question.

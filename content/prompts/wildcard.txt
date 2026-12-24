@@ -115,3 +115,123 @@
 45: Virginia; Georgia; Connecticut; Maryland; Louisiana
 70: Delaware; New Hampshire
 100: Alabama; Mississippi
+@wild-greek-myth-god | m | Name a Greek god, goddess or Titan
+10: Zeus; Poseidon; Hades; Athena; Aphrodite; Apollo
+25: Hera; Ares; Hermes; Artemis; Dionysus; Cronus=Kronos
+45: Hephaestus; Demeter; Persephone; Eros; Atlas; Nike; Prometheus; Gaia; Pan; Hestia; Helios; Hypnos
+70: Hecate; Nemesis; Eris; Thanatos; Iris; Selene; Rhea; Oceanus; Morpheus; Uranus=Ouranos; Hebe; Nyx; Tyche; Eos; Chaos; Hyperion; Asclepius; Triton
+100: Themis; Mnemosyne; Erebus; Tethys; Phoebe; Coeus; Crius; Iapetus; Theia; Epimetheus; Leto; Metis; Aeolus; Boreas; Zephyrus=Zephyr; Notus; Eurus; Tartarus; Pontus; Nereus; Proteus; Hygieia; Phobos; Deimos; Momus; Enyo; Ananke; Aether; Hemera; Plutus; Harmonia; Priapus; Amphitrite; Dione; Styx; Eileithyia; Ate; Bia; Kratos; Astraea; Menoetius; Asteria; Perses; Pallas; Chronos
+@wild-asia-country | m | Name a country in Asia
+10: China; Japan; India; South Korea=Korea; Thailand; Vietnam
+25: Philippines; Indonesia; Singapore; North Korea; Israel; Saudi Arabia; Iran; Iraq; Pakistan; Russia; Malaysia
+45: Taiwan; Turkey=Turkiye; Afghanistan; Bangladesh; Nepal; Cambodia; Mongolia; Sri Lanka; United Arab Emirates=UAE; Lebanon; Syria; Qatar; Myanmar=Burma; Laos; Kazakhstan; Jordan
+70: Kuwait; Yemen; Oman; Uzbekistan; Palestine; Bhutan; Bahrain; Armenia; Georgia; Azerbaijan; Maldives; Cyprus; Egypt
+100: Turkmenistan; Tajikistan; Kyrgyzstan; Brunei; Timor-Leste=East Timor
+@wild-national-park | m | Name a US national park
+10: Yellowstone; Yosemite; Grand Canyon; Acadia; Zion
+25: Glacier; Rocky Mountain; Everglades; Arches; Great Smoky Mountains=Smoky Mountains=Smokies; Joshua Tree; Grand Teton=Tetons; Denali; Sequoia; Bryce Canyon=Bryce
+45: Death Valley; Redwood=Redwoods; Olympic; Mount Rainier=Rainier; Badlands; Shenandoah; Canyonlands; Big Bend; Crater Lake; Hawaii Volcanoes=Volcanoes; Haleakala; Saguaro; Mammoth Cave; White Sands
+70: Capitol Reef; Cuyahoga Valley; Kings Canyon; Mesa Verde; Glacier Bay; Kenai Fjords; Carlsbad Caverns; Petrified Forest; Great Sand Dunes; Biscayne; Dry Tortugas; Hot Springs; New River Gorge; Channel Islands; Indiana Dunes; North Cascades; Theodore Roosevelt; Gateway Arch; Pinnacles; Lassen Volcanic=Lassen; Voyageurs; Katmai; Black Canyon of the Gunnison=Black Canyon; Virgin Islands
+100: Congaree; Guadalupe Mountains; Isle Royale; Great Basin; Wind Cave; Gates of the Arctic; Kobuk Valley; Lake Clark; Wrangell-St Elias=Wrangell; American Samoa
+@wild-instrument | m | Name a musical instrument
+10: Guitar; Piano; Drums=Drum=Drum set; Violin; Trumpet; Flute
+25: Saxophone=Sax; Clarinet; Cello; Bass guitar=Bass=Electric bass; Trombone; Tuba; Harp; Ukulele; Triangle; Recorder
+45: Viola; Banjo; French horn; Oboe; Harmonica; Accordion; Xylophone; Tambourine; Keyboard; Cymbals=Cymbal; Bassoon; Cowbell; Bagpipes=Bagpipe; Organ; Electric guitar; Maracas; Double bass=Upright bass; Kazoo; Bongos=Bongo; Piccolo; Mandolin
+70: Marimba; Sitar; Synthesizer=Synth; Harpsichord; Timpani=Kettledrum; Bugle; Euphonium; Snare drum=Snare; Bass drum; Gong; Didgeridoo; Vibraphone=Vibes; Theremin; Lute; Castanets; Glockenspiel; Lyre; Baritone; Sousaphone; Djembe; Congas=Conga; Melodica; Steel drum=Steelpan; Fiddle; Cornet; English horn=Cor anglais; Bell=Bells; Handbells=Handbell; Tabla; Erhu; Pan flute=Pan pipes; Whistle; Slide whistle; Cajon
+100: Hurdy-gurdy; Kalimba=Thumb piano=Mbira; Koto; Shamisen; Celesta; Dulcimer; Zither; Ocarina; Concertina; Flugelhorn; Autoharp; Guiro; Otamatone; Balalaika; Bouzouki; Oud; Guzheng; Pipa; Shakuhachi; Kora; Washboard; Theorbo; Tin whistle=Penny whistle; Bodhran; Taiko; Hang drum=Handpan; Glass harmonica; Contrabassoon; Vuvuzela; Claves; Vibraslap; Rainstick; Spoons; Musical saw; Shofar; Sarangi; Sarod; Bandoneon; Harmonium; Viola da gamba; Conch; Jaw harp; Gayageum; Clavichord; Duduk; Ney; Santur; Charango; Mellophone; Wood block; Shekere; Lap steel=Pedal steel; Keytar; Calliope; Crumhorn; Alphorn
+@wild-africa-country | m | Name a country in Africa
+10: Egypt; South Africa; Nigeria; Kenya
+25: Morocco; Ethiopia; Ghana; Madagascar; Somalia; Uganda
+45: Algeria; Libya; Tunisia; Sudan; Tanzania; Senegal; Zimbabwe; Democratic Republic of the Congo=DRC=DR Congo; Republic of the Congo=Congo=Congo Brazzaville; Rwanda; Cameroon; Ivory Coast=Cote d'Ivoire; Zambia; Mali
+70: Angola; Botswana; Namibia; Mozambique; Chad; Niger; Liberia; Sierra Leone; South Sudan; Malawi; Gambia; Guinea; Mauritius; Cape Verde=Cabo Verde; Seychelles; Eritrea
+100: Benin; Burkina Faso; Burundi; Central African Republic=CAR; Comoros; Djibouti; Equatorial Guinea; Eswatini=Swaziland; Gabon; Guinea-Bissau; Lesotho; Mauritania; Sao Tome and Principe=Sao Tome; Togo
+@wild-gemstone | m | Name a gemstone
+10: Diamond; Ruby; Emerald; Sapphire
+25: Amethyst; Opal; Topaz; Jade; Pearl; Garnet; Quartz
+45: Turquoise; Aquamarine; Peridot; Rose quartz; Onyx; Citrine; Amber; Moonstone; Tiger's eye=Tigers eye; Lapis lazuli=Lapis; Obsidian; Jasper; Agate
+70: Tanzanite; Alexandrite; Zircon; Cubic zirconia; Malachite; Tourmaline; Morganite; Spinel; Black opal; Bloodstone; Carnelian; Labradorite; Coral; Jet; Selenite; Beryl; Smoky quartz; Hematite; Fluorite; Pyrite; Moissanite; Sunstone; Star sapphire; Yellow diamond; Pink diamond; Blue diamond; Fire opal; Aventurine
+100: Larimar; Rhodonite; Rhodochrosite; Kunzite; Sodalite; Chalcedony; Chrysoprase; Tsavorite; Iolite; Heliodor; Red beryl; Benitoite; Painite; Taaffeite; Kyanite; Chrysoberyl; Demantoid; Charoite; Amazonite; Ametrine; Sardonyx; Paraiba tourmaline; Padparadscha; Azurite; Apatite; Diopside; Andalusite; Sphene=Titanite; Moldavite; Unakite; Serpentine; Herkimer diamond; Howlite; Chrysocolla; Hiddenite; Grandidierite; Goshenite; Rubellite; Danburite; Cat's eye; Prehnite; Ammolite; Sugilite; Nephrite; Jadeite
+@wild-herb-spice | m | Name an herb or spice
+10: Basil; Oregano; Cinnamon; Pepper=Black pepper; Parsley; Garlic=Garlic powder
+25: Rosemary; Thyme; Paprika; Cumin; Cilantro; Mint; Nutmeg; Ginger; Turmeric; Salt
+45: Sage; Dill; Bay leaf=Bay leaves; Chili powder=Chili; Cayenne=Cayenne pepper; Cloves=Clove; Saffron; Chives=Chive; Cardamom; Curry powder=Curry; Coriander; Red pepper flakes=Red pepper=Chili flakes; Onion powder; Allspice; Vanilla; Lavender; Mustard seed=Mustard
+70: Tarragon; Fennel=Fennel seed; Star anise; Anise; Marjoram; Lemongrass; Sesame=Sesame seeds; Garam masala; Mace; Sumac; Fenugreek; Old Bay; White pepper; Poppy seed; Italian seasoning; Five spice=Chinese five spice; Celery salt=Celery seed; Pumpkin spice; Za'atar; Everything bagel seasoning; Smoked paprika; Caraway; MSG; Wasabi; Horseradish
+100: Sichuan peppercorn=Szechuan pepper; Juniper; Chervil; Savory; Epazote; Asafoetida=Hing; Lovage; Annatto=Achiote; Galangal; Curry leaf=Curry leaves; Borage; Hyssop; Nigella; Pink peppercorn; Grains of paradise; Kaffir lime leaf=Makrut lime leaf; Shiso; Ras el hanout; Herbes de Provence; Berbere; Lemon balm; Lemon verbena; Sorrel; Filé=File powder; Long pepper; Mahlab; Aleppo pepper; Tajin; Ajwain; Black cardamom; Dukkah; Shichimi togarashi=Togarashi; Bee balm; Chamomile; Amchur; Tamarind; Thai basil; Licorice; Cubeb; Rue
+@wild-cheese | m | Name a type of cheese
+10: Cheddar; Mozzarella; American; Swiss; Parmesan=Parmigiano Reggiano=Parm
+25: Provolone; Gouda; Brie; Feta; Pepper jack; Blue cheese=Blue; Goat cheese=Goat=Chevre; Cream cheese; Ricotta
+45: Monterey Jack=Jack; Colby Jack; Cottage cheese; Gruyere; Muenster; Havarti; Camembert; Manchego; Gorgonzola; Asiago; Burrata; String cheese; Colby; Romano=Pecorino Romano=Pecorino; Halloumi; Cotija
+70: Roquefort; Paneer; Fontina; Mascarpone; Limburger; Queso fresco; Edam; Emmental=Emmentaler; Stilton; Boursin; Queso Oaxaca=Oaxaca; Velveeta; Jarlsberg; Raclette; Cheese curds; Grana Padano; Farmer's cheese; Neufchatel; Wensleydale; Taleggio; Red Leicester; Gloucester=Double Gloucester; Babybel; Laughing Cow
+100: Comte; Epoisses; Brillat-Savarin; Humboldt Fog; Pont l'Eveque; Reblochon; Port Salut; Stracchino; Scamorza; Caciocavallo; Quark; Labneh; Queso blanco; Appenzeller; Vacherin; Brunost; Mimolette; Saint-Andre; Tete de Moine; Kashkaval; Cheshire; Lancashire; Caerphilly; Cambozola; Danish blue=Danablu; Cabrales; Idiazabal; Mahon; Oka; Leyden; Morbier; Ossau-Iraty; Piave; Robiola; Kefalotyri; Kasseri; Mizithra; Akkawi; Nabulsi; Bel Paese; Crescenza; Casu marzu; Cantal; Chaource; Liederkranz; Pimento cheese; Midnight Moon; Bleu d'Auvergne; Drunken Goat
+@wild-fruit | m | Name a fruit
+10: Apple; Banana; Orange; Strawberry; Grape
+25: Watermelon; Pineapple; Mango; Blueberry; Peach; Pear; Cherry; Kiwi; Lemon; Raspberry
+45: Lime; Plum; Grapefruit; Coconut; Blackberry; Cantaloupe; Pomegranate; Avocado; Tomato; Papaya; Dragon fruit=Dragonfruit=Pitaya; Clementine; Tangerine; Apricot; Honeydew; Cranberry; Fig; Nectarine; Passion fruit=Passionfruit
+70: Guava; Lychee; Mandarin; Date; Star fruit=Starfruit=Carambola; Persimmon; Plantain; Jackfruit; Durian; Cucumber; Pumpkin; Olive; Bell pepper=Pepper; Currant=Blackcurrant=Red currant; Raisin; Acai; Kumquat; Squash; Prune; Elderberry; Boysenberry; Gooseberry; Eggplant; Melon; Zucchini
+100: Rambutan; Quince; Mulberry; Soursop=Guanabana; Longan; Mangosteen; Tamarind; Pawpaw; Loquat; Pomelo; Yuzu; Huckleberry; Kiwano=Horned melon; Cherimoya; Breadfruit; Ackee; Lingonberry; Cloudberry; Salak=Snake fruit; Calamansi; Tangelo; Ugli fruit=Ugli; Satsuma; Bergamot; Feijoa; Sapote; Sapodilla; Jabuticaba; Damson; Medlar; Loganberry; Blood orange; Citron; Crabapple; Okra; Goji berry=Goji; Buddha's hand; Finger lime; Prickly pear; Plumcot=Pluot; Marionberry; Noni; Custard apple; Miracle fruit; Beach plum; Chokeberry=Aronia; Physalis=Cape gooseberry
+@wild-americas-country | m | Name a country in North or South America, including the Caribbean
+10: United States=USA=US=America=United States of America; Canada; Mexico; Brazil
+25: Argentina; Colombia; Peru; Chile; Cuba; Jamaica; Dominican Republic=DR
+45: Venezuela; Ecuador; Costa Rica; Haiti; Bolivia; Guatemala; Panama; Uruguay; Paraguay; Honduras; El Salvador; Nicaragua; Bahamas
+70: Belize; Barbados; Trinidad and Tobago=Trinidad; Guyana; Suriname
+100: Antigua and Barbuda=Antigua; Dominica; Grenada; Saint Lucia=St Lucia; Saint Kitts and Nevis=St Kitts=St Kitts and Nevis; Saint Vincent and the Grenadines=St Vincent=St Vincent and the Grenadines
+@wild-us-president | m,p | Name a US president
+10: George Washington; Abraham Lincoln=Abe Lincoln; Barack Obama; Donald Trump; Joe Biden; John F Kennedy=JFK=John Kennedy
+25: Thomas Jefferson; George W Bush; Bill Clinton; Franklin D Roosevelt=FDR=Franklin Roosevelt; Theodore Roosevelt=Teddy Roosevelt; Ronald Reagan; Richard Nixon; John Adams
+45: George H W Bush=George HW Bush=George Bush Senior; Jimmy Carter; Lyndon B Johnson=LBJ=Lyndon Johnson; Andrew Jackson; Ulysses S Grant=Ulysses Grant; Dwight D Eisenhower=Ike=Dwight Eisenhower; James Madison; Woodrow Wilson; Harry S Truman=Harry Truman; Gerald Ford
+70: John Quincy Adams=JQA; James Monroe; Andrew Johnson; Herbert Hoover; William Howard Taft=William Taft; Calvin Coolidge; Grover Cleveland; William McKinley; James A Garfield=James Garfield; James K Polk=James Polk
+100: Martin Van Buren; William Henry Harrison; Benjamin Harrison; John Tyler; Zachary Taylor; Millard Fillmore; Franklin Pierce; James Buchanan; Rutherford B Hayes=Rutherford Hayes; Chester A Arthur=Chester Arthur; Warren G Harding=Warren Harding
+@wild-europe-country | m | Name a country in Europe
+10: France; Italy; Spain; Germany; United Kingdom=UK=England=Britain=Great Britain
+25: Portugal; Greece; Ireland; Switzerland; Netherlands=Holland; Poland; Sweden; Norway
+45: Belgium; Austria; Denmark; Finland; Iceland; Ukraine; Russia; Czech Republic=Czechia; Croatia; Hungary; Romania; Turkey=Turkiye; Scotland; Wales
+70: Bulgaria; Serbia; Slovakia; Slovenia; Albania; Estonia; Latvia; Lithuania; Luxembourg; Monaco; Vatican City=Vatican; Belarus; Bosnia and Herzegovina=Bosnia; Cyprus; Malta; Northern Ireland
+100: Andorra; Liechtenstein; San Marino; Moldova; Montenegro; North Macedonia=Macedonia; Kosovo; Georgia; Armenia; Azerbaijan; Kazakhstan
+@wild-state-capital | m | Name the capital of a US state other than Massachusetts
+10: Austin; Sacramento; Albany; Phoenix; Denver; Atlanta
+25: Honolulu; Providence; Hartford; Nashville; Columbus; Concord; Salt Lake City; Indianapolis; Montpelier; Augusta; Trenton
+45: Harrisburg; Richmond; Annapolis; Tallahassee; Olympia; Salem; Madison; Raleigh; Juneau; Dover; Springfield; Santa Fe; Boise; St Paul=Saint Paul; Baton Rouge; Oklahoma City; Little Rock
+70: Lansing; Des Moines; Topeka; Lincoln; Jackson; Montgomery; Columbia; Charleston; Frankfort; Jefferson City; Carson City; Helena
+100: Bismarck; Pierre; Cheyenne
+@wild-hat | m | Name a type of hat or headwear
+10: Baseball cap=Cap=Ball cap; Beanie=Winter hat; Top hat; Cowboy hat; Beret
+25: Fedora; Bucket hat; Sombrero; Sun hat; Helmet; Bowler=Bowler hat=Derby; Visor; Party hat; Hard hat; Santa hat
+45: Crown; Chef hat=Chef's hat=Toque; Witch hat; Straw hat; Bonnet; Fez; Trucker hat; Turban; Graduation cap=Mortarboard=Grad cap; Newsboy cap=Newsboy; Hijab; Tiara; Snapback; Pirate hat; Propeller hat=Propeller beanie; Headband
+70: Bandana; Yarmulke=Kippah; Ushanka; Trilby; Flat cap=Scally cap; Durag; Tricorn=Tricorne; Stetson; Balaclava=Ski mask; Hairnet; Shower cap; Swim cap; Fascinator; Earmuffs; Boater; Panama hat; Fishing hat; Nightcap; Jester hat; Beer hat; Dunce cap; Police hat; Hood; Pom pom hat; Headscarf; Fire helmet; Bike helmet; Coonskin cap; Rice hat=Conical hat; Bearskin
+100: Pillbox hat=Pillbox; Cloche; Deerstalker=Sherlock hat; Pork pie hat=Pork pie; Homburg; Tam o' shanter=Tam; Pith helmet; Mitre=Miter; Bicorne=Bicorn; Kufi; Slouch hat; Ten gallon hat; Glengarry; Busby; Taqiyah; Songkok; Garrison cap; Kepi; Gatsby cap; Ascot cap; Phrygian cap; Biretta; Zucchetto; Shako; Wimple; Aviator hat; Campaign hat; Akubra; Balmoral; Chullo; Fruit hat; Snood; Skullcap; Pilgrim hat; Boonie hat; Coif; Sou'wester; Cheesehead; Opera hat; Stovepipe hat; Laurel wreath; Diadem; Tinfoil hat; Keffiyeh; Papakha; Gat; Tarboosh; Calotte
+@wild-pokemon | m | Name one of the original 151 Pokémon
+10: Pikachu; Charizard; Bulbasaur; Charmander; Squirtle; Mewtwo; Eevee; Jigglypuff
+25: Mew; Snorlax; Gengar; Magikarp; Blastoise; Venusaur; Raichu; Meowth; Psyduck; Gyarados; Dragonite; Ditto; Vaporeon; Jolteon; Flareon
+45: Charmeleon; Wartortle; Ivysaur; Pidgey; Rattata; Geodude; Onix; Lapras; Articuno; Zapdos; Moltres; Machamp; Alakazam; Abra; Gastly; Haunter; Vulpix; Ninetales; Growlithe; Arcanine; Slowpoke; Cubone; Diglett; Zubat; Caterpie; Butterfree; Weedle; Beedrill; Koffing; Ekans; Scyther; Clefairy; Pidgeot; Voltorb; Electrode; Chansey; Porygon; Dratini; Machop; Hitmonlee; Hitmonchan
+70: Metapod; Kakuna; Pidgeotto; Raticate; Spearow; Fearow; Arbok; Sandshrew; Sandslash; Nidoran=Nidoran male=Nidoran female; Nidorina; Nidoqueen; Nidorino; Nidoking; Clefable; Wigglytuff; Golbat; Oddish; Gloom; Vileplume; Dugtrio; Persian; Golduck; Mankey; Primeape; Poliwag; Poliwhirl; Poliwrath; Kadabra; Machoke; Bellsprout; Victreebel; Tentacool; Tentacruel; Graveler; Golem; Ponyta; Rapidash; Slowbro; Magnemite; Magneton; Farfetch'd; Hypno; Drowzee; Marowak; Weezing; Rhyhorn; Rhydon; Kangaskhan; Horsea; Goldeen; Staryu; Starmie; Mr Mime; Jynx; Electabuzz; Magmar; Pinsir; Tauros; Omanyte; Kabuto; Kabutops; Aerodactyl; Dragonair; Lickitung; Exeggutor; Krabby; Muk; Grimer; Tangela
+100: Paras; Parasect; Venonat; Venomoth; Weepinbell; Doduo; Dodrio; Seel; Dewgong; Shellder; Cloyster; Kingler; Exeggcute; Seadra; Seaking; Omastar
+@wild-keyboard-symbol | m | Name a punctuation mark or symbol on a US keyboard
+10: Period=Dot=Full stop; Comma; Question mark; Exclamation point=Exclamation mark; Hashtag=Pound=Pound sign=Number sign=Hash
+25: Dollar sign=Dollar; At sign=At symbol=At; Apostrophe=Single quote; Quotation mark=Quote=Quotation marks=Quotes; Semicolon; Colon; Percent=Percent sign; Ampersand=And sign
+45: Asterisk=Star; Hyphen=Dash=Minus=Minus sign; Plus=Plus sign; Equals sign=Equals=Equal sign=Equal; Parenthesis=Parentheses; Slash=Forward slash; Underscore; Bracket=Brackets=Square bracket
+70: Backslash; Tilde; Caret=Carrot; Greater than=Greater than sign; Less than=Less than sign; Curly brace=Curly bracket=Brace=Braces
+100: Pipe=Vertical bar=Bar; Backtick=Grave accent=Grave
+@wild-zodiac | m | Name a zodiac sign, Western or Chinese
+10: Leo; Scorpio; Gemini; Virgo; Pisces
+25: Aries; Taurus; Cancer; Libra; Aquarius; Capricorn; Sagittarius
+45: Dragon; Rat; Tiger; Monkey
+70: Rabbit; Snake; Dog; Pig; Horse; Ox=Cow
+100: Rooster; Goat=Sheep=Ram
+@wild-nfl-team | m | Name an NFL team other than the Patriots
+10: Kansas City Chiefs=Chiefs=Kansas City; Dallas Cowboys=Cowboys=Dallas; New York Giants=Giants; New York Jets=Jets; Philadelphia Eagles=Eagles=Philadelphia
+25: Buffalo Bills=Bills=Buffalo; Miami Dolphins=Dolphins=Miami; Green Bay Packers=Packers=Green Bay; San Francisco 49ers=49ers=Niners=San Francisco; Pittsburgh Steelers=Steelers=Pittsburgh; Seattle Seahawks=Seahawks=Seattle; Chicago Bears=Bears=Chicago
+45: Baltimore Ravens=Ravens=Baltimore; Los Angeles Rams=Rams=LA Rams; Tampa Bay Buccaneers=Buccaneers=Bucs=Tampa Bay; Denver Broncos=Broncos=Denver; Las Vegas Raiders=Raiders=Las Vegas=Oakland Raiders; Atlanta Falcons=Falcons=Atlanta; Detroit Lions=Lions=Detroit; Minnesota Vikings=Vikings=Minnesota; Cincinnati Bengals=Bengals=Cincinnati; Cleveland Browns=Browns=Cleveland; New Orleans Saints=Saints=New Orleans
+70: Washington Commanders=Commanders=Washington; Los Angeles Chargers=Chargers=LA Chargers; Indianapolis Colts=Colts=Indianapolis; Houston Texans=Texans=Houston; Arizona Cardinals=Cardinals=Arizona; Carolina Panthers=Panthers=Carolina
+100: Tennessee Titans=Titans=Tennessee; Jacksonville Jaguars=Jaguars=Jags=Jacksonville
+@wild-dinosaur | m | Name a dinosaur
+10: Tyrannosaurus rex=T rex=Trex=Tyrannosaurus; Triceratops; Stegosaurus; Velociraptor=Raptor
+25: Brontosaurus; Brachiosaurus; Ankylosaurus; Spinosaurus; Diplodocus
+45: Allosaurus; Pachycephalosaurus; Iguanodon; Parasaurolophus; Archaeopteryx; Dilophosaurus; Apatosaurus; Giganotosaurus; Carnotaurus; Utahraptor; Microraptor
+70: Compsognathus=Compy; Gallimimus; Deinonychus; Megalosaurus; Argentinosaurus; Baryonyx; Oviraptor; Protoceratops; Therizinosaurus; Coelophysis; Styracosaurus; Megaraptor; Maiasaura; Troodon; Hadrosaurus=Hadrosaur; Edmontosaurus; Corythosaurus; Plateosaurus; Patagotitan
+100: Carcharodontosaurus; Albertosaurus; Ceratosaurus; Gorgosaurus; Ornithomimus; Psittacosaurus; Herrerasaurus; Eoraptor; Kentrosaurus; Euoplocephalus; Lambeosaurus; Amargasaurus; Ouranosaurus; Camarasaurus; Mamenchisaurus; Sauropelta; Nodosaurus; Hypsilophodon; Dreadnoughtus; Tarbosaurus; Concavenator; Suchomimus; Yutyrannus; Struthiomimus; Majungasaurus; Pentaceratops; Torosaurus; Chasmosaurus; Pachyrhinosaurus; Einiosaurus; Nasutoceratops; Kosmoceratops; Saltasaurus; Titanosaurus; Stygimoloch; Dracorex; Heterodontosaurus; Leaellynasaura; Muttaburrasaurus; Minmi; Citipati; Dromaeosaurus; Sinosauropteryx; Podokesaurus; Anchisaurus; Dryosaurus; Camptosaurus; Tenontosaurus; Massospondylus; Shunosaurus; Rebbachisaurus; Nigersaurus; Deinocheirus; Daspletosaurus; Acrocanthosaurus; Mapusaurus; Rugops; Abelisaurus; Cryolophosaurus; Scutellosaurus; Gastonia; Zuniceratops; Sinoceratops
+@wild-dance | m | Name a dance or style of dance
+10: Ballet; Hip hop; Tap; Salsa; Tango; Waltz
+25: Jazz; Breakdancing=Breaking=Break dance; Ballroom; Swing; Macarena; Line dancing=Line dance; Cha cha=Cha cha cha; Contemporary; Square dance=Square dancing; Moonwalk; The Robot=Robot
+45: Foxtrot; Samba; Disco; Belly dancing=Belly dance; Irish step dance=Irish step=Riverdance=Irish dance; Cha Cha Slide; Electric Slide; Cupid Shuffle; Twerking=Twerk; Flamenco; Modern; Lyrical; Bachata; Merengue; Hula; Polka; Jitterbug; The Twist=Twist; Dougie; Floss; Dab; Limbo; Conga line=Conga; Rumba; Quickstep; Chicken dance; YMCA; Hokey Pokey; Griddy; Whip and Nae Nae=Nae Nae=Whip; Pole dancing=Pole
+70: Lindy Hop; Bhangra; Charleston; Jive; Paso doble; Reggaeton; Clogging; Hora; Krumping=Krump; Popping; Locking; Capoeira; Can-can; Gangnam Style; Mashed Potato; Renegade; Folk; Two-step=Texas two step; Kathak; Bollywood; Ice dance=Ice dancing; Thriller; Tootsie Roll; Soulja Boy=Crank That; Harlem Shake; Carlton; Worm; Bharatanatyam; Bolero; Viennese waltz; Running Man; Mambo; Interpretive dance=Interpretive; Vogue=Voguing; Shuffle=Shuffling=Melbourne shuffle; Wobble; Slow dance; Mosh=Moshing; Stepping=Step; Sprinkler; Contra dance=Contra; Highland dance=Highland; Majorette
+100: Minuet; Cumbia; Kizomba; Zouk; Forró; Kathakali; Odissi; Kuchipudi; Garba; Raas; Dabke; Haka; Mazurka; Gavotte; Tarantella; Morris dance=Morris dancing; Maypole; Turkey Trot; Black Bottom; Dancehall; Lambada; Cakewalk; Butoh; Waacking=Whacking; House; Turfing; Jerkin'=Jerk; Balboa; Shag=Carolina shag; West Coast swing; East Coast swing; Hustle; Sword dance; Hopak; Troika; Quadrille; Galliard; Pavane; Bourrée; Allemande; Sarabande; Csardas; Fandango; Sevillanas; Joropo; Ceilidh; Amapiano; Azonto; Lion dance; Dragon dance; Boot Scootin' Boogie; Grapevine; Loco-Motion; Watusi; Pony; Frug; Bunny hop; Virginia reel; Juba; Peabody
